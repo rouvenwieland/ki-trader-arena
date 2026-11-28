@@ -130,15 +130,6 @@
     },
     "anteil": 0.17
    },
-   "stock:XLF": {
-    "inst": {
-     "id": "stock:XLF",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLF"
-    },
-    "anteil": 0.08
-   },
    "stock:AGG": {
     "inst": {
      "id": "stock:AGG",
@@ -176,9 +167,9 @@
     "anteil": 0.06
    }
   },
-  "schwelle_pp": 2.5,
-  "seit": 1795885862.0239198,
-  "entscheidung_id": "dab4d5982"
+  "schwelle_pp": 2.0,
+  "seit": 1795893065.382037,
+  "entscheidung_id": "dc2e2ac97"
  },
  "auftraege": []
 }
