@@ -2,10 +2,10 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 7648.124272061352,
+ "cash": 3529.40219123257,
  "positionen": [
   {
-   "id": "pa283ac3d",
+   "id": "p7d0b70ec",
    "inst": {
     "id": "spot:BTC-USD",
     "art": "spot",
@@ -13,22 +13,60 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.023715660907617196,
-   "einstand": 59920.261656,
+   "menge": 0.039909046684802385,
+   "einstand": 59282.374103999995,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1795824674.3505464,
-   "gebuehren": 8.526291641576357,
+   "eroeffnet": 1795911079.256215,
+   "gebuehren": 14.195418214214735,
    "funding": 0.0,
-   "kurs": 59302.055,
-   "wert": 1406.39
+   "kurs": 59269.485,
+   "wert": 2365.35
+  },
+  {
+   "id": "pdd0f5428",
+   "inst": {
+    "id": "spot:XRP-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "XRP-USD"
+   },
+   "seite": "long",
+   "menge": 2070.8655222963393,
+   "einstand": 0.9394417473824695,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1795911079.256215,
+   "gebuehren": 11.6727451491611,
+   "funding": 0.0,
+   "kurs": 0.9392,
+   "wert": 1944.75
+  },
+  {
+   "id": "p98b73149",
+   "inst": {
+    "id": "spot:DOGE-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "DOGE-USD"
+   },
+   "seite": "long",
+   "menge": 20680.139727404094,
+   "einstand": 0.056641326,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1795911079.256215,
+   "gebuehren": 7.028103216152679,
+   "funding": 0.0,
+   "kurs": 0.056620000000000004,
+   "wert": 1170.7
   }
  ],
- "realisiert": -1442.7510943981333,
- "gebuehren": 1332.6992769585847,
+ "realisiert": -1466.9144189886933,
+ "gebuehren": 1374.0274466508224,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1795910179.3034747,
- "letzter_tag": "2026-11-28"
+ "letzter_tick": 1795911079.256215,
+ "letzter_tag": "2026-11-29"
 }
