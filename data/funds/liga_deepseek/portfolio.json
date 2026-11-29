@@ -137,7 +137,7 @@
      "venue": "yahoo",
      "symbol": "AGG"
     },
-    "anteil": 0.2
+    "anteil": 0.22
    },
    "stock:TLT": {
     "inst": {
@@ -155,7 +155,7 @@
      "venue": "yahoo",
      "symbol": "XLE"
     },
-    "anteil": 0.05
+    "anteil": 0.045
    },
    "spot:BTC-USD": {
     "inst": {
@@ -167,9 +167,9 @@
     "anteil": 0.06
    }
   },
-  "schwelle_pp": 2.0,
-  "seit": 1795893065.382037,
-  "entscheidung_id": "dc2e2ac97"
+  "schwelle_pp": 5.0,
+  "seit": 1795964621.6259217,
+  "entscheidung_id": "d454c9664"
  },
  "auftraege": []
 }
