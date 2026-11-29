@@ -139,8 +139,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 60003.435,
-   "wert": 851.52
+   "kurs": 59945.205,
+   "wert": 850.69
   },
   {
    "id": "p994b6370",
@@ -227,8 +227,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.07500000000000001,
-   "wert": 14.0
+   "kurs": 0.065,
+   "wert": 12.0
   },
   {
    "id": "p6edb4531",
@@ -384,8 +384,8 @@
    "ausstiegsplan": "Bis Vereidigung halten; schließen, wenn beide Beine zusammen ≥0.97 verkaufbar.",
    "entscheidung_id": "d5f5d56d9",
    "invalidierung": "Nachweislich abweichende PredictIt-Regel, die Eisenkot-JA bei PredictIt und NEIN bei Polymarket zulässt.",
-   "kurs": 0.8965000000000001,
-   "wert": 620.9
+   "kurs": 0.901,
+   "wert": 624.4
   },
   {
    "id": "p2567180c",
@@ -517,7 +517,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1795970023.6260288,
+ "letzter_tick": 1795970923.7063117,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
