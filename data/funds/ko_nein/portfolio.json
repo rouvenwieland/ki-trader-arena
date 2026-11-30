@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1024.1755692732863,
+ "cash": 1831.1755692732863,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -33,7 +33,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.049,
+   "kurs": 0.0485,
    "wert": 28.66
   },
   {
@@ -161,8 +161,8 @@
    "gebuehren": 1.04341,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.41000000000000003,
-   "wert": 72.8
+   "kurs": 0.435,
+   "wert": 78.26
   },
   {
    "id": "p7e5c2e70",
@@ -353,8 +353,8 @@
    "gebuehren": 1.85338,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.987,
-   "wert": 194.24
+   "kurs": 0.986,
+   "wert": 194.04
   },
   {
    "id": "pc0b8a31d",
@@ -385,8 +385,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.525,
-   "wert": 102.51
+   "kurs": 0.52,
+   "wert": 100.5
   },
   {
    "id": "pd54b5964",
@@ -613,38 +613,6 @@
    "wert": 193.81
   },
   {
-   "id": "pca00edbf",
-   "inst": {
-    "id": "pm:polymarket:6594166:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will NVIDIA be the largest company in the world by market cap on November 30, 2026?",
-    "schliesst": 1796101140.0,
-    "ref": {
-     "id": "6594166",
-     "token_ja": "75986524013024005812038434262180115631650757549364516729725512752527711274229",
-     "token_nein": "75398186021635837729760976154379610577335735183348237214911178817152271429073",
-     "tick": 0.01,
-     "condition": "0x5ba0ab625bef5dbcf97b86882f4d2de35b926474a3f6223e05fcea955f6ce8ba",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-november-30-2026"
-   },
-   "seite": "long",
-   "menge": 431.0,
-   "einstand": 0.3780129930394432,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793769995.8430696,
-   "gebuehren": 4.05345,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 162.92
-  },
-  {
    "id": "p0abe393e",
    "inst": {
     "id": "pm:polymarket:4890803:NEIN",
@@ -675,38 +643,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9299999999999999,
    "wert": 192.28
-  },
-  {
-   "id": "p8bf269d8",
-   "inst": {
-    "id": "pm:polymarket:6656075:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the 10-year Treasury yield hit 5.29% in November?",
-    "schliesst": 1796101140.0,
-    "ref": {
-     "id": "6656075",
-     "token_ja": "97496700934149873268888198677361985709008487454325337887815587512235000108362",
-     "token_nein": "63994647693869014856358051126054648501707276849495777944269487485376120657387",
-     "tick": 0.01,
-     "condition": "0x7c999f74194eb7f848ef96923fbb24093fce3c4b127bd8628553b3eb622c8aae",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-the-10-year-treasury-yield-hit-5pt29-in-november"
-   },
-   "seite": "long",
-   "menge": 178.0,
-   "einstand": 0.9339719101123596,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793794568.978225,
-   "gebuehren": 0.54885,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.992,
-   "wert": 176.58
   },
   {
    "id": "p260d7aa9",
@@ -769,8 +705,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.906,
-   "wert": 173.05
+   "kurs": 0.9085000000000001,
+   "wert": 172.85
   },
   {
    "id": "pf5e1aa21",
@@ -869,38 +805,6 @@
    "wert": 191.42
   },
   {
-   "id": "p858bb23c",
-   "inst": {
-    "id": "pm:polymarket:6656052:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the 10-year Treasury yield dip below 4.82% in November?",
-    "schliesst": 1796101140.0,
-    "ref": {
-     "id": "6656052",
-     "token_ja": "13377721987098980051749607039131658402729491779351639608813085146833269355484",
-     "token_nein": "86111276004883194658816000710564438884243713986631485008450703687440005782837",
-     "tick": 0.01,
-     "condition": "0xfbfa48ab839f25b85d4eb7fa92385e3b1d3f34014bb12a6a94cf6bffea6c9656",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-the-10-year-treasury-yield-dip-below-4pt82-in-november"
-   },
-   "seite": "long",
-   "menge": 198.0,
-   "einstand": 0.8359090909090908,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794331046.5828876,
-   "gebuehren": 1.35793,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.991,
-   "wert": 196.22
-  },
-  {
    "id": "p88372306",
    "inst": {
     "id": "pm:polymarket:3215013:NEIN",
@@ -961,8 +865,8 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9525,
-   "wert": 158.76
+   "kurs": 0.95,
+   "wert": 157.9
   },
   {
    "id": "p766850e1",
@@ -1057,8 +961,8 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.5,
-   "wert": 178.2
+   "kurs": 0.505,
+   "wert": 182.16
   },
   {
    "id": "p5cae1f33",
@@ -1089,8 +993,8 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8775,
-   "wert": 152.6
+   "kurs": 0.8945000000000001,
+   "wert": 155.56
   },
   {
    "id": "p9176f163",
@@ -1189,11 +1093,11 @@
    "wert": 164.43
   }
  ],
- "realisiert": -3688.3149900000003,
+ "realisiert": -3375.9955900000004,
  "gebuehren": 304.5011199999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796079814.081755,
+ "letzter_tick": 1796080713.8074312,
  "kontrolle_bis": 1796065419.4636285
 }
