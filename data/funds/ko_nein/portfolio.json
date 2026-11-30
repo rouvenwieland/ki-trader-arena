@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9205000000000001,
-   "wert": 255.48
+   "kurs": 0.921,
+   "wert": 255.76
   },
   {
    "id": "pdcfb5d53",
@@ -129,40 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.107,
-   "wert": 26.5
-  },
-  {
-   "id": "pf0e983be",
-   "inst": {
-    "id": "pm:polymarket:5336561:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will PP win the most seats in the 2026 Spanish general election?",
-    "schliesst": 1796014740.0,
-    "ref": {
-     "id": "5336561",
-     "token_ja": "16776682188052117519689891208085293054849422310072397287583657274883056961244",
-     "token_nein": "102087788305986740336345450197457276518710006151067578568172973702360191105051",
-     "tick": 0.01,
-     "condition": "0x162e356bfab7ad18fe4e3029d5811d9a95fce95d93858b42924a3b9ffbcf1a93",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-pp-win-the-most-seats-in-the-2026-spanish-general-election"
-   },
-   "seite": "long",
-   "menge": 1046.0,
-   "einstand": 0.16,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793383723.5804365,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.36
+   "kurs": 0.1045,
+   "wert": 26.0
   },
   {
    "id": "pcd4d06c5",
@@ -193,8 +161,8 @@
    "gebuehren": 1.04341,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.455,
-   "wert": 81.9
+   "kurs": 0.445,
+   "wert": 80.08
   },
   {
    "id": "p7e5c2e70",
@@ -257,8 +225,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.933,
-   "wert": 322.94
+   "kurs": 0.935,
+   "wert": 324.34
   },
   {
    "id": "p1f028824",
@@ -353,8 +321,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7815000000000001,
-   "wert": 160.89
+   "kurs": 0.784,
+   "wert": 161.3
   },
   {
    "id": "p21e9c816",
@@ -417,7 +385,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.505,
+   "kurs": 0.51,
    "wert": 100.5
   },
   {
@@ -609,8 +577,8 @@
    "gebuehren": 0.17475,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9804999999999999,
-   "wert": 166.6
+   "kurs": 0.9815,
+   "wert": 166.77
   },
   {
    "id": "p6a147c4d",
@@ -769,7 +737,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.997,
+   "kurs": 0.9964999999999999,
    "wert": 210.16
   },
   {
@@ -801,8 +769,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9075,
-   "wert": 174.21
+   "kurs": 0.9065000000000001,
+   "wert": 173.82
   },
   {
    "id": "pf5e1aa21",
@@ -993,7 +961,7 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9490000000000001,
+   "kurs": 0.9495,
    "wert": 157.04
   },
   {
@@ -1121,8 +1089,8 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8765000000000001,
-   "wert": 152.42
+   "kurs": 0.87,
+   "wert": 151.21
   },
   {
    "id": "p9176f163",
@@ -1217,15 +1185,15 @@
    "gebuehren": 0.01168,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.996,
+   "kurs": 0.995,
    "wert": 166.99
   }
  ],
- "realisiert": -3522.13099,
+ "realisiert": -3689.4909900000002,
  "gebuehren": 304.5011199999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796016285.89822,
+ "letzter_tick": 1796017186.0661027,
  "kontrolle_bis": 1795997380.0363736
 }
