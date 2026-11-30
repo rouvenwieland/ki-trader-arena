@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1796065407.8171253,
+ "stand": 1796065616.7738814,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -444,8 +444,8 @@
    "rendite_pct": -2.29,
    "equity_eur": 10013.04,
    "max_drawdown_pct": -12.8,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.074,
    "rendite_ki_pct": [
@@ -857,8 +857,8 @@
    "rendite_pct": -10.14,
    "equity_eur": 9232.1,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.339,
    "rendite_ki_pct": [
@@ -1267,11 +1267,11 @@
    "zuversicht": 0.8
   },
   {
-   "ts": 1795241096.7997222,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:701501:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.8
+   "ts": 1794202425.323426,
+   "fonds": "Kimi (Moonshot)",
+   "instrument": "pm:polymarket:5782539:JA",
+   "aktion": "verkaufen",
+   "zuversicht": 0.9
   }
  ],
  "ereignisse": [
