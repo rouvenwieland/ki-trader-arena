@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1796099792.649875,
+ "stand": 1796100074.7842758,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -798,8 +798,8 @@
    "rendite_pct": -7.4,
    "equity_eur": 9508.89,
    "max_drawdown_pct": -12.32,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.209,
    "rendite_ki_pct": [
@@ -857,8 +857,8 @@
    "rendite_pct": -10.0,
    "equity_eur": 9241.71,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.323,
    "rendite_ki_pct": [
@@ -1218,6 +1218,13 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1796099945.5249522,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:3399468:JA",
+   "aktion": "verkaufen",
+   "zuversicht": 0.85
+  },
+  {
    "ts": 1796090876.504069,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:3399468:JA",
@@ -1265,13 +1272,6 @@
    "instrument": "pm:polymarket:701501:JA",
    "aktion": "verkaufen",
    "zuversicht": 0.65
-  },
-  {
-   "ts": 1794202425.323426,
-   "fonds": "Kimi (Moonshot)",
-   "instrument": "pm:polymarket:5782539:JA",
-   "aktion": "verkaufen",
-   "zuversicht": 0.9
   }
  ],
  "ereignisse": [
