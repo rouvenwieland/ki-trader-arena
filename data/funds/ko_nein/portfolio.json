@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2756.2698592732863,
+ "cash": 2255.0396692732857,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -65,8 +65,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9875,
-   "wert": 217.14
+   "kurs": 0.985,
+   "wert": 216.48
   },
   {
    "id": "p722ad016",
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.941,
-   "wert": 261.32
+   "kurs": 0.9444999999999999,
+   "wert": 261.6
   },
   {
    "id": "pdcfb5d53",
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.07350000000000001,
-   "wert": 17.25
+   "kurs": 0.0675,
+   "wert": 16.5
   },
   {
    "id": "pcd4d06c5",
@@ -161,8 +161,8 @@
    "gebuehren": 1.04341,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.555,
-   "wert": 100.1
+   "kurs": 0.545,
+   "wert": 98.28
   },
   {
    "id": "p7e5c2e70",
@@ -481,8 +481,8 @@
    "gebuehren": 0.17475,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9635,
-   "wert": 163.71
+   "kurs": 0.967,
+   "wert": 164.22
   },
   {
    "id": "p0abe393e",
@@ -673,8 +673,8 @@
    "gebuehren": 3.9984,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.46499999999999997,
-   "wert": 147.2
+   "kurs": 0.455,
+   "wert": 144.0
   },
   {
    "id": "p396ede21",
@@ -705,8 +705,8 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.97,
-   "wert": 164.43
+   "kurs": 0.9475,
+   "wert": 156.69
   },
   {
    "id": "p766850e1",
@@ -769,7 +769,7 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9844999999999999,
+   "kurs": 0.985,
    "wert": 165.31
   },
   {
@@ -833,8 +833,8 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.917,
-   "wert": 159.38
+   "kurs": 0.916,
+   "wert": 159.04
   },
   {
    "id": "p9176f163",
@@ -963,13 +963,109 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.999,
    "wert": 360.64
+  },
+  {
+   "id": "p10725728",
+   "inst": {
+    "id": "pm:polymarket:7314360:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will the price of Bitcoin be above $62,000 on December 1?",
+    "schliesst": 1796144400.0,
+    "ref": {
+     "id": "7314360",
+     "token_ja": "107728404306563091531277577062290530014867868701130382316329279362055043188230",
+     "token_nein": "77903723508976373828150418145300993379996246685814396647724328432819972306530",
+     "tick": 0.001,
+     "condition": "0x4329e4e509db67907f83af5e69f5fb049046367254102aafbfae562b108fa620",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/bitcoin-above-on-december-1-2026"
+   },
+   "seite": "long",
+   "menge": 177.0,
+   "einstand": 0.9408870056497174,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796138613.8571358,
+   "gebuehren": 0.09845,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.9359999999999999,
+   "wert": 164.79
+  },
+  {
+   "id": "p1f92beeb",
+   "inst": {
+    "id": "pm:polymarket:7492178:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Kim Jong Un visits China by December 31, 2026?",
+    "schliesst": 1798779540.0,
+    "ref": {
+     "id": "7492178",
+     "token_ja": "683852179409136397638423001302426253563810479053792867073675586383114141696",
+     "token_nein": "683852179409136397638423001302426253563810479053792867073675586383114141697",
+     "tick": 0.001,
+     "condition": "0x01830bef19aa396d49ea8fbc5b042846a5000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/kim-jong-un-visits-china-by"
+   },
+   "seite": "long",
+   "menge": 249.0,
+   "einstand": 0.6695983935742973,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796138613.8571358,
+   "gebuehren": 0.55088,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.6645000000000001,
+   "wert": 164.09
+  },
+  {
+   "id": "pf04970c9",
+   "inst": {
+    "id": "pm:polymarket:7314356:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will the price of Bitcoin be above $60,000 on December 1?",
+    "schliesst": 1796144400.0,
+    "ref": {
+     "id": "7314356",
+     "token_ja": "57187889026738731064248081980009088587955039575865528993997097072931786538073",
+     "token_nein": "55409919823041789320888348860269976903101592821657236244484516564111226637795",
+     "tick": 0.01,
+     "condition": "0xbaeea0ac7daa1b9921dc001a86a8d1f1ea4cc308f8c64be8638f2610118d3bcf",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/bitcoin-above-on-december-1-2026"
+   },
+   "seite": "long",
+   "menge": 1280.0,
+   "einstand": 0.129586015625,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796138613.8571358,
+   "gebuehren": 1.44376,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.115,
+   "wert": 128.0
   }
  ],
  "realisiert": -3110.03589,
- "gebuehren": 305.3977999999999,
+ "gebuehren": 307.4908899999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796137714.3718987,
- "kontrolle_bis": 1796112407.9037693
+ "letzter_tick": 1796138613.8571358,
+ "kontrolle_bis": 1796137813.9930916
 }
