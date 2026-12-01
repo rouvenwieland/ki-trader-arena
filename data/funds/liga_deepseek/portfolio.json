@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3939.522959428185,
+ "cash": 3213.812159428185,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -111,6 +111,39 @@
    "entscheidung_id": "d960e1788",
    "kurs": 62.22,
    "wert": 594.54
+  },
+  {
+   "id": "p3e8203dd",
+   "inst": {
+    "id": "pm:polymarket:3399468:JA",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "JA",
+    "frage": "Israel x Iran ceasefire continues through December 31?",
+    "schliesst": 1798748940.0,
+    "ref": {
+     "id": "3399468",
+     "token_ja": "34732988886981510167874389845708832808627284379840131351229635795767825787404",
+     "token_nein": "63915287271940688064870172991436489775587541335457370355314489349033951709373",
+     "tick": 0.01,
+     "condition": "0x1c4c6a698f0591ddf0c96e1beb56f8c75112ef849331bf3b0388f14830a7421d",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1
+    },
+    "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963"
+   },
+   "seite": "long",
+   "menge": 1000.0,
+   "einstand": 0.7257108,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796090876.5042639,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "take_profit": 0.8,
+   "ausstiegsplan": "Ziel Bid 0,80 (Struktur eingeebnet, +10% netto). Invalidation: 15.12.-Markt fällt unter 0,75 oder qualifizierender Schlag in Nachrichten → sofort schließen. Sonst Halten bis Abrechnung 31.12., aber Neuberechnung bei jedem Bid > 0,85.",
+   "entscheidung_id": "de3d1509a",
+   "invalidierung": "Der 15.12.-Ceasefire-Markt (pm:polymarket:6367369) fällt unter JA 0,75 — dann ist die Serie insgesamt am Kippen und meine Struktur-These (Marktfehler) falsch; oder eine Meldung über einen direkten israelischen/iranischen Luft- oder Raketenschlag auf das jeweils andere Staatsgebiet."
   }
  ],
  "realisiert": 270.40660298176067,
