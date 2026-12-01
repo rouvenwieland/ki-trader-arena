@@ -35,8 +35,8 @@
    "ausstiegsplan": "NEIN-Bid ≥0,93 oder P erreicht → verkaufen; sonst halten bis zur Wahl (April/Mai 2027).",
    "entscheidung_id": "d860a2331",
    "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
-   "kurs": 0.7284999999999999,
-   "wert": 393.12
+   "kurs": 0.7295,
+   "wert": 393.66
   },
   {
    "id": "p8b4a7cc3",
@@ -69,7 +69,7 @@
    "ausstiegsplan": "Bid ≥0,70 verkaufen (P erreicht); Neubewertung nach NVDA-Zahlen 19.11.; schließen, wenn Apple-Vorsprung <3 %.",
    "entscheidung_id": "d7e53ef04",
    "invalidierung": "NVDA-Marktkap. kommt auf <3 % Abstand zu Apple, oder Apple fällt >8 % relativ.",
-   "kurs": 0.927,
+   "kurs": 0.9275,
    "wert": 145.38
   },
   {
@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 738.86,
-   "wert": 1916.52
+   "kurs": 738.95,
+   "wert": 1916.96
   },
   {
    "id": "p5fe9ac51",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 669.63,
-   "wert": 1067.57
+   "kurs": 670.01,
+   "wert": 1068.3
   },
   {
    "id": "p5106387a",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 330.71,
-   "wert": 983.54
+   "kurs": 330.66,
+   "wert": 983.52
   },
   {
    "id": "p72af4e36",
@@ -153,8 +153,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.24,
-   "wert": 1093.62
+   "kurs": 95.245,
+   "wert": 1093.86
   },
   {
    "id": "p3e7ff11c",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 60387.925,
-   "wert": 993.79
+   "kurs": 60143.175,
+   "wert": 989.77
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1682.1100000000001,
-   "wert": 381.74
+   "kurs": 1673.9499999999998,
+   "wert": 379.89
   },
   {
    "id": "p1ad6082a",
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796158530.2077138,
+ "letzter_tick": 1796159429.5038202,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796158530.2077138,
+   "geprueft_bis": 1796159429.5038202,
    "gueltig_bis": 1797001480.899957
   }
  ],
