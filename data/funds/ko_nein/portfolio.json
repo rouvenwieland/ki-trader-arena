@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2218.1755692732863,
+ "cash": 2712.1755692732863,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.915,
-   "wert": 253.54
+   "kurs": 0.916,
+   "wert": 253.81
   },
   {
    "id": "pdcfb5d53",
@@ -161,8 +161,8 @@
    "gebuehren": 1.04341,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.495,
-   "wert": 89.18
+   "kurs": 0.505,
+   "wert": 91.0
   },
   {
    "id": "p7e5c2e70",
@@ -321,8 +321,8 @@
    "gebuehren": 1.85338,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9864999999999999,
-   "wert": 194.04
+   "kurs": 0.9875,
+   "wert": 194.44
   },
   {
    "id": "pc0b8a31d",
@@ -387,70 +387,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.855,
    "wert": 159.8
-  },
-  {
-   "id": "p091ba70e",
-   "inst": {
-    "id": "pm:polymarket:6507376:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin reach $85,000 in November?",
-    "schliesst": 1796101200.0,
-    "ref": {
-     "id": "6507376",
-     "token_ja": "47703148933091487941205251718650491553731562620578393932107026071939796007866",
-     "token_nein": "108999714778105563124935932721005147105838914473660452346280890329379884806071",
-     "tick": 0.01,
-     "condition": "0xc11c78e0e94e85b2cfd9996f7945a2da20a1e0a90b45bcdaa912b0b8da09b18e",
-     "gebuehr_rate": 0.07,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-bitcoin-reach-85k-in-november-2026"
-   },
-   "seite": "long",
-   "menge": 275.0,
-   "einstand": 0.59,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793546012.2292285,
-   "gebuehren": 4.65658,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 274.73
-  },
-  {
-   "id": "pd183209f",
-   "inst": {
-    "id": "pm:polymarket:6507375:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin reach $87,500 in November?",
-    "schliesst": 1796101200.0,
-    "ref": {
-     "id": "6507375",
-     "token_ja": "55011948401872951768555591751377678100478065061324407534950104437608732197849",
-     "token_nein": "27767239044215839228912817736925286536016004811932880027803458877260614785837",
-     "tick": 0.01,
-     "condition": "0xd1a5e6ad7a4153830f30d952909433c94b4767dca47112f5088630d7fd6523be",
-     "gebuehr_rate": 0.07,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-bitcoin-reach-87pt5k-in-november-2026"
-   },
-   "seite": "long",
-   "menge": 219.0,
-   "einstand": 0.75,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793546012.2292285,
-   "gebuehren": 2.87438,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 218.78
   },
   {
    "id": "p54f0e36a",
@@ -609,8 +545,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.997,
-   "wert": 210.37
+   "kurs": 0.999,
+   "wert": 210.79
   },
   {
    "id": "pff668a53",
@@ -641,8 +577,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9065000000000001,
-   "wert": 173.05
+   "kurs": 0.906,
+   "wert": 172.85
   },
   {
    "id": "pf5e1aa21",
@@ -737,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9975,
-   "wert": 191.42
+   "kurs": 0.996,
+   "wert": 191.23
   },
   {
    "id": "p88372306",
@@ -801,8 +737,8 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.956,
-   "wert": 159.96
+   "kurs": 0.9555,
+   "wert": 159.79
   },
   {
    "id": "p766850e1",
@@ -897,8 +833,8 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.5,
-   "wert": 194.04
+   "kurs": 0.49,
+   "wert": 190.08
   },
   {
    "id": "p5cae1f33",
@@ -929,8 +865,8 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.902,
-   "wert": 156.77
+   "kurs": 0.91,
+   "wert": 157.99
   },
   {
    "id": "p9176f163",
@@ -1029,11 +965,11 @@
    "wert": 167.04
   }
  ],
- "realisiert": -3321.84589,
+ "realisiert": -3154.34589,
  "gebuehren": 304.5011199999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796101512.8494017,
+ "letzter_tick": 1796102412.4134007,
  "kontrolle_bis": 1796065419.4636285
 }
