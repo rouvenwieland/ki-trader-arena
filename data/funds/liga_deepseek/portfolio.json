@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3933.812159428185,
+ "cash": 3483.9126194281853,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -111,10 +111,42 @@
    "entscheidung_id": "d960e1788",
    "kurs": 63.02,
    "wert": 602.1
+  },
+  {
+   "id": "pea05ce2f",
+   "inst": {
+    "id": "pm:polymarket:7492178:JA",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "JA",
+    "frage": "Kim Jong Un visits China by December 31, 2026?",
+    "schliesst": 1798779540.0,
+    "ref": {
+     "id": "7492178",
+     "token_ja": "683852179409136397638423001302426253563810479053792867073675586383114141696",
+     "token_nein": "683852179409136397638423001302426253563810479053792867073675586383114141697",
+     "tick": 0.001,
+     "condition": "0x01830bef19aa396d49ea8fbc5b042846a5000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/kim-jong-un-visits-china-by"
+   },
+   "seite": "long",
+   "menge": 1221.0,
+   "einstand": 0.3661472563472563,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796138022.0399938,
+   "gebuehren": 2.83374,
+   "funding": 0.0,
+   "ausstiegsplan": "Take-Profit bei Bid ≥0,90 (dann sind ~155% realisiert); sonst Halten bis zur Abrechnung, die nach \"consensus of credible reporting\" faktisch sofort erfolgen kann.",
+   "entscheidung_id": "d91166534",
+   "invalidierung": "Keine Abrechnung bis 05.12. bei Marktpreis <0,40, oder credible Quelle meldet, dass die Reise vor Markterstellung begann."
   }
  ],
  "realisiert": 264.6958029817607,
- "gebuehren": 256.5154113952993,
+ "gebuehren": 259.34915139529926,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
@@ -146,7 +178,7 @@
      "venue": "yahoo",
      "symbol": "TLT"
     },
-    "anteil": 0.12
+    "anteil": 0.1
    },
    "stock:XLE": {
     "inst": {
@@ -168,8 +200,8 @@
    }
   },
   "schwelle_pp": 2.5,
-  "seit": 1796050897.4356956,
-  "entscheidung_id": "d42f0319c"
+  "seit": 1796137813.9930916,
+  "entscheidung_id": "d220d4a79"
  },
  "auftraege": []
 }
