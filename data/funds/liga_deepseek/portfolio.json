@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3483.9126194281853,
+ "cash": 3302.078977550322,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -133,22 +133,22 @@
     "url": "https://polymarket.com/event/kim-jong-un-visits-china-by"
    },
    "seite": "long",
-   "menge": 1221.0,
-   "einstand": 0.3661472563472563,
+   "menge": 4986.0,
+   "einstand": 0.12578909383831993,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1796138022.0399938,
-   "gebuehren": 2.83374,
+   "gebuehren": 4.54876,
    "funding": 0.0,
-   "ausstiegsplan": "Take-Profit bei Bid ≥0,90 (dann sind ~155% realisiert); sonst Halten bis zur Abrechnung, die nach \"consensus of credible reporting\" faktisch sofort erfolgen kann.",
-   "entscheidung_id": "d91166534",
-   "invalidierung": "Keine Abrechnung bis 05.12. bei Marktpreis <0,40, oder credible Quelle meldet, dass die Reise vor Markterstellung begann.",
+   "ausstiegsplan": "Halten bis zur Resolution (JA-Auszahlung 1,00). Teilverkauf nur, falls Bid ≥0,85 vor Abrechnung erreicht ist und die Restgewinn-Rechnung (wie 27.11. bei 55k-Nov-NEIN) negativ wird.",
+   "entscheidung_id": "df6981c83",
+   "invalidierung": "Wenn markt_details/orderfluss ein anderes Creation-Datum oder eine andere Regel zeigen, oder wenn der Preis bis 15.12. nicht über 0,15 steigt, schließe ich zum Bid.",
    "kurs": 0.0395,
    "wert": 39.07
   }
  ],
  "realisiert": 264.6958029817607,
- "gebuehren": 259.34915139529926,
+ "gebuehren": 261.06417139529924,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,

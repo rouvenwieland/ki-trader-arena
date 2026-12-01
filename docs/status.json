@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1796152323.4437633,
+ "stand": 1796152671.8547828,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -562,8 +562,8 @@
    "rendite_pct": -3.11,
    "equity_eur": 9975.78,
    "max_drawdown_pct": -6.34,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.39,
    "rendite_ki_pct": [
@@ -798,8 +798,8 @@
    "rendite_pct": -7.51,
    "equity_eur": 9522.45,
    "max_drawdown_pct": -12.32,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.31,
    "rendite_ki_pct": [
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1796152507.400282,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7492178:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.7
+  },
+  {
+   "ts": 1796152503.2673306,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7492178:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.7
+  },
+  {
    "ts": 1796138022.0397983,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7492178:JA",
@@ -1258,20 +1272,6 @@
    "instrument": "pm:polymarket:6507392:NEIN",
    "aktion": "verkaufen",
    "zuversicht": 0.6
-  },
-  {
-   "ts": 1795619795.7640867,
-   "fonds": "DeepSeek",
-   "instrument": "spot:BTC-USD",
-   "aktion": "verkaufen",
-   "zuversicht": 0.6
-  },
-  {
-   "ts": 1795619781.619274,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:6507392:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.62
   }
  ],
  "ereignisse": [
