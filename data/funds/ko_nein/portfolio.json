@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1831.1755692732863,
+ "cash": 2218.1755692732863,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -33,8 +33,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.045,
-   "wert": 26.27
+   "kurs": 0.046,
+   "wert": 26.86
   },
   {
    "id": "pf49ce1c2",
@@ -65,8 +65,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9784999999999999,
-   "wert": 215.16
+   "kurs": 0.977,
+   "wert": 214.72
   },
   {
    "id": "p722ad016",
@@ -161,8 +161,8 @@
    "gebuehren": 1.04341,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.445,
-   "wert": 80.08
+   "kurs": 0.435,
+   "wert": 78.26
   },
   {
    "id": "p7e5c2e70",
@@ -261,38 +261,6 @@
    "wert": 183.68
   },
   {
-   "id": "p1fca8eac",
-   "inst": {
-    "id": "pm:polymarket:6172679:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Gold (XAUUSD) hit (HIGH) $4,200 in November?",
-    "schliesst": 1796101199.999,
-    "ref": {
-     "id": "6172679",
-     "token_ja": "89096812930778440374765353485489646160320033639904489403189925732765885426429",
-     "token_nein": "48095925804620462245305815623063307816826467698259671037270654955964655197279",
-     "tick": 0.01,
-     "condition": "0x52b19d5a6d15937b3716acc982d061c168400897000fa1708e8ae10a626a1680",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-xauusd-reach-4200-in-november-2026"
-   },
-   "seite": "long",
-   "menge": 193.0,
-   "einstand": 0.8635766839378237,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793438055.9785779,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.67
-  },
-  {
    "id": "p9f764afd",
    "inst": {
     "id": "pm:polymarket:679022:NEIN",
@@ -385,8 +353,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.515,
-   "wert": 100.5
+   "kurs": 0.52,
+   "wert": 102.51
   },
   {
    "id": "pd54b5964",
@@ -581,38 +549,6 @@
    "wert": 166.26
   },
   {
-   "id": "p6a147c4d",
-   "inst": {
-    "id": "pm:polymarket:6172678:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Gold (XAUUSD) hit (HIGH) $4,300 in November?",
-    "schliesst": 1796101199.999,
-    "ref": {
-     "id": "6172678",
-     "token_ja": "94617059782945118595783746033718509422766677967044364994367574355351550010707",
-     "token_nein": "42379682201951793421484245282000969841421143369725755551882908881047291932253",
-     "tick": 0.01,
-     "condition": "0xf68e53680444aebe3434b8f265b478276bab6eec59206eed7dce43c2169250af",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-xauusd-reach-4300-in-november-2026"
-   },
-   "seite": "long",
-   "menge": 194.0,
-   "einstand": 0.8565979381443299,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793726549.3139398,
-   "gebuehren": 0.95322,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.18
-  },
-  {
    "id": "p0abe393e",
    "inst": {
     "id": "pm:polymarket:4890803:NEIN",
@@ -641,8 +577,8 @@
    "gebuehren": 1.73366,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.94,
-   "wert": 194.37
+   "kurs": 0.9299999999999999,
+   "wert": 192.28
   },
   {
    "id": "p260d7aa9",
@@ -705,7 +641,7 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.912,
+   "kurs": 0.906,
    "wert": 172.85
   },
   {
@@ -865,7 +801,7 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.962,
+   "kurs": 0.963,
    "wert": 162.02
   },
   {
@@ -993,7 +929,7 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8885000000000001,
+   "kurs": 0.887,
    "wert": 154.16
   },
   {
@@ -1093,11 +1029,11 @@
    "wert": 164.43
   }
  ],
- "realisiert": -3375.9955900000004,
+ "realisiert": -3321.84589,
  "gebuehren": 304.5011199999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796083413.3600998,
+ "letzter_tick": 1796084313.4572127,
  "kontrolle_bis": 1796065419.4636285
 }
