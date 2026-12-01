@@ -2,7 +2,7 @@
  "fonds_id": "schwarm_alle",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 9151.585789273286,
+ "cash": 9718.585789273286,
  "positionen": [
   {
    "id": "p94f69125",
@@ -65,7 +65,7 @@
    "gebuehren": 3.13551,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.0235,
+   "kurs": 0.024,
    "wert": 8.69
   },
   {
@@ -99,38 +99,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
    "kurs": 0.07500000000000001,
    "wert": 21.35
-  },
-  {
-   "id": "pfd66109a",
-   "inst": {
-    "id": "pm:polymarket:5211896:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Pete Hegseth out as Secretary of Defense by November 30?",
-    "schliesst": 1796101140.0,
-    "ref": {
-     "id": "5211896",
-     "token_ja": "77749961750188650483566675944111658186636079167021701797180425278104559514260",
-     "token_nein": "84166566161463506072534682144275272622459723213760542213410557001119701471587",
-     "tick": 0.01,
-     "condition": "0x2d858f0a25a61dfde6485f3d8e75aed397bed616c3e458b66e10e642fb2f9759",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-november-30-20261001003401433"
-   },
-   "seite": "long",
-   "menge": 567.0,
-   "einstand": 0.63,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794158602.0784228,
-   "gebuehren": 5.28671,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.999,
-   "wert": 566.43
   },
   {
    "id": "pf18ddb58",
@@ -257,14 +225,14 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.1285,
-   "wert": 38.35
+   "kurs": 0.129,
+   "wert": 38.66
   }
  ],
- "realisiert": -472.05898000000025,
+ "realisiert": -262.2689800000002,
  "gebuehren": 112.11634000000001,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796107812.4097848
+ "letzter_tick": 1796108712.4408014
 }
