@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 739.37,
-   "wert": 1917.84
+   "kurs": 739.16,
+   "wert": 1917.29
   },
   {
    "id": "p5fe9ac51",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 670.35,
-   "wert": 1068.72
+   "kurs": 669.485,
+   "wert": 1067.34
   },
   {
    "id": "p5106387a",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 331.32,
-   "wert": 985.35
+   "kurs": 331.56,
+   "wert": 986.06
   },
   {
    "id": "p72af4e36",
@@ -153,8 +153,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.265,
-   "wert": 1093.91
+   "kurs": 95.285,
+   "wert": 1094.14
   },
   {
    "id": "p3e7ff11c",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 60615.615000000005,
-   "wert": 997.54
+   "kurs": 60466.035,
+   "wert": 995.08
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1688.3449999999998,
-   "wert": 383.17
+   "kurs": 1685.585,
+   "wert": 382.53
   },
   {
    "id": "p1ad6082a",
@@ -262,8 +262,8 @@
    "ausstiegsplan": "Gewinn mitnehmen bei NEIN-Bid ≥0.78 (=P). Nach NVDA-Earnings neu rechnen. Sonst halten bis 31.12.",
    "entscheidung_id": "d1fa25bbb",
    "invalidierung": "NVDA-Marktkapitalisierung innerhalb 5 % von Apple (z. B. NVDA ≥200 bei AAPL ~349) nach den Earnings, oder NVDA-JA ≥0.45.",
-   "kurs": 0.9345000000000001,
-   "wert": 399.32
+   "kurs": 0.9365000000000001,
+   "wert": 400.61
   },
   {
    "id": "pac09f469",
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796154929.6093283,
+ "letzter_tick": 1796155829.482507,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796154929.6093283,
+   "geprueft_bis": 1796155829.482507,
    "gueltig_bis": 1797001480.899957
   }
  ],
