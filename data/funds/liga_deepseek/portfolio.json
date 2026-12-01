@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 60451.244999999995,
-   "wert": 721.05,
+   "kurs": 60387.925,
+   "wert": 720.29,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d14c1f726",
-   "kurs": 739.98,
-   "wert": 1905.48,
+   "kurs": 738.86,
+   "wert": 1902.59,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -88,8 +88,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 79.955,
-   "wert": 1274.16
+   "kurs": 79.95,
+   "wert": 1274.08
   },
   {
    "id": "p4d7b7307",
@@ -109,8 +109,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 63.195,
-   "wert": 603.77
+   "kurs": 63.105,
+   "wert": 602.91
   },
   {
    "id": "pea05ce2f",
@@ -143,8 +143,8 @@
    "ausstiegsplan": "Halten bis zur Resolution (JA-Auszahlung 1,00). Teilverkauf nur, falls Bid ≥0,85 vor Abrechnung erreicht ist und die Restgewinn-Rechnung (wie 27.11. bei 55k-Nov-NEIN) negativ wird.",
    "entscheidung_id": "df6981c83",
    "invalidierung": "Wenn markt_details/orderfluss ein anderes Creation-Datum oder eine andere Regel zeigen, oder wenn der Preis bis 15.12. nicht über 0,15 steigt, schließe ich zum Bid.",
-   "kurs": 0.0395,
-   "wert": 169.52
+   "kurs": 0.039999999999999994,
+   "wert": 184.48
   }
  ],
  "realisiert": 264.6958029817607,
@@ -152,7 +152,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796157629.725991,
+ "letzter_tick": 1796158530.2077138,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
