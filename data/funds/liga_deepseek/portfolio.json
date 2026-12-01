@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 60542.335,
-   "wert": 722.14,
+   "kurs": 60317.905,
+   "wert": 719.46,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d14c1f726",
-   "kurs": 739.05,
-   "wert": 1903.08,
+   "kurs": 738.72,
+   "wert": 1902.23,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 95.2702,
-   "wert": 2579.7,
+   "kurs": 95.265,
+   "wert": 2579.56,
    "invalidierung": "10J über 5,20% oder Fed +50bp im Dezember mit 2J über 4,90% → AGG-Anteil auf 10% zurücknehmen."
   },
   {
@@ -88,8 +88,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 79.955,
-   "wert": 1274.16
+   "kurs": 79.98,
+   "wert": 1274.56
   },
   {
    "id": "p4d7b7307",
@@ -109,8 +109,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 63.175,
-   "wert": 603.58
+   "kurs": 63.15,
+   "wert": 603.34
   },
   {
    "id": "pea05ce2f",
@@ -143,8 +143,8 @@
    "ausstiegsplan": "Take-Profit bei Bid ≥0,90 (dann sind ~155% realisiert); sonst Halten bis zur Abrechnung, die nach \"consensus of credible reporting\" faktisch sofort erfolgen kann.",
    "entscheidung_id": "d91166534",
    "invalidierung": "Keine Abrechnung bis 05.12. bei Marktpreis <0,40, oder credible Quelle meldet, dass die Reise vor Markterstellung begann.",
-   "kurs": 0.321,
-   "wert": 368.74
+   "kurs": 0.018500000000000003,
+   "wert": 19.54
   }
  ],
  "realisiert": 264.6958029817607,
@@ -152,7 +152,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796147613.4958842,
+ "letzter_tick": 1796148513.9733324,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
