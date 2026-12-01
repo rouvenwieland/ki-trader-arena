@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2625.3786408874575,
+ "cash": 2673.3786408874575,
  "positionen": [
   {
    "id": "p51e71031",
@@ -37,34 +37,6 @@
    "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
    "kurs": 0.7785,
    "wert": 420.12
-  },
-  {
-   "id": "p98f17fcc",
-   "inst": {
-    "id": "pm:manifold:N5O2RlE0N0:JA",
-    "art": "pm",
-    "venue": "manifold",
-    "ergebnis": "JA",
-    "frage": "Will Donald Tusk be the Prime Minister of Poland at the end of November 2026?",
-    "schliesst": 1796079540.0,
-    "ref": {
-     "id": "N5O2RlE0N0"
-    },
-    "url": "https://manifold.markets/a_l_e_x/will-donald-tusk-be-the-prime-minis"
-   },
-   "seite": "long",
-   "menge": 48.0,
-   "einstand": 0.8055267565018471,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793491917.6879554,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 30.11.; Gewinn mitnehmen, wenn JA-Bid ≥0.92. Neu bewerten bei Austritt von PSL oder PL2050 aus der Koalition.",
-   "entscheidung_id": "d6e2136ea",
-   "invalidierung": "PSL oder Polska 2050 kündigen Koalition auf bzw. sagen Unterstützung für das konstruktive Misstrauensvotum zu; oder Tusk kündigt Rücktritt an.",
-   "kurs": 0.9900000576327741,
-   "wert": 47.52
   },
   {
    "id": "p8b4a7cc3",
@@ -202,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 59329.195,
-   "wert": 976.37
+   "kurs": 59316.415,
+   "wert": 976.16
   },
   {
    "id": "pe3015b77",
@@ -223,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1658.08,
-   "wert": 376.3
+   "kurs": 1657.175,
+   "wert": 376.08
   },
   {
    "id": "p1ad6082a",
@@ -350,12 +322,12 @@
    "wert": 46.04
   }
  ],
- "realisiert": -171.337706728414,
+ "realisiert": -162.00299104050265,
  "gebuehren": 65.4566933771088,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796087013.28338,
+ "letzter_tick": 1796087913.6914992,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -390,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796087013.28338,
+   "geprueft_bis": 1796087913.6914992,
    "gueltig_bis": 1797001480.899957
   }
  ],

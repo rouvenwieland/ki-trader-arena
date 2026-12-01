@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel_rm",
  "waehrung": "USD",
  "start_kapital": 11156.327353966788,
- "cash": 1503.637166273734,
+ "cash": 2032.637166273734,
  "positionen": [
   {
    "id": "pe8186cc2",
@@ -73,34 +73,6 @@
    "wert": 1247.82
   },
   {
-   "id": "pa832233e",
-   "inst": {
-    "id": "pm:manifold:N5O2RlE0N0:JA",
-    "art": "pm",
-    "venue": "manifold",
-    "ergebnis": "JA",
-    "frage": "Will Donald Tusk be the Prime Minister of Poland at the end of November 2026?",
-    "schliesst": 1796079540.0,
-    "ref": {
-     "id": "N5O2RlE0N0"
-    },
-    "url": "https://manifold.markets/a_l_e_x/will-donald-tusk-be-the-prime-minis"
-   },
-   "seite": "long",
-   "menge": 529.0,
-   "einstand": 0.7957698054306706,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793513593.0883765,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Ende November. Verkauf bei Kurs <0.55 oder Koalitionsbruch/Rücktrittsankündigung; Gewinn mitnehmen ≥0.95.",
-   "entscheidung_id": "d34bf6b87",
-   "invalidierung": "PSL oder Polen 2050 verlassen die Koalition bzw. unterstützen ein Misstrauensvotum; Tusk kündigt Rücktritt/Vertrauensfrage an.",
-   "kurs": 0.9900000576327741,
-   "wert": 523.7
-  },
-  {
    "id": "pea9d23a3",
    "inst": {
     "id": "stock:SPY",
@@ -139,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 59329.195,
-   "wert": 841.95
+   "kurs": 59316.415,
+   "wert": 841.77
   },
   {
    "id": "p994b6370",
@@ -317,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.8225,
-   "wert": 403.44
+   "kurs": 0.812,
+   "wert": 398.52
   },
   {
    "id": "p75b03ffe",
@@ -512,12 +484,12 @@
    "wert": 37.6
   }
  ],
- "realisiert": -554.1919806830005,
+ "realisiert": -446.15420775582515,
  "gebuehren": 59.73851633920157,
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796087013.28338,
+ "letzter_tick": 1796087913.6914992,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
