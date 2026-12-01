@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2923.1755692732863,
+ "cash": 2756.2698592732863,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.1105,
-   "wert": 26.75
+   "kurs": 0.11449999999999999,
+   "wert": 27.75
   },
   {
    "id": "pcd4d06c5",
@@ -226,7 +226,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9375,
-   "wert": 326.08
+   "wert": 325.73
   },
   {
    "id": "p1f028824",
@@ -289,8 +289,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7755000000000001,
-   "wert": 159.44
+   "kurs": 0.7775000000000001,
+   "wert": 160.06
   },
   {
    "id": "p21e9c816",
@@ -481,8 +481,8 @@
    "gebuehren": 0.17475,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9784999999999999,
-   "wert": 166.26
+   "kurs": 0.978,
+   "wert": 166.09
   },
   {
    "id": "p0abe393e",
@@ -705,7 +705,7 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9724999999999999,
+   "kurs": 0.971,
    "wert": 164.43
   },
   {
@@ -801,8 +801,8 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.48,
-   "wert": 178.2
+   "kurs": 0.49,
+   "wert": 182.16
   },
   {
    "id": "p5cae1f33",
@@ -833,8 +833,8 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.913,
-   "wert": 158.69
+   "kurs": 0.914,
+   "wert": 158.86
   },
   {
    "id": "p9176f163",
@@ -931,13 +931,45 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.645,
    "wert": 167.04
+  },
+  {
+   "id": "pb3fdbec8",
+   "inst": {
+    "id": "pm:polymarket:7217539:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
+    "schliesst": 1796144400.0,
+    "ref": {
+     "id": "7217539",
+     "token_ja": "17315114404794016502431360896888072167893755718948444869293035941445703138964",
+     "token_nein": "50110634937272603003592701536798392721080203893825954411039567717723525780898",
+     "tick": 0.001,
+     "condition": "0x74def80c1dac0f8ea282f568e1ee7f373b883016abecd21e3235d55b0d1097bc",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/elon-musk-of-tweets-november-24-december-1-2026"
+   },
+   "seite": "long",
+   "menge": 361.0,
+   "einstand": 0.4598588088642659,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796113213.3435004,
+   "gebuehren": 0.89668,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.4505,
+   "wert": 149.81
   }
  ],
  "realisiert": -3110.03589,
- "gebuehren": 304.5011199999999,
+ "gebuehren": 305.3977999999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796112312.6392584,
- "kontrolle_bis": 1796065419.4636285
+ "letzter_tick": 1796113213.3435004,
+ "kontrolle_bis": 1796112407.9037693
 }
