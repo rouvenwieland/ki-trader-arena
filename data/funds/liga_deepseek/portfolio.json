@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 59463.005000000005,
-   "wert": 709.26,
+   "kurs": 59536.075,
+   "wert": 710.13,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 738.34,
-   "wert": 2303.17,
+   "kurs": 739.25,
+   "wert": 2306.0,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 95.209,
-   "wert": 2199.59,
+   "kurs": 95.215,
+   "wert": 2199.73,
    "invalidierung": "10J über 5,20% oder Fed +50bp im Dezember mit 2J über 4,90% → AGG-Anteil auf 10% zurücknehmen."
   },
   {
@@ -88,8 +88,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 79.855,
-   "wert": 1272.56
+   "kurs": 79.865,
+   "wert": 1272.72
   },
   {
    "id": "p4d7b7307",
@@ -109,8 +109,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 64.12,
-   "wert": 612.61
+   "kurs": 63.97,
+   "wert": 611.17
   },
   {
    "id": "pe8c8fb0a",
@@ -130,8 +130,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 57.385,
-   "wert": 732.73
+   "kurs": 57.475,
+   "wert": 733.88
   }
  ],
  "realisiert": -265.4193671675475,
@@ -139,7 +139,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796226529.2114763,
+ "letzter_tick": 1796227428.894644,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
