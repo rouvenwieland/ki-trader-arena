@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3403.1967875503224,
+ "cash": 2646.184536591876,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 59434.045,
-   "wert": 708.92,
+   "kurs": 59260.205,
+   "wert": 706.84,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -35,17 +35,17 @@
     "symbol": "SPY"
    },
    "seite": "long",
-   "menge": 2.5753223055642525,
-   "einstand": 754.6530945894278,
+   "menge": 3.11972713889279,
+   "einstand": 751.894595102104,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793820796.9785986,
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
-   "entscheidung_id": "d14c1f726",
-   "kurs": 740.44,
-   "wert": 1906.66,
+   "entscheidung_id": "d77d24766",
+   "kurs": 738.69,
+   "wert": 2304.26,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -57,7 +57,7 @@
     "symbol": "AGG"
    },
    "seite": "long",
-   "menge": 27.08224961722391,
+   "menge": 23.1066009651355,
    "einstand": 96.20299894043082,
    "hebel": 1.0,
    "marge": 0.0,
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 95.185,
-   "wert": 2577.39,
+   "kurs": 95.21,
+   "wert": 2199.61,
    "invalidierung": "10J über 5,20% oder Fed +50bp im Dezember mit 2J über 4,90% → AGG-Anteil auf 10% zurücknehmen."
   },
   {
@@ -88,8 +88,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 79.79,
-   "wert": 1271.53
+   "kurs": 79.855,
+   "wert": 1272.56
   },
   {
    "id": "p4d7b7307",
@@ -109,16 +109,37 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 64.11,
-   "wert": 612.51
+   "kurs": 64.02,
+   "wert": 611.65
+  },
+  {
+   "id": "pe8c8fb0a",
+   "inst": {
+    "id": "stock:XLF",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "XLF"
+   },
+   "seite": "long",
+   "menge": 12.770495980662144,
+   "einstand": 57.413744179869774,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796224729.2621741,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Rebalancing-Regel",
+   "entscheidung_id": "d77d24766",
+   "kurs": 57.4,
+   "wert": 732.92
   }
  ],
- "realisiert": -261.3708088961024,
+ "realisiert": -265.4193671675475,
  "gebuehren": 262.06444139529924,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796223828.5953827,
+ "letzter_tick": 1796224729.2621741,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
