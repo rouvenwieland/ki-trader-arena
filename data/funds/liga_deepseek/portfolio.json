@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 59426.985,
-   "wert": 708.83,
+   "kurs": 59200.365000000005,
+   "wert": 706.13,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -109,8 +109,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 63.62,
-   "wert": 607.92
+   "kurs": 63.64,
+   "wert": 608.11
   },
   {
    "id": "pe8c8fb0a",
@@ -139,7 +139,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796246447.5675113,
+ "letzter_tick": 1796247347.9515996,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
