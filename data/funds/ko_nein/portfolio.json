@@ -33,8 +33,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.062,
-   "wert": 36.42
+   "kurs": 0.0605,
+   "wert": 35.82
   },
   {
    "id": "pf49ce1c2",
@@ -65,8 +65,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9835,
-   "wert": 216.26
+   "kurs": 0.9844999999999999,
+   "wert": 216.48
   },
   {
    "id": "p722ad016",
@@ -97,7 +97,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.94,
+   "kurs": 0.9390000000000001,
    "wert": 260.21
   },
   {
@@ -353,8 +353,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.58,
-   "wert": 114.57
+   "kurs": 0.59,
+   "wert": 116.58
   },
   {
    "id": "pd54b5964",
@@ -546,7 +546,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.743,
-   "wert": 133.86
+   "wert": 134.05
   },
   {
    "id": "pf5e1aa21",
@@ -641,8 +641,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.998,
-   "wert": 191.42
+   "kurs": 0.9984999999999999,
+   "wert": 191.62
   },
   {
    "id": "p88372306",
@@ -705,7 +705,7 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.937,
+   "kurs": 0.938,
    "wert": 156.52
   },
   {
@@ -833,7 +833,7 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.908,
+   "kurs": 0.909,
    "wert": 157.64
   },
   {
@@ -961,8 +961,8 @@
    "gebuehren": 0.55088,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.961,
-   "wert": 238.04
+   "kurs": 0.9635,
+   "wert": 239.29
   }
  ],
  "realisiert": -3070.45202,
@@ -970,6 +970,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796174837.4879189,
+ "letzter_tick": 1796175738.1574082,
  "kontrolle_bis": 1796137813.9930916
 }
