@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 59441.445,
-   "wert": 709.0,
+   "kurs": 59514.395000000004,
+   "wert": 709.87,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 740.49,
-   "wert": 2309.87,
+   "kurs": 740.8,
+   "wert": 2310.84,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 95.225,
-   "wert": 2199.96,
+   "kurs": 95.22,
+   "wert": 2199.85,
    "invalidierung": "10J über 5,20% oder Fed +50bp im Dezember mit 2J über 4,90% → AGG-Anteil auf 10% zurücknehmen."
   },
   {
@@ -88,8 +88,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 79.88,
-   "wert": 1272.96
+   "kurs": 79.855,
+   "wert": 1272.56
   },
   {
    "id": "p4d7b7307",
@@ -109,8 +109,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 63.875,
-   "wert": 610.27
+   "kurs": 63.845,
+   "wert": 609.98
   },
   {
    "id": "pe8c8fb0a",
@@ -130,8 +130,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 57.41,
-   "wert": 733.05
+   "kurs": 57.42,
+   "wert": 733.18
   }
  ],
  "realisiert": -265.4193671675475,
@@ -139,7 +139,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796234629.3618271,
+ "letzter_tick": 1796235529.4893973,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
