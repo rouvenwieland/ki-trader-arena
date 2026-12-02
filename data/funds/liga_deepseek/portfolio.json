@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 59521.615000000005,
-   "wert": 709.96,
+   "kurs": 59743.145000000004,
+   "wert": 712.6,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -143,7 +143,7 @@
    "ausstiegsplan": "Halten bis zur Resolution (JA-Auszahlung 1,00). Teilverkauf nur, falls Bid ≥0,85 vor Abrechnung erreicht ist und die Restgewinn-Rechnung (wie 27.11. bei 55k-Nov-NEIN) negativ wird.",
    "entscheidung_id": "df6981c83",
    "invalidierung": "Wenn markt_details/orderfluss ein anderes Creation-Datum oder eine andere Regel zeigen, oder wenn der Preis bis 15.12. nicht über 0,15 steigt, schließe ich zum Bid.",
-   "kurs": 0.0405,
+   "kurs": 0.044,
    "wert": 164.54
   }
  ],
@@ -152,7 +152,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796172137.4882247,
+ "letzter_tick": 1796173037.4027348,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
