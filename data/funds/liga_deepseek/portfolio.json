@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3302.078977550322,
+ "cash": 3403.1967875503224,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -111,50 +111,25 @@
    "entscheidung_id": "d960e1788",
    "kurs": 63.09,
    "wert": 602.86
-  },
-  {
-   "id": "pea05ce2f",
-   "inst": {
-    "id": "pm:polymarket:7492178:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Kim Jong Un visits China by December 31, 2026?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "7492178",
-     "token_ja": "683852179409136397638423001302426253563810479053792867073675586383114141696",
-     "token_nein": "683852179409136397638423001302426253563810479053792867073675586383114141697",
-     "tick": 0.001,
-     "condition": "0x01830bef19aa396d49ea8fbc5b042846a5000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/kim-jong-un-visits-china-by"
-   },
-   "seite": "long",
-   "menge": 4986.0,
-   "einstand": 0.12578909383831993,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796138022.0399938,
-   "gebuehren": 4.54876,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Resolution (JA-Auszahlung 1,00). Teilverkauf nur, falls Bid ≥0,85 vor Abrechnung erreicht ist und die Restgewinn-Rechnung (wie 27.11. bei 55k-Nov-NEIN) negativ wird.",
-   "entscheidung_id": "df6981c83",
-   "invalidierung": "Wenn markt_details/orderfluss ein anderes Creation-Datum oder eine andere Regel zeigen, oder wenn der Preis bis 15.12. nicht über 0,15 steigt, schließe ich zum Bid.",
-   "kurs": 0.039,
-   "wert": 169.52
   }
  ],
- "realisiert": 264.6958029817607,
- "gebuehren": 261.06417139529924,
+ "realisiert": -261.3708088961024,
+ "gebuehren": 262.06444139529924,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
  "letzter_tick": 1796174837.4879189,
  "rebalancing": {
   "ziele": {
+   "spot:BTC-USD": {
+    "inst": {
+     "id": "spot:BTC-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "BTC-USD"
+    },
+    "anteil": 0.07
+   },
    "stock:SPY": {
     "inst": {
      "id": "stock:SPY",
@@ -162,7 +137,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.17
+    "anteil": 0.3
    },
    "stock:AGG": {
     "inst": {
@@ -171,7 +146,7 @@
      "venue": "yahoo",
      "symbol": "AGG"
     },
-    "anteil": 0.22
+    "anteil": 0.18
    },
    "stock:TLT": {
     "inst": {
@@ -180,7 +155,7 @@
      "venue": "yahoo",
      "symbol": "TLT"
     },
-    "anteil": 0.1
+    "anteil": 0.12
    },
    "stock:XLE": {
     "inst": {
@@ -189,21 +164,12 @@
      "venue": "yahoo",
      "symbol": "XLE"
     },
-    "anteil": 0.045
-   },
-   "spot:BTC-USD": {
-    "inst": {
-     "id": "spot:BTC-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "BTC-USD"
-    },
     "anteil": 0.06
    }
   },
-  "schwelle_pp": 2.5,
-  "seit": 1796137813.9930916,
-  "entscheidung_id": "d220d4a79"
+  "schwelle_pp": 4.0,
+  "seit": 1796174926.1538577,
+  "entscheidung_id": "d9f9b4e2c"
  },
  "auftraege": []
 }
