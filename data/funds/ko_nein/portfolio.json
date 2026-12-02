@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2793.0396692732857,
+ "cash": 2625.7396692732855,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.905,
-   "wert": 250.48
+   "kurs": 0.89,
+   "wert": 245.2
   },
   {
    "id": "pdcfb5d53",
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.139,
-   "wert": 33.75
+   "kurs": 0.166,
+   "wert": 40.5
   },
   {
    "id": "pcd4d06c5",
@@ -161,8 +161,8 @@
    "gebuehren": 1.04341,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.475,
-   "wert": 85.54
+   "kurs": 0.485,
+   "wert": 87.36
   },
   {
    "id": "p7e5c2e70",
@@ -225,8 +225,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.937,
-   "wert": 324.68
+   "kurs": 0.9390000000000001,
+   "wert": 325.38
   },
   {
    "id": "p1f028824",
@@ -289,8 +289,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7344999999999999,
-   "wert": 151.2
+   "kurs": 0.7335,
+   "wert": 151.0
   },
   {
    "id": "p21e9c816",
@@ -353,8 +353,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.605,
-   "wert": 120.6
+   "kurs": 0.59,
+   "wert": 116.58
   },
   {
    "id": "pd54b5964",
@@ -481,8 +481,8 @@
    "gebuehren": 0.17475,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9575,
-   "wert": 162.69
+   "kurs": 0.9584999999999999,
+   "wert": 162.86
   },
   {
    "id": "p0abe393e",
@@ -609,8 +609,8 @@
    "gebuehren": 0.39931,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9824999999999999,
-   "wert": 173.81
+   "kurs": 0.9784999999999999,
+   "wert": 172.75
   },
   {
    "id": "pf2dd9992",
@@ -705,7 +705,7 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9450000000000001,
+   "kurs": 0.946,
    "wert": 156.52
   },
   {
@@ -833,8 +833,8 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9095,
-   "wert": 157.99
+   "kurs": 0.9085000000000001,
+   "wert": 157.47
   },
   {
    "id": "p9176f163",
@@ -963,6 +963,38 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9715,
    "wert": 240.53
+  },
+  {
+   "id": "pa7ff9249",
+   "inst": {
+    "id": "pm:polymarket:7276615:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+    "schliesst": 1798779540.0,
+    "ref": {
+     "id": "7276615",
+     "token_ja": "114802316518415579416464234749380818618474758480710224519857047611528293223832",
+     "token_nein": "46807015768485011453353337490703995184311819415093969955388320911741004119149",
+     "tick": 0.01,
+     "condition": "0x8715e08c49db26dfdaa915c5bf9919e53c57d9ec5b20729f2b70514df3fbef1c",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026"
+   },
+   "seite": "long",
+   "menge": 239.0,
+   "einstand": 0.7,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796239128.9773996,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.695,
+   "wert": 164.91
   }
  ],
  "realisiert": -3070.45202,
@@ -970,6 +1002,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796238229.025528,
- "kontrolle_bis": 1796137813.9930916
+ "letzter_tick": 1796239128.9773996,
+ "kontrolle_bis": 1796238338.7086585
 }
