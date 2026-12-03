@@ -35,7 +35,7 @@
    "ausstiegsplan": "NEIN-Bid ≥0,93 oder P erreicht → verkaufen; sonst halten bis zur Wahl (April/Mai 2027).",
    "entscheidung_id": "d860a2331",
    "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
-   "kurs": 0.754,
+   "kurs": 0.753,
    "wert": 406.08
   },
   {
@@ -69,8 +69,8 @@
    "ausstiegsplan": "Bid ≥0,70 verkaufen (P erreicht); Neubewertung nach NVDA-Zahlen 19.11.; schließen, wenn Apple-Vorsprung <3 %.",
    "entscheidung_id": "d7e53ef04",
    "invalidierung": "NVDA-Marktkap. kommt auf <3 % Abstand zu Apple, oder Apple fällt >8 % relativ.",
-   "kurs": 0.947,
-   "wert": 148.52
+   "kurs": 0.9475,
+   "wert": 148.68
   },
   {
    "id": "pb60e44cc",
@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 739.43,
-   "wert": 1917.99
+   "kurs": 738.67,
+   "wert": 1916.02
   },
   {
    "id": "p5fe9ac51",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 673.031,
-   "wert": 1073.0
+   "kurs": 672.02,
+   "wert": 1071.38
   },
   {
    "id": "p5106387a",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 343.015,
-   "wert": 1020.13
+   "kurs": 343.64,
+   "wert": 1021.99
   },
   {
    "id": "p72af4e36",
@@ -153,8 +153,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.215,
-   "wert": 1093.34
+   "kurs": 95.235,
+   "wert": 1093.57
   },
   {
    "id": "p3e7ff11c",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 52191.285,
-   "wert": 858.9
+   "kurs": 51805.505000000005,
+   "wert": 852.55
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1590.645,
-   "wert": 360.99
+   "kurs": 1576.145,
+   "wert": 357.69
   },
   {
    "id": "p1ad6082a",
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796321777.2740598,
+ "letzter_tick": 1796322677.0339892,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796321777.2740598,
+   "geprueft_bis": 1796322677.0339892,
    "gueltig_bis": 1797001480.899957
   }
  ],
