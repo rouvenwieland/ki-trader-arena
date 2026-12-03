@@ -2,7 +2,7 @@
  "fonds_id": "ko_shannon",
  "waehrung": "USD",
  "start_kapital": 11178.924086231085,
- "cash": 5054.410425488617,
+ "cash": 4590.08702225437,
  "positionen": [
   {
    "id": "peb117b3d",
@@ -13,24 +13,24 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.07958784059258865,
-   "einstand": 76493.9179268523,
+   "menge": 0.08848954441743186,
+   "einstand": 74014.84399253322,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793527902.881928,
-   "gebuehren": 36.52791447758928,
+   "gebuehren": 39.29723895015934,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
-   "kurs": 52401.235,
-   "wert": 4170.5
+   "kurs": 51839.89,
+   "wert": 4587.22
   }
  ],
  "realisiert": 0.0,
- "gebuehren": 36.52791447758928,
+ "gebuehren": 39.29723895015934,
  "funding": 0.0,
  "erstellt": 1793527902.881928,
  "start_fx": 1.1178924086231086,
- "letzter_tick": 1796298974.4634206,
+ "letzter_tick": 1796299875.0131989,
  "rebalancing": {
   "ziele": {
    "spot:BTC-USD": {
