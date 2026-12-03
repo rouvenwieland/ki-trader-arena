@@ -35,8 +35,8 @@
    "ausstiegsplan": "NEIN-Bid ≥0,93 oder P erreicht → verkaufen; sonst halten bis zur Wahl (April/Mai 2027).",
    "entscheidung_id": "d860a2331",
    "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
-   "kurs": 0.7484999999999999,
-   "wert": 401.76
+   "kurs": 0.747,
+   "wert": 400.14
   },
   {
    "id": "p8b4a7cc3",
@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 738.15,
-   "wert": 1914.67
+   "kurs": 737.715,
+   "wert": 1913.55
   },
   {
    "id": "p5fe9ac51",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 670.9,
-   "wert": 1069.6
+   "kurs": 670.45,
+   "wert": 1068.88
   },
   {
    "id": "p5106387a",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 344.78,
-   "wert": 1025.38
+   "kurs": 344.125,
+   "wert": 1023.43
   },
   {
    "id": "p72af4e36",
@@ -153,8 +153,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.315,
-   "wert": 1094.49
+   "kurs": 95.28,
+   "wert": 1094.08
   },
   {
    "id": "p3e7ff11c",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 51599.125,
-   "wert": 849.16
+   "kurs": 51354.915,
+   "wert": 845.14
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1574.905,
-   "wert": 357.42
+   "kurs": 1571.2649999999999,
+   "wert": 356.6
   },
   {
    "id": "p1ad6082a",
@@ -318,8 +318,8 @@
    "ausstiegsplan": "Halten bis Jahresende; verkaufen bei Bid ≥0,93 oder wenn Lead <12 %.",
    "entscheidung_id": "dca6a2ef3",
    "invalidierung": "AAPL-Marktkap. fällt unter 1,15× MSFT-Marktkap. laut companiesmarketcap.",
-   "kurs": 0.7826620735031216,
-   "wert": 46.04
+   "kurs": 0.8872502460249366,
+   "wert": 52.29
   }
  ],
  "realisiert": -162.00299104050265,
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796327177.269687,
+ "letzter_tick": 1796328077.141357,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796327177.269687,
+   "geprueft_bis": 1796328077.141357,
    "gueltig_bis": 1797001480.899957
   }
  ],
