@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 52947.665,
-   "wert": 631.55,
+   "kurs": 52308.935,
+   "wert": 623.93,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 738.436,
-   "wert": 2303.46,
+   "kurs": 738.83,
+   "wert": 2304.69,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 95.266,
-   "wert": 2200.91,
+   "kurs": 95.27,
+   "wert": 2201.01,
    "invalidierung": "10J über 5,20% oder Fed +50bp im Dezember mit 2J über 4,90% → AGG-Anteil auf 10% zurücknehmen."
   },
   {
@@ -88,8 +88,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 79.905,
-   "wert": 1273.36
+   "kurs": 79.91,
+   "wert": 1273.44
   },
   {
    "id": "p4d7b7307",
@@ -109,8 +109,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.965,
-   "wert": 601.57
+   "kurs": 62.93,
+   "wert": 601.24
   },
   {
    "id": "pe8c8fb0a",
@@ -130,8 +130,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 56.48,
-   "wert": 721.18
+   "kurs": 56.51,
+   "wert": 721.56
   },
   {
    "id": "p592925f9",
@@ -165,7 +165,7 @@
    "entscheidung_id": "de644f71f",
    "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr).",
    "kurs": 0.4,
-   "wert": 111.0
+   "wert": 114.0
   }
  ],
  "realisiert": -265.4193671675475,
@@ -173,7 +173,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796328976.6644928,
+ "letzter_tick": 1796329876.7821124,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
