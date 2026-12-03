@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2646.184536591876,
+ "cash": 2538.184536591876,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -132,6 +132,38 @@
    "entscheidung_id": "d77d24766",
    "kurs": 57.21,
    "wert": 730.6
+  },
+  {
+   "id": "p592925f9",
+   "inst": {
+    "id": "pm:polymarket:7489691:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "US x Iran effective ceasefire continues through December 7, 2026?",
+    "schliesst": 1796675340.0,
+    "ref": {
+     "id": "7489691",
+     "token_ja": "108277603435848313356579213623743574570896774202040663499311289056672680361066",
+     "token_nein": "47749294763210975399772211538905568749154187819345394767334399567488682953705",
+     "tick": 0.01,
+     "condition": "0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1
+    },
+    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130"
+   },
+   "seite": "long",
+   "menge": 300.0,
+   "einstand": 0.36,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796256574.1301312,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 (5 Tage, Auflösung kostenlos). Teilverkauf bei Bid 0,30 falls vorher Liquidität kommt (Gewinnmitnahme ~-17% auf den Einsatz... nein: bei Bid 0,30 wäre das ein Verlust, daher KEIN Verkauf unter 0,36; Halten). Kein Nachkauf.",
+   "entscheidung_id": "de644f71f",
+   "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr)."
   }
  ],
  "realisiert": -265.4193671675475,
@@ -158,7 +190,7 @@
      "venue": "yahoo",
      "symbol": "AGG"
     },
-    "anteil": 0.21
+    "anteil": 0.2
    },
    "stock:TLT": {
     "inst": {
@@ -198,8 +230,8 @@
    }
   },
   "schwelle_pp": 2.5,
-  "seit": 1796223924.0262015,
-  "entscheidung_id": "d77d24766"
+  "seit": 1796256432.3459225,
+  "entscheidung_id": "d4a390ed9"
  },
  "auftraege": []
 }
