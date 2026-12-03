@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 53754.565,
-   "wert": 641.17,
+   "kurs": 53881.435,
+   "wert": 642.69,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -164,8 +164,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 (5 Tage, Auflösung kostenlos). Teilverkauf bei Bid 0,30 falls vorher Liquidität kommt (Gewinnmitnahme ~-17% auf den Einsatz... nein: bei Bid 0,30 wäre das ein Verlust, daher KEIN Verkauf unter 0,36; Halten). Kein Nachkauf.",
    "entscheidung_id": "de644f71f",
    "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr).",
-   "kurs": 0.33999999999999997,
-   "wert": 99.0
+   "kurs": 0.345,
+   "wert": 102.0
   }
  ],
  "realisiert": -265.4193671675475,
@@ -173,7 +173,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796335392.8048527,
+ "letzter_tick": 1796336292.6570063,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
