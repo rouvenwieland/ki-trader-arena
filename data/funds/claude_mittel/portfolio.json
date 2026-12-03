@@ -35,8 +35,8 @@
    "ausstiegsplan": "NEIN-Bid ≥0,93 oder P erreicht → verkaufen; sonst halten bis zur Wahl (April/Mai 2027).",
    "entscheidung_id": "d860a2331",
    "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
-   "kurs": 0.7575000000000001,
-   "wert": 408.78
+   "kurs": 0.7565,
+   "wert": 408.24
   },
   {
    "id": "p8b4a7cc3",
@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 738.86,
-   "wert": 1916.73
+   "kurs": 735.07,
+   "wert": 1906.68
   },
   {
    "id": "p5fe9ac51",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 666.26,
-   "wert": 1062.32
+   "kurs": 667.38,
+   "wert": 1063.99
   },
   {
    "id": "p5106387a",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 335.41,
-   "wert": 997.65
+   "kurs": 344.95,
+   "wert": 1025.88
   },
   {
    "id": "p72af4e36",
@@ -153,8 +153,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.21,
-   "wert": 1093.46
+   "kurs": 95.255,
+   "wert": 1093.79
   },
   {
    "id": "p3e7ff11c",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 52721.175,
-   "wert": 867.62
+   "kurs": 53331.175,
+   "wert": 877.66
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1562.675,
-   "wert": 354.64
+   "kurs": 1575.8049999999998,
+   "wert": 357.62
   },
   {
    "id": "p1ad6082a",
@@ -262,7 +262,7 @@
    "ausstiegsplan": "Gewinn mitnehmen bei NEIN-Bid ≥0.78 (=P). Nach NVDA-Earnings neu rechnen. Sonst halten bis 31.12.",
    "entscheidung_id": "d1fa25bbb",
    "invalidierung": "NVDA-Marktkapitalisierung innerhalb 5 % von Apple (z. B. NVDA ≥200 bei AAPL ~349) nach den Earnings, oder NVDA-JA ≥0.45.",
-   "kurs": 0.9535,
+   "kurs": 0.9515,
    "wert": 407.03
   },
   {
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796307974.6264324,
+ "letzter_tick": 1796308874.7726781,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796307974.6264324,
+   "geprueft_bis": 1796308874.7726781,
    "gueltig_bis": 1797001480.899957
   }
  ],
