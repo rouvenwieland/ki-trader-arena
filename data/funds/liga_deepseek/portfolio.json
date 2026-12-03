@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 51805.505000000005,
-   "wert": 617.92,
+   "kurs": 51908.305,
+   "wert": 619.15,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 738.67,
-   "wert": 2304.19,
+   "kurs": 737.83,
+   "wert": 2301.57,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 95.235,
-   "wert": 2200.2,
+   "kurs": 95.275,
+   "wert": 2201.12,
    "invalidierung": "10J über 5,20% oder Fed +50bp im Dezember mit 2J über 4,90% → AGG-Anteil auf 10% zurücknehmen."
   },
   {
@@ -88,8 +88,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "ddc9288a4",
-   "kurs": 79.785,
-   "wert": 1271.45
+   "kurs": 79.9,
+   "wert": 1273.28
   },
   {
    "id": "p4d7b7307",
@@ -109,8 +109,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 63.165,
-   "wert": 603.48
+   "kurs": 63.215,
+   "wert": 603.96
   },
   {
    "id": "pe8c8fb0a",
@@ -130,8 +130,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 56.44,
-   "wert": 720.67
+   "kurs": 56.505,
+   "wert": 721.5
   },
   {
    "id": "p592925f9",
@@ -173,7 +173,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796322677.0339892,
+ "letzter_tick": 1796323576.4492316,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
