@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2795.4210620152908,
+ "cash": 3545.4210620152908,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 49681.145000000004,
-   "wert": 592.59,
+   "kurs": 49685.585,
+   "wert": 592.64,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 728.46,
-   "wert": 2574.95,
+   "kurs": 728.74,
+   "wert": 2575.93,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.79,
-   "wert": 599.9
+   "kurs": 62.73,
+   "wert": 599.33
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 56.445,
-   "wert": 720.73
+   "kurs": 56.395,
+   "wert": 720.1
   },
   {
    "id": "p592925f9",
@@ -121,7 +121,7 @@
    "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 (5 Tage, Auflösung kostenlos). Teilverkauf bei Bid 0,30 falls vorher Liquidität kommt (Gewinnmitnahme ~-17% auf den Einsatz... nein: bei Bid 0,30 wäre das ein Verlust, daher KEIN Verkauf unter 0,36; Halten). Kein Nachkauf.",
    "entscheidung_id": "de644f71f",
    "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr).",
-   "kurs": 0.315,
+   "kurs": 0.31,
    "wert": 90.0
   },
   {
@@ -142,42 +142,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 95.616,
-   "wert": 1547.21
-  },
-  {
-   "id": "p70f82f0a",
-   "inst": {
-    "id": "pm:polymarket:7494889:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Will Bitcoin dip to $50,000 in December?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "7494889",
-     "token_ja": "681113194397166992177788810512474681405071988341774677373751113486690156544",
-     "token_nein": "681113194397166992177788810512474681405071988341774677373751113486690156545",
-     "tick": 0.01,
-     "condition": "0x01817f147feddd9901b6cb9cafa5b8cd21000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026"
-   },
-   "seite": "long",
-   "menge": 750.0,
-   "einstand": 0.8784740000000002,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796397191.166073,
-   "gebuehren": 0.80068,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 31.12.2026. Teilverkauf bei Bid ≥0,95 nicht nötig (dann ist der Gewinn schon fast voll). Bei BTC über 56.000 prüfen, ob die These noch gilt.",
-   "entscheidung_id": "d8d140f2d",
-   "invalidierung": "BTC steigt über 56.000 und hält 5 Tage (2%-Marke strukturell unerreichbar).",
-   "kurs": 0.999,
-   "wert": 749.25
+   "kurs": 95.6,
+   "wert": 1546.95
   },
   {
    "id": "pa6e34ca3",
@@ -197,16 +163,16 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 276.665,
-   "wert": 723.48
+   "kurs": 276.54,
+   "wert": 723.16
   }
  ],
- "realisiert": -284.930655997816,
+ "realisiert": -193.78615599781614,
  "gebuehren": 262.86512139529924,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796408051.8934422,
+ "letzter_tick": 1796408952.088969,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
