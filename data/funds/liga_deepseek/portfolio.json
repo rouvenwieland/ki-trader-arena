@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 4127.663001063986,
+ "cash": 2795.4210620152908,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 51105.835,
-   "wert": 609.58,
+   "kurs": 50868.825,
+   "wert": 606.75,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -35,17 +35,17 @@
     "symbol": "SPY"
    },
    "seite": "long",
-   "menge": 3.11972713889279,
-   "einstand": 751.894595102104,
+   "menge": 3.535168705659666,
+   "einstand": 749.3584616526547,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793820796.9785986,
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
-   "entscheidung_id": "d77d24766",
-   "kurs": 729.18,
-   "wert": 2274.59,
+   "entscheidung_id": "da4b0a09a",
+   "kurs": 730.16,
+   "wert": 2580.95,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.345,
-   "wert": 595.65
+   "kurs": 62.41,
+   "wert": 596.27
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 56.815,
-   "wert": 725.46
+   "kurs": 56.89,
+   "wert": 726.42
   },
   {
    "id": "p592925f9",
@@ -121,8 +121,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 (5 Tage, Auflösung kostenlos). Teilverkauf bei Bid 0,30 falls vorher Liquidität kommt (Gewinnmitnahme ~-17% auf den Einsatz... nein: bei Bid 0,30 wäre das ein Verlust, daher KEIN Verkauf unter 0,36; Halten). Kein Nachkauf.",
    "entscheidung_id": "de644f71f",
    "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr).",
-   "kurs": 0.315,
-   "wert": 93.0
+   "kurs": 0.305,
+   "wert": 87.0
   },
   {
    "id": "p2b691401",
@@ -133,17 +133,17 @@
     "symbol": "AGG"
    },
    "seite": "long",
-   "menge": 12.985664048717558,
-   "einstand": 95.63559148991978,
+   "menge": 16.18415129586718,
+   "einstand": 95.65238942847182,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1796395146.5683107,
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
-   "entscheidung_id": "d7de5c6fc",
-   "kurs": 95.72,
-   "wert": 1242.78
+   "entscheidung_id": "da4b0a09a",
+   "kurs": 95.695,
+   "wert": 1548.48
   },
   {
    "id": "p70f82f0a",
@@ -175,7 +175,30 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026. Teilverkauf bei Bid ≥0,95 nicht nötig (dann ist der Gewinn schon fast voll). Bei BTC über 56.000 prüfen, ob die These noch gilt.",
    "entscheidung_id": "d8d140f2d",
-   "invalidierung": "BTC steigt über 56.000 und hält 5 Tage (2%-Marke strukturell unerreichbar)."
+   "invalidierung": "BTC steigt über 56.000 und hält 5 Tage (2%-Marke strukturell unerreichbar).",
+   "kurs": 0.885,
+   "wert": 660.0
+  },
+  {
+   "id": "pa6e34ca3",
+   "inst": {
+    "id": "stock:IWM",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "IWM"
+   },
+   "seite": "long",
+   "menge": 2.6153471290351744,
+   "einstand": 276.3221148977262,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796397847.2649648,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Rebalancing-Regel",
+   "entscheidung_id": "da4b0a09a",
+   "kurs": 276.26,
+   "wert": 722.43
   }
  ],
  "realisiert": -284.930655997816,
@@ -183,7 +206,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796396946.5307257,
+ "letzter_tick": 1796397847.2649648,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
