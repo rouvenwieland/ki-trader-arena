@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2538.184536591876,
+ "cash": 4787.3191810639855,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 51887.575,
-   "wert": 618.9,
+   "kurs": 51308.535,
+   "wert": 612.0,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,52 +44,9 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 739.18,
-   "wert": 2306.04,
+   "kurs": 734.97,
+   "wert": 2292.65,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
-  },
-  {
-   "id": "p565093a5",
-   "inst": {
-    "id": "stock:AGG",
-    "art": "stock",
-    "venue": "yahoo",
-    "symbol": "AGG"
-   },
-   "seite": "long",
-   "menge": 23.1066009651355,
-   "einstand": 96.20299894043082,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794234816.51331,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Rebalancing-Regel",
-   "entscheidung_id": "ddc9288a4",
-   "kurs": 95.23,
-   "wert": 2200.44,
-   "invalidierung": "10J über 5,20% oder Fed +50bp im Dezember mit 2J über 4,90% → AGG-Anteil auf 10% zurücknehmen."
-  },
-  {
-   "id": "pbf54ccd6",
-   "inst": {
-    "id": "stock:TLT",
-    "art": "stock",
-    "venue": "yahoo",
-    "symbol": "TLT"
-   },
-   "seite": "long",
-   "menge": 15.93778997915582,
-   "einstand": 80.78995199516244,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794497067.2939417,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Rebalancing-Regel",
-   "entscheidung_id": "ddc9288a4",
-   "kurs": 79.87,
-   "wert": 1272.95
   },
   {
    "id": "p4d7b7307",
@@ -109,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.83,
-   "wert": 600.37
+   "kurs": 62.57,
+   "wert": 597.8
   },
   {
    "id": "pe8c8fb0a",
@@ -130,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 56.6,
-   "wert": 722.81
+   "kurs": 56.97,
+   "wert": 727.44
   },
   {
    "id": "p592925f9",
@@ -166,14 +123,35 @@
    "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr).",
    "kurs": 0.31,
    "wert": 90.0
+  },
+  {
+   "id": "p2b691401",
+   "inst": {
+    "id": "stock:AGG",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "AGG"
+   },
+   "seite": "long",
+   "menge": 12.985664048717558,
+   "einstand": 95.63559148991978,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796395146.5683107,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Rebalancing-Regel",
+   "entscheidung_id": "d7de5c6fc",
+   "kurs": 95.61,
+   "wert": 1241.35
   }
  ],
- "realisiert": -265.4193671675475,
+ "realisiert": -284.930655997816,
  "gebuehren": 262.06444139529924,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796394247.203612,
+ "letzter_tick": 1796395146.5683107,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
@@ -226,56 +204,5 @@
   "seit": 1796371730.321948,
   "entscheidung_id": "d7de5c6fc"
  },
- "auftraege": [
-  {
-   "id": "af2c17d",
-   "entscheidung_id": "df2831cf2",
-   "inst": {
-    "id": "stock:TLT",
-    "art": "stock",
-    "venue": "yahoo",
-    "symbol": "TLT"
-   },
-   "aktion": "verkaufen",
-   "typ": "eroeffnung",
-   "seite": "long",
-   "betrag_usd": null,
-   "menge": 15.93779,
-   "hebel": 1.0,
-   "limit_preis": null,
-   "stop_preis": null,
-   "stop_loss": null,
-   "take_profit": null,
-   "ausstiegsplan": "",
-   "invalidierung": "Falsch, wenn 10J innerhalb von 5 Tagen wieder unter 4,85 fällt (dann war es ein Ausreißer und die Duration-These lebt).",
-   "erstellt": 1796342793.0745518,
-   "geprueft_bis": 1796342793.0745518,
-   "gueltig_bis": 1796418000.0
-  },
-  {
-   "id": "a6ae04a",
-   "entscheidung_id": "d506cfd73",
-   "inst": {
-    "id": "stock:AGG",
-    "art": "stock",
-    "venue": "yahoo",
-    "symbol": "AGG"
-   },
-   "aktion": "verkaufen",
-   "typ": "eroeffnung",
-   "seite": "long",
-   "betrag_usd": null,
-   "menge": 23.106601,
-   "hebel": 1.0,
-   "limit_preis": null,
-   "stop_preis": null,
-   "stop_loss": null,
-   "take_profit": null,
-   "ausstiegsplan": "Rest des AGG-Bestands (10%) bleibt als Ballast-Stabilisator; bei 10J über 5,20 komplett raus.",
-   "invalidierung": "10J fällt unter 4,85 innerhalb von 5 Tagen.",
-   "erstellt": 1796342796.2887373,
-   "geprueft_bis": 1796342796.2887373,
-   "gueltig_bis": 1796418000.0
-  }
- ]
+ "auftraege": []
 }
