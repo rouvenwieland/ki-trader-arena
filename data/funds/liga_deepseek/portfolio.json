@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 51190.725000000006,
-   "wert": 610.59,
+   "kurs": 51106.825,
+   "wert": 609.59,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 730.965,
-   "wert": 2583.8,
+   "kurs": 730.555,
+   "wert": 2582.35,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.63,
-   "wert": 598.37
+   "kurs": 62.67,
+   "wert": 598.76
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 56.8,
-   "wert": 725.27
+   "kurs": 56.73,
+   "wert": 724.37
   },
   {
    "id": "p592925f9",
@@ -142,8 +142,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 95.705,
-   "wert": 1548.65
+   "kurs": 95.7,
+   "wert": 1548.56
   },
   {
    "id": "p70f82f0a",
@@ -176,8 +176,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026. Teilverkauf bei Bid ≥0,95 nicht nötig (dann ist der Gewinn schon fast voll). Bei BTC über 56.000 prüfen, ob die These noch gilt.",
    "entscheidung_id": "d8d140f2d",
    "invalidierung": "BTC steigt über 56.000 und hält 5 Tage (2%-Marke strukturell unerreichbar).",
-   "kurs": 0.86,
-   "wert": 637.5
+   "kurs": 0.865,
+   "wert": 645.0
   },
   {
    "id": "pa6e34ca3",
@@ -197,8 +197,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 277.335,
-   "wert": 725.24
+   "kurs": 276.74,
+   "wert": 723.68
   }
  ],
  "realisiert": -284.930655997816,
@@ -206,7 +206,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796399647.3177261,
+ "letzter_tick": 1796400547.1976185,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
