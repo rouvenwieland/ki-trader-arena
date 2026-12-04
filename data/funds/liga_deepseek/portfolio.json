@@ -183,25 +183,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.2
-   },
-   "stock:AGG": {
-    "inst": {
-     "id": "stock:AGG",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "AGG"
-    },
-    "anteil": 0.2
-   },
-   "stock:TLT": {
-    "inst": {
-     "id": "stock:TLT",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "TLT"
-    },
-    "anteil": 0.1
+    "anteil": 0.22
    },
    "stock:XLE": {
     "inst": {
@@ -221,6 +203,15 @@
     },
     "anteil": 0.07
    },
+   "stock:IWM": {
+    "inst": {
+     "id": "stock:IWM",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "IWM"
+    },
+    "anteil": 0.06
+   },
    "spot:BTC-USD": {
     "inst": {
      "id": "spot:BTC-USD",
@@ -229,11 +220,71 @@
      "symbol": "BTC-USD"
     },
     "anteil": 0.06
+   },
+   "spot:ETH-USD": {
+    "inst": {
+     "id": "spot:ETH-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "ETH-USD"
+    },
+    "anteil": 0.03
    }
   },
-  "schwelle_pp": 3.0,
-  "seit": 1796310788.640234,
-  "entscheidung_id": "d4a74f98c"
+  "schwelle_pp": 4.0,
+  "seit": 1796342691.4845526,
+  "entscheidung_id": "d0e834cf3"
  },
- "auftraege": []
+ "auftraege": [
+  {
+   "id": "af2c17d",
+   "entscheidung_id": "df2831cf2",
+   "inst": {
+    "id": "stock:TLT",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "TLT"
+   },
+   "aktion": "verkaufen",
+   "typ": "eroeffnung",
+   "seite": "long",
+   "betrag_usd": null,
+   "menge": 15.93779,
+   "hebel": 1.0,
+   "limit_preis": null,
+   "stop_preis": null,
+   "stop_loss": null,
+   "take_profit": null,
+   "ausstiegsplan": "",
+   "invalidierung": "Falsch, wenn 10J innerhalb von 5 Tagen wieder unter 4,85 fällt (dann war es ein Ausreißer und die Duration-These lebt).",
+   "erstellt": 1796342793.0745518,
+   "geprueft_bis": 1796342793.0745518,
+   "gueltig_bis": 1796418000.0
+  },
+  {
+   "id": "a6ae04a",
+   "entscheidung_id": "d506cfd73",
+   "inst": {
+    "id": "stock:AGG",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "AGG"
+   },
+   "aktion": "verkaufen",
+   "typ": "eroeffnung",
+   "seite": "long",
+   "betrag_usd": null,
+   "menge": 23.106601,
+   "hebel": 1.0,
+   "limit_preis": null,
+   "stop_preis": null,
+   "stop_loss": null,
+   "take_profit": null,
+   "ausstiegsplan": "Rest des AGG-Bestands (10%) bleibt als Ballast-Stabilisator; bei 10J über 5,20 komplett raus.",
+   "invalidierung": "10J fällt unter 4,85 innerhalb von 5 Tagen.",
+   "erstellt": 1796342796.2887373,
+   "geprueft_bis": 1796342796.2887373,
+   "gueltig_bis": 1796418000.0
+  }
+ ]
 }
