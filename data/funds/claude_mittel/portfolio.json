@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 730.625,
-   "wert": 1895.16
+   "kurs": 732.055,
+   "wert": 1898.86
   },
   {
    "id": "p5fe9ac51",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 657.41,
-   "wert": 1048.09
+   "kurs": 659.35,
+   "wert": 1051.18
   },
   {
    "id": "p5106387a",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 344.025,
-   "wert": 1023.14
+   "kurs": 343.527,
+   "wert": 1021.66
   },
   {
    "id": "p72af4e36",
@@ -153,8 +153,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.665,
-   "wert": 1098.5
+   "kurs": 95.674,
+   "wert": 1098.6
   },
   {
    "id": "p3e7ff11c",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 50951.465,
-   "wert": 838.5
+   "kurs": 50630.994999999995,
+   "wert": 833.23
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1558.085,
-   "wert": 353.58
+   "kurs": 1552.96,
+   "wert": 352.43
   },
   {
    "id": "p1ad6082a",
@@ -262,7 +262,7 @@
    "ausstiegsplan": "Gewinn mitnehmen bei NEIN-Bid ≥0.78 (=P). Nach NVDA-Earnings neu rechnen. Sonst halten bis 31.12.",
    "entscheidung_id": "d1fa25bbb",
    "invalidierung": "NVDA-Marktkapitalisierung innerhalb 5 % von Apple (z. B. NVDA ≥200 bei AAPL ~349) nach den Earnings, oder NVDA-JA ≥0.45.",
-   "kurs": 0.9715,
+   "kurs": 0.972,
    "wert": 415.59
   },
   {
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796401446.7990444,
+ "letzter_tick": 1796402347.1567056,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796401446.7990444,
+   "geprueft_bis": 1796402347.1567056,
    "gueltig_bis": 1797001480.899957
   }
  ],
