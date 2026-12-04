@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 4787.3191810639855,
+ "cash": 4127.663001063986,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -144,10 +144,42 @@
    "entscheidung_id": "d7de5c6fc",
    "kurs": 95.72,
    "wert": 1242.78
+  },
+  {
+   "id": "p70f82f0a",
+   "inst": {
+    "id": "pm:polymarket:7494889:JA",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "JA",
+    "frage": "Will Bitcoin dip to $50,000 in December?",
+    "schliesst": 1798779600.0,
+    "ref": {
+     "id": "7494889",
+     "token_ja": "681113194397166992177788810512474681405071988341774677373751113486690156544",
+     "token_nein": "681113194397166992177788810512474681405071988341774677373751113486690156545",
+     "tick": 0.01,
+     "condition": "0x01817f147feddd9901b6cb9cafa5b8cd21000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026"
+   },
+   "seite": "long",
+   "menge": 750.0,
+   "einstand": 0.8784740000000002,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796397191.166073,
+   "gebuehren": 0.80068,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis Abrechnung 31.12.2026. Teilverkauf bei Bid ≥0,95 nicht nötig (dann ist der Gewinn schon fast voll). Bei BTC über 56.000 prüfen, ob die These noch gilt.",
+   "entscheidung_id": "d8d140f2d",
+   "invalidierung": "BTC steigt über 56.000 und hält 5 Tage (2%-Marke strukturell unerreichbar)."
   }
  ],
  "realisiert": -284.930655997816,
- "gebuehren": 262.06444139529924,
+ "gebuehren": 262.86512139529924,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
@@ -161,7 +193,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.22
+    "anteil": 0.25
    },
    "stock:AGG": {
     "inst": {
@@ -170,7 +202,7 @@
      "venue": "yahoo",
      "symbol": "AGG"
     },
-    "anteil": 0.12
+    "anteil": 0.15
    },
    "stock:XLF": {
     "inst": {
@@ -179,7 +211,7 @@
      "venue": "yahoo",
      "symbol": "XLF"
     },
-    "anteil": 0.07
+    "anteil": 0.08
    },
    "stock:XLE": {
     "inst": {
@@ -188,7 +220,16 @@
      "venue": "yahoo",
      "symbol": "XLE"
     },
-    "anteil": 0.06
+    "anteil": 0.07
+   },
+   "stock:IWM": {
+    "inst": {
+     "id": "stock:IWM",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "IWM"
+    },
+    "anteil": 0.07
    },
    "spot:BTC-USD": {
     "inst": {
@@ -200,9 +241,9 @@
     "anteil": 0.05
    }
   },
-  "schwelle_pp": 4.0,
-  "seit": 1796371730.321948,
-  "entscheidung_id": "d7de5c6fc"
+  "schwelle_pp": 2.0,
+  "seit": 1796397056.4659996,
+  "entscheidung_id": "da4b0a09a"
  },
  "auftraege": []
 }
