@@ -192,7 +192,7 @@
      "venue": "yahoo",
      "symbol": "AGG"
     },
-    "anteil": 0.18
+    "anteil": 0.12
    },
    "stock:XLF": {
     "inst": {
@@ -220,20 +220,11 @@
      "symbol": "BTC-USD"
     },
     "anteil": 0.05
-   },
-   "spot:ETH-USD": {
-    "inst": {
-     "id": "spot:ETH-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "ETH-USD"
-    },
-    "anteil": 0.02
    }
   },
-  "schwelle_pp": 3.0,
-  "seit": 1796362602.8213272,
-  "entscheidung_id": "dfa28ed70"
+  "schwelle_pp": 4.0,
+  "seit": 1796371730.321948,
+  "entscheidung_id": "d7de5c6fc"
  },
  "auftraege": [
   {
