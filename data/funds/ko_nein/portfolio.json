@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2159.543449273285,
+ "cash": 1992.1956292732852,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.1235,
-   "wert": 30.75
+   "kurs": 0.123,
+   "wert": 30.5
   },
   {
    "id": "p7e5c2e70",
@@ -193,7 +193,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.958,
+   "kurs": 0.9575,
    "wert": 333.04
   },
   {
@@ -226,7 +226,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9864999999999999,
-   "wert": 185.18
+   "wert": 185.37
   },
   {
    "id": "p9f764afd",
@@ -289,8 +289,8 @@
    "gebuehren": 1.85338,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.988,
-   "wert": 194.24
+   "kurs": 0.9864999999999999,
+   "wert": 193.85
   },
   {
    "id": "pc0b8a31d",
@@ -481,7 +481,7 @@
    "gebuehren": 1.73366,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.925,
+   "kurs": 0.9199999999999999,
    "wert": 188.1
   },
   {
@@ -513,7 +513,7 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7304999999999999,
+   "kurs": 0.73,
    "wert": 135.99
   },
   {
@@ -609,8 +609,8 @@
    "gebuehren": 3.9984,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.395,
-   "wert": 124.8
+   "kurs": 0.405,
+   "wert": 128.0
   },
   {
    "id": "p396ede21",
@@ -641,7 +641,7 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.933,
+   "kurs": 0.9319999999999999,
    "wert": 153.08
   },
   {
@@ -769,8 +769,8 @@
    "gebuehren": 0.49949,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.5714999999999999,
-   "wert": 99.35
+   "kurs": 0.591,
+   "wert": 102.31
   },
   {
    "id": "p9176f163",
@@ -1025,8 +1025,8 @@
    "gebuehren": 0.70912,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.5774999999999999,
-   "wert": 167.33
+   "kurs": 0.6125,
+   "wert": 177.48
   },
   {
    "id": "p839a6d64",
@@ -1057,15 +1057,47 @@
    "gebuehren": 0.30959,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7605,
-   "wert": 155.8
+   "kurs": 0.7865,
+   "wert": 161.13
+  },
+  {
+   "id": "p2b0d0787",
+   "inst": {
+    "id": "pm:polymarket:7468913:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Bitcoin dip to $50,000 November 30-December 6?",
+    "schliesst": 1796619600.0,
+    "ref": {
+     "id": "7468913",
+     "token_ja": "62030365566600687897367506162259319478207772734059317657938910842869167872761",
+     "token_nein": "106746525144668124491606185289098202864995105663104642127726290778983876759949",
+     "tick": 0.001,
+     "condition": "0xf539c49f03d24f089e1b65fecea7571433790d0954ca4add6045ae0c5f3812e1",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-november-30-december-6-2026"
+   },
+   "seite": "long",
+   "menge": 457.0,
+   "einstand": 0.36387308533916846,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796363413.3895388,
+   "gebuehren": 1.05782,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.3595,
+   "wert": 162.23
   }
  ],
  "realisiert": -3198.27502,
- "gebuehren": 310.9231099999999,
+ "gebuehren": 311.9809299999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796362513.7625973,
- "kontrolle_bis": 1796342691.4845526
+ "letzter_tick": 1796363413.3895388,
+ "kontrolle_bis": 1796362602.8213272
 }
