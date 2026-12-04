@@ -35,8 +35,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.; vorzeitig verkaufen, wenn NEIN-Preis auf ≥0.62 steigt (Gewinn mitnehmen) oder unter 0.38 fällt.",
    "entscheidung_id": "dbf84bba3",
    "invalidierung": "NVDA schließt wieder dauerhaft über Apple-Marktkap (NVDA >~210 bei AAPL ~343) oder starke NVDA-Zahlen mit Rally >8%; dann neu bewerten/verkaufen.",
-   "kurs": 0.9575,
-   "wert": 534.96
+   "kurs": 0.9584999999999999,
+   "wert": 535.52
   },
   {
    "id": "pbb4d5e0c",
@@ -70,7 +70,7 @@
    "entscheidung_id": "dce9924e1",
    "invalidierung": "NVDA-Marktkap > Apple −10 % (NVDA >~210 bei Apple ~355) oder Apple −20 % binnen Tagen",
    "kurs": 0.9524999999999999,
-   "wert": 1270.54
+   "wert": 1271.87
   },
   {
    "id": "pea9d23a3",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 50482.805,
-   "wert": 716.41
+   "kurs": 50997.435,
+   "wert": 723.71
   },
   {
    "id": "p994b6370",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.7575000000000001,
-   "wert": 370.48
+   "kurs": 0.7595000000000001,
+   "wert": 370.97
   },
   {
    "id": "p75b03ffe",
@@ -356,7 +356,7 @@
    "ausstiegsplan": "Bis Vereidigung halten; schließen, wenn beide Beine zusammen ≥0.97 verkaufbar.",
    "entscheidung_id": "d5f5d56d9",
    "invalidierung": "Nachweislich abweichende PredictIt-Regel, die Eisenkot-JA bei PredictIt und NEIN bei Polymarket zulässt.",
-   "kurs": 0.882,
+   "kurs": 0.8815,
    "wert": 616.7
   },
   {
@@ -480,8 +480,8 @@
    "ausstiegsplan": "Bis zur Abrechnung (~8.1.2027) halten. Verkauf, wenn NEIN ≥0,95 oder die Invalidierung eintritt.",
    "entscheidung_id": "dd841b112",
    "invalidierung": "NVDA-Marktkap innerhalb von 10 % zu Apple (NVDA >~195 bei Apple ~358) oder Polymarket NVDA-JA >0,25",
-   "kurs": 0.940002030832036,
-   "wert": 37.6
+   "kurs": 0.9500013070944633,
+   "wert": 38.0
   }
  ],
  "realisiert": -446.15420775582515,
@@ -489,7 +489,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796374326.651119,
+ "letzter_tick": 1796375227.2346573,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
