@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 47995.365000000005,
-   "wert": 572.48,
+   "kurs": 48245.354999999996,
+   "wert": 575.46,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -121,8 +121,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 (5 Tage, Auflösung kostenlos). Teilverkauf bei Bid 0,30 falls vorher Liquidität kommt (Gewinnmitnahme ~-17% auf den Einsatz... nein: bei Bid 0,30 wäre das ein Verlust, daher KEIN Verkauf unter 0,36; Halten). Kein Nachkauf.",
    "entscheidung_id": "de644f71f",
    "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr).",
-   "kurs": 0.335,
-   "wert": 99.0
+   "kurs": 0.33,
+   "wert": 96.0
   },
   {
    "id": "p2b691401",
@@ -197,8 +197,8 @@
    "ausstiegsplan": "Halten bis Touch oder Abrechnung 31.12.2026 (Auflösung kostenlos). Exit, wenn JA-Bid über 0,85 (Gewinnmitnahme) oder wenn BTC nachhaltig über 54.000 steigt und Restzeit unter 10 Tage. Kein Nachkauf.",
    "entscheidung_id": "d51b3454c",
    "invalidierung": "BTC schließt nachhaltig über 54.000, oder die Quantum-FUD/Metaplanet-Verkaufswelle ist beendet.",
-   "kurs": 0.661,
-   "wert": 457.1
+   "kurs": 0.648,
+   "wert": 450.1
   },
   {
    "id": "p3c4bcade",
@@ -227,7 +227,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796421551.5126948,
+ "letzter_tick": 1796422451.5590165,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
