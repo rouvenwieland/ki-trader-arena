@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten als Kern-Baustein gemäß Rebalancing-Regel (Ziel 7%). Trim bei BTC über 68.000 (Zielüberschreitung) oder Verkauf bei Tagesschluss unter 52.000 (Invalidierung der Kern-These, dann Cash).",
    "entscheidung_id": "d6d5e7a8d",
-   "kurs": 48703.744999999995,
-   "wert": 580.93,
+   "kurs": 48279.515,
+   "wert": 575.87,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 728.58,
-   "wert": 2575.37,
+   "kurs": 728.08,
+   "wert": 2573.89,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.91,
-   "wert": 601.05
+   "kurs": 62.9,
+   "wert": 601.04
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 56.425,
-   "wert": 720.48
+   "kurs": 56.44,
+   "wert": 720.77
   },
   {
    "id": "p592925f9",
@@ -142,8 +142,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 95.575,
-   "wert": 1546.55
+   "kurs": 95.585,
+   "wert": 1546.96
   },
   {
    "id": "pa6e34ca3",
@@ -163,8 +163,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 276.075,
-   "wert": 721.94
+   "kurs": 275.83,
+   "wert": 721.39
   },
   {
    "id": "paa596ae4",
@@ -197,8 +197,8 @@
    "ausstiegsplan": "Halten bis Touch oder Abrechnung 31.12.2026 (Auflösung kostenlos). Exit, wenn JA-Bid über 0,85 (Gewinnmitnahme) oder wenn BTC nachhaltig über 54.000 steigt und Restzeit unter 10 Tage. Kein Nachkauf.",
    "entscheidung_id": "d51b3454c",
    "invalidierung": "BTC schließt nachhaltig über 54.000, oder die Quantum-FUD/Metaplanet-Verkaufswelle ist beendet.",
-   "kurs": 0.6225,
-   "wert": 434.0
+   "kurs": 0.6465000000000001,
+   "wert": 450.1
   },
   {
    "id": "p3c4bcade",
@@ -218,8 +218,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 346.965,
-   "wert": 413.9
+   "kurs": 346.865,
+   "wert": 413.84
   }
  ],
  "realisiert": -193.78615599781614,
@@ -227,7 +227,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796417951.4487863,
+ "letzter_tick": 1796418852.1468837,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
