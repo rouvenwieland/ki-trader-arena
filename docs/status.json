@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1796410846.3394058,
+ "stand": 1796411201.4315956,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -444,8 +444,8 @@
    "rendite_pct": -3.06,
    "equity_eur": 10010.88,
    "max_drawdown_pct": -6.34,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.504,
    "rendite_ki_pct": [
@@ -503,8 +503,8 @@
    "rendite_pct": -3.29,
    "equity_eur": 9961.82,
    "max_drawdown_pct": -12.8,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.26,
    "rendite_ki_pct": [
@@ -798,8 +798,8 @@
    "rendite_pct": -9.28,
    "equity_eur": 9367.99,
    "max_drawdown_pct": -12.32,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.424,
    "rendite_ki_pct": [
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1796411008.9086607,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:701502:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.62
+  },
+  {
+   "ts": 1796411005.4654,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:701502:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.62
+  },
+  {
    "ts": 1796397191.1659138,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7494889:JA",
@@ -1254,20 +1268,6 @@
   },
   {
    "ts": 1796152507.400282,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7492178:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.7
-  },
-  {
-   "ts": 1796152503.2673306,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7492178:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.7
-  },
-  {
-   "ts": 1796138022.0397983,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7492178:JA",
    "aktion": "kaufen",

@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3545.4210620152908,
+ "cash": 3118.9110720152908,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -165,10 +165,42 @@
    "entscheidung_id": "da4b0a09a",
    "kurs": 276.21,
    "wert": 722.29
+  },
+  {
+   "id": "paa596ae4",
+   "inst": {
+    "id": "pm:polymarket:701502:JA",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "JA",
+    "frage": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "schliesst": 1798779600.0,
+    "ref": {
+     "id": "701502",
+     "token_ja": "9894510651052373088408067031031513212801618531203062911959630395716258202132",
+     "token_nein": "20326394798700413571801660749437036272627203479853632032510011746755865615562",
+     "tick": 0.001,
+     "condition": "0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
+   },
+   "seite": "long",
+   "menge": 700.0,
+   "einstand": 0.6069142857142856,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796411008.9088264,
+   "gebuehren": 1.66999,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis Touch oder Abrechnung 31.12.2026 (Auflösung kostenlos). Exit, wenn JA-Bid über 0,85 (Gewinnmitnahme) oder wenn BTC nachhaltig über 54.000 steigt und Restzeit unter 10 Tage. Kein Nachkauf.",
+   "entscheidung_id": "d51b3454c",
+   "invalidierung": "BTC schließt nachhaltig über 54.000, oder die Quantum-FUD/Metaplanet-Verkaufswelle ist beendet."
   }
  ],
  "realisiert": -193.78615599781614,
- "gebuehren": 262.86512139529924,
+ "gebuehren": 264.5351113952992,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
@@ -182,16 +214,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.25
-   },
-   "stock:AGG": {
-    "inst": {
-     "id": "stock:AGG",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "AGG"
-    },
-    "anteil": 0.15
+    "anteil": 0.24
    },
    "stock:XLF": {
     "inst": {
@@ -200,7 +223,7 @@
      "venue": "yahoo",
      "symbol": "XLF"
     },
-    "anteil": 0.08
+    "anteil": 0.09
    },
    "stock:XLE": {
     "inst": {
@@ -209,7 +232,7 @@
      "venue": "yahoo",
      "symbol": "XLE"
     },
-    "anteil": 0.07
+    "anteil": 0.08
    },
    "stock:IWM": {
     "inst": {
@@ -218,7 +241,7 @@
      "venue": "yahoo",
      "symbol": "IWM"
     },
-    "anteil": 0.07
+    "anteil": 0.08
    },
    "spot:BTC-USD": {
     "inst": {
@@ -227,12 +250,21 @@
      "venue": "coinbase",
      "symbol": "BTC-USD"
     },
-    "anteil": 0.05
+    "anteil": 0.09
+   },
+   "stock:GLD": {
+    "inst": {
+     "id": "stock:GLD",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "GLD"
+    },
+    "anteil": 0.04
    }
   },
-  "schwelle_pp": 2.0,
-  "seit": 1796397056.4659996,
-  "entscheidung_id": "da4b0a09a"
+  "schwelle_pp": 4.0,
+  "seit": 1796410857.2800045,
+  "entscheidung_id": "d9751a57e"
  },
  "auftraege": []
 }
