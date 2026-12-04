@@ -2,7 +2,7 @@
  "fonds_id": "liga_kimi",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2184.1309468676804,
+ "cash": 2074.0371067178653,
  "positionen": [
   {
    "id": "p0b5ac550",
@@ -55,17 +55,17 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.03946640096296908,
-   "einstand": 72306.36445711514,
+   "menge": 0.0418509394152798,
+   "einstand": 70801.49765063511,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793820796.9785986,
-   "gebuehren": 17.122031831034498,
+   "gebuehren": 17.778655132126836,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 46532.99,
-   "wert": 1836.41
+   "kurs": 45885.020000000004,
+   "wert": 1920.32
   },
   {
    "id": "p5a2259b8",
@@ -98,7 +98,7 @@
    "ausstiegsplan": "Halten bis 31.12. oder verkaufen bei JA ≥65¢ (Halbzeit-Hoch). Teilverkauf bei klarer Stabilisierung des Weißen Hauses hinter Hegseth.",
    "entscheidung_id": "db3939865",
    "invalidierung": "Konkrete, glaubwürdige Meldung, dass Hegseth explizit bestätigt bleibt (z. B. WH-Terminplan bis Q1 2027) oder Beruhigung der Berichterstattung über ≥2 Wochen.",
-   "kurs": 0.095,
+   "kurs": 0.1,
    "wert": 62.82
   },
   {
@@ -125,8 +125,8 @@
    "ausstiegsplan": "Verkauf bei Wertverdopplung (BTC ~67–68k) oder Halten bis 25.12. Halbierung der Position, wenn BTC über 80k zurückkehrt (Theta-Bremse).",
    "entscheidung_id": "d0fe400cd",
    "invalidierung": "BTC schließt 3 Tage in Folge über 80k mit fallender realisierter Vola (Abwärtstrend gebrochen).",
-   "kurs": 25546.835507999996,
-   "wert": 5750.02
+   "kurs": 26324.187435,
+   "wert": 6548.9
   },
   {
    "id": "p5a6a2ac6",
@@ -151,11 +151,11 @@
   }
  ],
  "realisiert": -720.1898157907458,
- "gebuehren": 83.7775505810345,
+ "gebuehren": 84.43417388212684,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796424368.8494022,
+ "letzter_tick": 1796425268.3810453,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
