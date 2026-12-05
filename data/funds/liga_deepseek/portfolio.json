@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 44751.065,
-   "wert": 959.23,
+   "kurs": 44658.755000000005,
+   "wert": 957.25,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -122,7 +122,7 @@
    "entscheidung_id": "de644f71f",
    "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr).",
    "kurs": 0.54,
-   "wert": 150.0
+   "wert": 156.0
   },
   {
    "id": "p2b691401",
@@ -193,7 +193,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796451472.9943767,
+ "letzter_tick": 1796452372.7666616,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
