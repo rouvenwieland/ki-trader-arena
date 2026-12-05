@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2673.3786408874575,
+ "cash": 2171.9064985758064,
  "positionen": [
   {
    "id": "p51e71031",
@@ -35,8 +35,8 @@
    "ausstiegsplan": "NEIN-Bid ≥0,93 oder P erreicht → verkaufen; sonst halten bis zur Wahl (April/Mai 2027).",
    "entscheidung_id": "d860a2331",
    "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
-   "kurs": 0.6859999999999999,
-   "wert": 368.28
+   "kurs": 0.6855,
+   "wert": 368.82
   },
   {
    "id": "p8b4a7cc3",
@@ -69,7 +69,7 @@
    "ausstiegsplan": "Bid ≥0,70 verkaufen (P erreicht); Neubewertung nach NVDA-Zahlen 19.11.; schließen, wenn Apple-Vorsprung <3 %.",
    "entscheidung_id": "d7e53ef04",
    "invalidierung": "NVDA-Marktkap. kommt auf <3 % Abstand zu Apple, oder Apple fällt >8 % relativ.",
-   "kurs": 0.9684999999999999,
+   "kurs": 0.9695,
    "wert": 151.82
   },
   {
@@ -165,17 +165,17 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.016456829709068213,
-   "einstand": 80252.75734200001,
+   "menge": 0.02826574236673475,
+   "einstand": 64360.14283440076,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793819896.6280587,
-   "gebuehren": 7.924235767562808,
+   "gebuehren": 10.915123296260528,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 42757.024999999994,
-   "wert": 703.64
+   "kurs": 42203.845,
+   "wert": 1192.92
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1356.98,
-   "wert": 307.95
+   "kurs": 1326.24,
+   "wert": 300.97
   },
   {
    "id": "p1ad6082a",
@@ -323,11 +323,11 @@
   }
  ],
  "realisiert": -162.00299104050265,
- "gebuehren": 65.4566933771088,
+ "gebuehren": 68.44758090580653,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796473262.2125564,
+ "letzter_tick": 1796474161.8089743,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796473262.2125564,
+   "geprueft_bis": 1796474161.8089743,
    "gueltig_bis": 1797001480.899957
   }
  ],
