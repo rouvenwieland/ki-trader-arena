@@ -2,71 +2,33 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3357.79684115698,
+ "cash": 6774.7727880897055,
  "positionen": [
   {
-   "id": "p2769efb8",
+   "id": "pfc121283",
    "inst": {
-    "id": "spot:ADA-USD",
+    "id": "spot:BTC-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "ADA-USD"
+    "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 12989.27324858983,
-   "einstand": 0.14101128436128843,
+   "menge": 0.02461695033200024,
+   "einstand": 45543.46902309213,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1796342592.4606729,
-   "gebuehren": 10.989804622220264,
+   "eroeffnet": 1796428868.490732,
+   "gebuehren": 6.7268478893307035,
    "funding": 0.0,
-   "kurs": 0.12209,
-   "wert": 1585.21
-  },
-  {
-   "id": "pfb5a0ab7",
-   "inst": {
-    "id": "spot:XRP-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "XRP-USD"
-   },
-   "seite": "long",
-   "menge": 2197.3045278766003,
-   "einstand": 0.85017,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796342592.4606729,
-   "gebuehren": 11.208494342789097,
-   "funding": 0.0,
-   "kurs": 0.7357,
-   "wert": 1616.34
-  },
-  {
-   "id": "pbbc6ecff",
-   "inst": {
-    "id": "spot:LINK-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "LINK-USD"
-   },
-   "seite": "long",
-   "menge": 185.5159202681774,
-   "einstand": 8.6044654226226,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796342592.4606729,
-   "gebuehren": 9.577591927761262,
-   "funding": 0.0,
-   "kurs": 7.5765,
-   "wert": 1405.28
+   "kurs": 45531.565,
+   "wert": 1120.45
   }
  ],
- "realisiert": -1683.2996195915782,
- "gebuehren": 1658.6041358838104,
+ "realisiert": -2434.437325342841,
+ "gebuehren": 1692.7646504313534,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796427969.0058715,
- "letzter_tag": "2026-12-04"
+ "letzter_tick": 1796428868.490732,
+ "letzter_tag": "2026-12-05"
 }
