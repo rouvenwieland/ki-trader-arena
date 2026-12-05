@@ -1,16 +1,16 @@
 {
- "ts": 1795835761.943902,
+ "ts": 1796454414.6975403,
  "gewaehlt": "liga_gemini",
  "name": "Gemini Flash",
- "verfahren": "Model Confidence Set (α=0.1, 689 gemeinsame Stunden)",
+ "verfahren": "Model Confidence Set (α=0.1, 861 gemeinsame Stunden)",
  "menge": [
   "liga_gemini",
   "liga_deepseek",
   "liga_openai"
  ],
  "p_werte": {
-  "liga_gemini": 0.822,
-  "liga_deepseek": 0.932,
+  "liga_deepseek": 0.97,
+  "liga_gemini": 0.97,
   "liga_openai": 1.0
  },
  "kosten_je_runde_usd": {
@@ -19,8 +19,8 @@
   "liga_openai": 0.03
  },
  "rendite_pct": {
-  "liga_gemini": -4.18,
-  "liga_deepseek": -1.46,
+  "liga_gemini": -3.66,
+  "liga_deepseek": -4.72,
   "liga_openai": 0.0
  },
  "grund": "günstigstes Modell unter den statistisch nicht unterscheidbaren Besten"
