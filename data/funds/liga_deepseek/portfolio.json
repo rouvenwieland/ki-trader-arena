@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2092.2481094086907,
+ "cash": 1892.2981094086906,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -111,16 +111,16 @@
     "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130"
    },
    "seite": "long",
-   "menge": 300.0,
-   "einstand": 0.36,
+   "menge": 945.0,
+   "einstand": 0.32587301587301587,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1796256574.1301312,
    "gebuehren": 0.0,
    "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 (5 Tage, Auflösung kostenlos). Teilverkauf bei Bid 0,30 falls vorher Liquidität kommt (Gewinnmitnahme ~-17% auf den Einsatz... nein: bei Bid 0,30 wäre das ein Verlust, daher KEIN Verkauf unter 0,36; Halten). Kein Nachkauf.",
-   "entscheidung_id": "de644f71f",
-   "invalidierung": "Ein qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (auch einer, der als Vergeltung für Chabahar gemeldet wird) → These sofort weg, Position auf 0. Oder: der 15.12.-Markt steigt über 0,65 (dann hat der Markt die Inversion geschlossen, kein Edge mehr).",
+   "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 23:59 Iran-Zeit. Kein Nachkauf, kein Verkauf vor Abrechnung (Bid 0,29 wäre ein Verlust).",
+   "entscheidung_id": "d2ce855b8",
+   "invalidierung": "Qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (laut Marktregel auch Vergeltung für Chabahar) → These sofort falsch.",
    "kurs": 0.31,
    "wert": 90.0
   },

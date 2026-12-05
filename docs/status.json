@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1796498017.995348,
+ "stand": 1796498302.287503,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1796498170.5992846,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7489691:NEIN",
+   "aktion": "kaufen",
+   "zuversicht": 0.6
+  },
+  {
+   "ts": 1796498167.7306132,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7489691:NEIN",
+   "aktion": "kaufen",
+   "zuversicht": 0.6
+  },
+  {
    "ts": 1796483688.047758,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:701504:NEIN",
@@ -1258,20 +1272,6 @@
    "instrument": "stock:AGG",
    "aktion": "verkaufen",
    "zuversicht": 0.65
-  },
-  {
-   "ts": 1796342793.0740976,
-   "fonds": "DeepSeek",
-   "instrument": "stock:TLT",
-   "aktion": "verkaufen",
-   "zuversicht": 0.72
-  },
-  {
-   "ts": 1796256574.129938,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7489691:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.62
   }
  ],
  "ereignisse": [
