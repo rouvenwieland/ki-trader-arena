@@ -35,7 +35,7 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.; vorzeitig verkaufen, wenn NEIN-Preis auf ≥0.62 steigt (Gewinn mitnehmen) oder unter 0.38 fällt.",
    "entscheidung_id": "dbf84bba3",
    "invalidierung": "NVDA schließt wieder dauerhaft über Apple-Marktkap (NVDA >~210 bei AAPL ~343) oder starke NVDA-Zahlen mit Rally >8%; dann neu bewerten/verkaufen.",
-   "kurs": 0.9744999999999999,
+   "kurs": 0.974,
    "wert": 543.91
   },
   {
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 41785.395000000004,
-   "wert": 592.98
+   "kurs": 41935.195,
+   "wert": 595.11
   },
   {
    "id": "p994b6370",
@@ -199,8 +199,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.11499999999999999,
-   "wert": 22.0
+   "kurs": 0.13,
+   "wert": 24.0
   },
   {
    "id": "p6edb4531",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.771,
-   "wert": 378.35
+   "kurs": 0.8285,
+   "wert": 403.44
   },
   {
    "id": "p75b03ffe",
@@ -489,7 +489,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796477860.7036598,
+ "letzter_tick": 1796478761.1989393,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
