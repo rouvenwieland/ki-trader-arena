@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2730.1506194086905,
+ "cash": 2092.2481094086907,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -220,10 +220,42 @@
    "invalidierung": "BTC 3 Tagesschlüsse in Folge über 47.500 (Touch-Distanz wieder >18%), ODER: der 35k-Touch-Markt fällt unter 0,20 (dann preist der Markt die ganze Abwärtskette plötzlich als tot = Regimewechsel), ODER eine offizielle Fed-Erklärung, die eine Notfall-Liquiditätsfazilität für Krypto-Kreditgeber ankündig",
    "kurs": 0.7695000000000001,
    "wert": 304.8
+  },
+  {
+   "id": "p7efe8c41",
+   "inst": {
+    "id": "pm:polymarket:701504:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+    "schliesst": 1798779600.0,
+    "ref": {
+     "id": "701504",
+     "token_ja": "58908160299895538838177673280060816284346493901538403975218911918392404378292",
+     "token_nein": "44020894143429291435765313920570636537547227867267163638960074550696342100042",
+     "tick": 0.001,
+     "condition": "0xe326d1abf5fb59b82ecfdff3348e75f90561eace327ba1bdc8d38d045ddbe775",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
+   },
+   "seite": "long",
+   "menge": 750.0,
+   "einstand": 0.84925648,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796483688.1527176,
+   "gebuehren": 0.96015,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
+   "entscheidung_id": "dd1c6fa92",
+   "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge)."
   }
  ],
  "realisiert": 81.37384400218394,
- "gebuehren": 268.0077761441717,
+ "gebuehren": 268.9679261441717,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
