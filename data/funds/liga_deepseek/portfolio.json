@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 42521.785,
-   "wert": 911.45,
+   "kurs": 42519.134999999995,
+   "wert": 911.39,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -121,8 +121,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 23:59 Iran-Zeit. Kein Nachkauf, kein Verkauf vor Abrechnung (Bid 0,29 wäre ein Verlust).",
    "entscheidung_id": "d2ce855b8",
    "invalidierung": "Qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (laut Marktregel auch Vergeltung für Chabahar) → These sofort falsch.",
-   "kurs": 0.36,
-   "wert": 330.75
+   "kurs": 0.33,
+   "wert": 302.4
   },
   {
    "id": "p2b691401",
@@ -252,7 +252,7 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
    "entscheidung_id": "dd1c6fa92",
    "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge).",
-   "kurs": 0.8685,
+   "kurs": 0.868,
    "wert": 648.75
   }
  ],
@@ -261,7 +261,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796513227.6166306,
+ "letzter_tick": 1796513338.4841857,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
