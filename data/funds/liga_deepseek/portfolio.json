@@ -308,11 +308,20 @@
      "symbol": "BTC-USD"
     },
     "anteil": 0.08
+   },
+   "spot:ETH-USD": {
+    "inst": {
+     "id": "spot:ETH-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "ETH-USD"
+    },
+    "anteil": 0.02
    }
   },
-  "schwelle_pp": 4.0,
-  "seit": 1796569705.309592,
-  "entscheidung_id": "d5637e36b"
+  "schwelle_pp": 3.0,
+  "seit": 1796584105.121528,
+  "entscheidung_id": "de57df262"
  },
  "auftraege": []
 }
