@@ -264,6 +264,15 @@
  "letzter_tick": 1796538791.1423368,
  "rebalancing": {
   "ziele": {
+   "spot:BTC-USD": {
+    "inst": {
+     "id": "spot:BTC-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "BTC-USD"
+    },
+    "anteil": 0.075
+   },
    "stock:SPY": {
     "inst": {
      "id": "stock:SPY",
@@ -271,7 +280,16 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.24
+    "anteil": 0.25
+   },
+   "stock:AGG": {
+    "inst": {
+     "id": "stock:AGG",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "AGG"
+    },
+    "anteil": 0.15
    },
    "stock:XLF": {
     "inst": {
@@ -290,38 +308,11 @@
      "symbol": "XLE"
     },
     "anteil": 0.06
-   },
-   "stock:IWM": {
-    "inst": {
-     "id": "stock:IWM",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "IWM"
-    },
-    "anteil": 0.06
-   },
-   "spot:BTC-USD": {
-    "inst": {
-     "id": "spot:BTC-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "BTC-USD"
-    },
-    "anteil": 0.07
-   },
-   "spot:ETH-USD": {
-    "inst": {
-     "id": "spot:ETH-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "ETH-USD"
-    },
-    "anteil": 0.02
    }
   },
-  "schwelle_pp": 3.0,
-  "seit": 1796454367.4372697,
-  "entscheidung_id": "d5bb9d1f8"
+  "schwelle_pp": 4.0,
+  "seit": 1796539003.1484237,
+  "entscheidung_id": "d26f64f62"
  },
  "auftraege": []
 }
