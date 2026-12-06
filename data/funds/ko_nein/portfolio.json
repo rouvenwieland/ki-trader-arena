@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1176.615789273285,
+ "cash": 1009.5057892732849,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.914,
-   "wert": 253.54
+   "kurs": 0.916,
+   "wert": 254.37
   },
   {
    "id": "pdcfb5d53",
@@ -257,8 +257,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.676,
-   "wert": 138.64
+   "kurs": 0.678,
+   "wert": 139.46
   },
   {
    "id": "p21e9c816",
@@ -545,8 +545,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.245,
-   "wert": 89.04
+   "kurs": 0.235,
+   "wert": 85.33
   },
   {
    "id": "p52f9b70e",
@@ -705,7 +705,7 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9855,
+   "kurs": 0.986,
    "wert": 165.48
   },
   {
@@ -737,7 +737,7 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.53,
+   "kurs": 0.525,
    "wert": 205.92
   },
   {
@@ -897,8 +897,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.885,
-   "wert": 210.32
+   "kurs": 0.875,
+   "wert": 207.93
   },
   {
    "id": "p170762ed",
@@ -961,8 +961,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.795,
-   "wert": 137.81
+   "kurs": 0.8,
+   "wert": 138.5
   },
   {
    "id": "pf5fa03a1",
@@ -993,8 +993,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.5894999999999999,
-   "wert": 144.3
+   "kurs": 0.5954999999999999,
+   "wert": 143.32
   },
   {
    "id": "p1c29c2d5",
@@ -1025,8 +1025,8 @@
    "gebuehren": 0.54363,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.6725000000000001,
-   "wert": 165.98
+   "kurs": 0.6705000000000001,
+   "wert": 165.49
   },
   {
    "id": "p58d049a1",
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.501,
-   "wert": 129.48
+   "kurs": 0.475,
+   "wert": 122.72
   },
   {
    "id": "p19982443",
@@ -1091,6 +1091,38 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.8734999999999999,
    "wert": 171.19
+  },
+  {
+   "id": "pd5c96588",
+   "inst": {
+    "id": "pm:polymarket:4713962:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Russia military action against an EU country by December 31, 2026?",
+    "schliesst": 1798779540.0,
+    "ref": {
+     "id": "4713962",
+     "token_ja": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
+     "token_nein": "51698214404532449352833914053067171075562539196210705780429668172498799481236",
+     "tick": 0.001,
+     "condition": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt"
+   },
+   "seite": "long",
+   "menge": 285.0,
+   "einstand": 0.5863508771929824,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796517837.2206748,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.5605,
+   "wert": 152.19
   }
  ],
  "realisiert": -4010.89517,
@@ -1098,6 +1130,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796516936.446608,
- "kontrolle_bis": 1796483532.947529
+ "letzter_tick": 1796517837.2206748,
+ "kontrolle_bis": 1796517017.028699
 }
