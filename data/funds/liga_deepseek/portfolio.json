@@ -264,15 +264,6 @@
  "letzter_tick": 1796569614.061022,
  "rebalancing": {
   "ziele": {
-   "spot:BTC-USD": {
-    "inst": {
-     "id": "spot:BTC-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "BTC-USD"
-    },
-    "anteil": 0.075
-   },
    "stock:SPY": {
     "inst": {
      "id": "stock:SPY",
@@ -280,7 +271,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.25
+    "anteil": 0.24
    },
    "stock:AGG": {
     "inst": {
@@ -308,11 +299,20 @@
      "symbol": "XLE"
     },
     "anteil": 0.06
+   },
+   "spot:BTC-USD": {
+    "inst": {
+     "id": "spot:BTC-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "BTC-USD"
+    },
+    "anteil": 0.08
    }
   },
   "schwelle_pp": 4.0,
-  "seit": 1796539003.1484237,
-  "entscheidung_id": "d26f64f62"
+  "seit": 1796569705.309592,
+  "entscheidung_id": "d5637e36b"
  },
  "auftraege": []
 }
