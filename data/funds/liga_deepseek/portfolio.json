@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 46895.555,
-   "wert": 1005.2,
+   "kurs": 46852.825,
+   "wert": 1004.28,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -121,8 +121,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 23:59 Iran-Zeit. Kein Nachkauf, kein Verkauf vor Abrechnung (Bid 0,29 wäre ein Verlust).",
    "entscheidung_id": "d2ce855b8",
    "invalidierung": "Qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (laut Marktregel auch Vergeltung für Chabahar) → These sofort falsch.",
-   "kurs": 0.155,
-   "wert": 141.75
+   "kurs": 0.165,
+   "wert": 151.2
   },
   {
    "id": "p2b691401",
@@ -219,7 +219,7 @@
    "entscheidung_id": "db1b1ca8a",
    "invalidierung": "BTC 3 Tagesschlüsse in Folge über 47.500 (Touch-Distanz wieder >18%), ODER: der 35k-Touch-Markt fällt unter 0,20 (dann preist der Markt die ganze Abwärtskette plötzlich als tot = Regimewechsel), ODER eine offizielle Fed-Erklärung, die eine Notfall-Liquiditätsfazilität für Krypto-Kreditgeber ankündig",
    "kurs": 0.455,
-   "wert": 180.0
+   "wert": 180.4
   },
   {
    "id": "p7efe8c41",
@@ -252,8 +252,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
    "entscheidung_id": "dd1c6fa92",
    "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge).",
-   "kurs": 0.9365000000000001,
-   "wert": 702.0
+   "kurs": 0.9375,
+   "wert": 702.75
   }
  ],
  "realisiert": 81.37384400218394,
@@ -261,7 +261,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796574113.6830237,
+ "letzter_tick": 1796575013.7117767,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
