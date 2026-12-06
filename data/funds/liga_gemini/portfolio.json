@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d660e0069",
-   "kurs": 346.91,
-   "wert": 2053.13
+   "kurs": null,
+   "wert": 2229.95
   },
   {
    "id": "p47200cc9",
@@ -64,8 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d660e0069",
-   "kurs": 95.58,
-   "wert": 2211.97
+   "kurs": null,
+   "wert": 2229.79
   }
  ],
  "realisiert": -32.61418,
@@ -73,7 +73,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796575914.0399685,
+ "letzter_tick": 1796576813.52095,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
