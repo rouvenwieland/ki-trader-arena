@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 46932.265,
-   "wert": 1005.98,
+   "kurs": 46928.625,
+   "wert": 1005.91,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -121,8 +121,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 23:59 Iran-Zeit. Kein Nachkauf, kein Verkauf vor Abrechnung (Bid 0,29 wäre ein Verlust).",
    "entscheidung_id": "d2ce855b8",
    "invalidierung": "Qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (laut Marktregel auch Vergeltung für Chabahar) → These sofort falsch.",
-   "kurs": 0.12,
-   "wert": 103.95
+   "kurs": 0.10500000000000001,
+   "wert": 94.5
   },
   {
    "id": "p2b691401",
@@ -261,7 +261,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796610461.0930803,
+ "letzter_tick": 1796611361.128611,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
