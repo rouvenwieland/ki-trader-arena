@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1796670302.024824,
+ "stand": 1796670543.6043322,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -857,8 +857,8 @@
    "rendite_pct": -11.23,
    "equity_eur": 9130.85,
    "max_drawdown_pct": -24.83,
-   "status": "vorübergehend gestört (Anbieter überlastet) – nächster Versuch beim nächsten Lauf",
-   "modell": "gemini-2.5-flash",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.386,
    "rendite_ki_pct": [
@@ -1218,6 +1218,13 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1796670480.0339992,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7489691:NEIN",
+   "aktion": "verkaufen",
+   "zuversicht": 0.6
+  },
+  {
    "ts": 1796498170.5992846,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7489691:NEIN",
@@ -1265,13 +1272,6 @@
    "instrument": "pm:polymarket:7494889:JA",
    "aktion": "kaufen",
    "zuversicht": 0.72
-  },
-  {
-   "ts": 1796342796.2885013,
-   "fonds": "DeepSeek",
-   "instrument": "stock:AGG",
-   "aktion": "verkaufen",
-   "zuversicht": 0.65
   }
  ],
  "ereignisse": [

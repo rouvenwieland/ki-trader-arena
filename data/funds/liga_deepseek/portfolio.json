@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2199.507876301334,
+ "cash": 2300.725276301334,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -89,40 +89,6 @@
    "entscheidung_id": "d77d24766",
    "kurs": 56.315,
    "wert": 413.48
-  },
-  {
-   "id": "p592925f9",
-   "inst": {
-    "id": "pm:polymarket:7489691:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "US x Iran effective ceasefire continues through December 7, 2026?",
-    "schliesst": 1796675340.0,
-    "ref": {
-     "id": "7489691",
-     "token_ja": "108277603435848313356579213623743574570896774202040663499311289056672680361066",
-     "token_nein": "47749294763210975399772211538905568749154187819345394767334399567488682953705",
-     "tick": 0.01,
-     "condition": "0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130"
-   },
-   "seite": "long",
-   "menge": 945.0,
-   "einstand": 0.32587301587301587,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796256574.1301312,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 23:59 Iran-Zeit. Kein Nachkauf, kein Verkauf vor Abrechnung (Bid 0,29 wäre ein Verlust).",
-   "entscheidung_id": "d2ce855b8",
-   "invalidierung": "Qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (laut Marktregel auch Vergeltung für Chabahar) → These sofort falsch.",
-   "kurs": 0.16999999999999998,
-   "wert": 151.2
   },
   {
    "id": "p2b691401",
@@ -256,7 +222,7 @@
    "wert": 707.25
   }
  ],
- "realisiert": 76.98299626887513,
+ "realisiert": -129.74960373112486,
  "gebuehren": 268.9679261441717,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
