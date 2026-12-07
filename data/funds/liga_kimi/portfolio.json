@@ -2,7 +2,7 @@
  "fonds_id": "liga_kimi",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1943.605383990066,
+ "cash": 1892.8097653936309,
  "positionen": [
   {
    "id": "p0b5ac550",
@@ -55,17 +55,17 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.04481191590490772,
-   "einstand": 64081.39725906206,
+   "menge": 0.045890347202680606,
+   "einstand": 63675.7624595199,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793820796.9785986,
-   "gebuehren": 17.229661110252444,
+   "gebuehren": 17.53261708597671,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 47171.035,
-   "wert": 2113.82
+   "kurs": 46811.104999999996,
+   "wert": 2148.18
   },
   {
    "id": "p5a2259b8",
@@ -125,8 +125,8 @@
    "ausstiegsplan": "Verkauf bei Wertverdopplung (BTC ~67–68k) oder Halten bis 25.12. Halbierung der Position, wenn BTC über 80k zurückkehrt (Theta-Bremse).",
    "entscheidung_id": "d0fe400cd",
    "invalidierung": "BTC schließt 3 Tage in Folge über 80k mit fallender realisierter Vola (Abwärtstrend gebrochen).",
-   "kurs": 24879.293352,
-   "wert": 6191.52
+   "kurs": 25273.073332000004,
+   "wert": 6280.84
   },
   {
    "id": "p5a6a2ac6",
@@ -151,11 +151,11 @@
   }
  ],
  "realisiert": -938.3373210027243,
- "gebuehren": 91.25897467361358,
+ "gebuehren": 91.56193064933784,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796646676.4714067,
+ "letzter_tick": 1796647576.6138177,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
