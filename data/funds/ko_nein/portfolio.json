@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1009.5057892732849,
+ "cash": 1256.5057892732848,
  "positionen": [
   {
    "id": "p9e535f2b",
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.075,
-   "wert": 18.5
+   "kurs": 0.076,
+   "wert": 18.75
   },
   {
    "id": "p7e5c2e70",
@@ -225,7 +225,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9855,
+   "kurs": 0.986,
    "wert": 185.18
   },
   {
@@ -641,8 +641,8 @@
    "gebuehren": 0.24913,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9530000000000001,
-   "wert": 158.41
+   "kurs": 0.9545,
+   "wert": 159.1
   },
   {
    "id": "p766850e1",
@@ -865,7 +865,7 @@
    "gebuehren": 0.55088,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.97,
+   "kurs": 0.9704999999999999,
    "wert": 239.54
   },
   {
@@ -929,7 +929,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.1,
+   "kurs": 0.095,
    "wert": 42.57
   },
   {
@@ -961,8 +961,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9275,
-   "wert": 160.95
+   "kurs": 0.9285000000000001,
+   "wert": 161.3
   },
   {
    "id": "pf5fa03a1",
@@ -993,40 +993,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8234999999999999,
-   "wert": 201.63
-  },
-  {
-   "id": "p1c29c2d5",
-   "inst": {
-    "id": "pm:polymarket:7581272:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $40,000 November 30-December 6?",
-    "schliesst": 1796619600.0,
-    "ref": {
-     "id": "7581272",
-     "token_ja": "64869113345979062242286613258241176876881274516908663907130698783845018887862",
-     "token_nein": "44198925734478833453887998882298836428479520917548879004452778231362682499919",
-     "tick": 0.001,
-     "condition": "0x450d14a253442ebd44ddd36d65575befacca38060ccd44689226bdee9bf0215a",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-november-30-december-6-2026"
-   },
-   "seite": "long",
-   "menge": 247.0,
-   "einstand": 0.672931133603239,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796429768.6305575,
-   "gebuehren": 0.54363,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.21
+   "kurs": 0.828,
+   "wert": 202.61
   },
   {
    "id": "p58d049a1",
@@ -1057,8 +1025,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9615,
-   "wert": 249.86
+   "kurs": 0.9595,
+   "wert": 249.34
   },
   {
    "id": "p19982443",
@@ -1089,8 +1057,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9464999999999999,
-   "wert": 185.97
+   "kurs": 0.947,
+   "wert": 186.16
   },
   {
    "id": "pd5c96588",
@@ -1121,15 +1089,15 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9095,
-   "wert": 259.06
+   "kurs": 0.896,
+   "wert": 253.94
   }
  ],
- "realisiert": -4010.89517,
+ "realisiert": -3930.10916,
  "gebuehren": 315.53108999999995,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796620361.3110254,
+ "letzter_tick": 1796621260.560631,
  "kontrolle_bis": 1796517017.028699
 }
