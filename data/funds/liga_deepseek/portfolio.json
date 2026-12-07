@@ -271,7 +271,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.25
+    "anteil": 0.24
    },
    "stock:AGG": {
     "inst": {
@@ -307,7 +307,7 @@
      "venue": "coinbase",
      "symbol": "BTC-USD"
     },
-    "anteil": 0.08
+    "anteil": 0.1
    },
    "spot:ETH-USD": {
     "inst": {
@@ -319,9 +319,9 @@
     "anteil": 0.03
    }
   },
-  "schwelle_pp": 4.0,
-  "seit": 1796602209.957205,
-  "entscheidung_id": "dc2c9bde5"
+  "schwelle_pp": 5.0,
+  "seit": 1796624278.107181,
+  "entscheidung_id": "d83f214b1"
  },
  "auftraege": []
 }
