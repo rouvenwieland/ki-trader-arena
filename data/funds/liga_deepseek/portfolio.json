@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 48079.055,
-   "wert": 1030.57,
+   "kurs": 48051.345,
+   "wert": 1029.97,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -121,8 +121,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 07.12.2026 23:59 Iran-Zeit. Kein Nachkauf, kein Verkauf vor Abrechnung (Bid 0,29 wäre ein Verlust).",
    "entscheidung_id": "d2ce855b8",
    "invalidierung": "Qualifizierender US-Luftschlag oder Boden-Boden-Raketentreffer auf iranisches Territorium (laut Marktregel auch Vergeltung für Chabahar) → These sofort falsch.",
-   "kurs": 0.115,
-   "wert": 85.05
+   "kurs": 0.13,
+   "wert": 113.4
   },
   {
    "id": "p2b691401",
@@ -218,8 +218,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, keine Gebühr beim Verfall). TEILVERKAUF bei Bid >= 0,85 (dann sind ~85% des maximalen Gewinns realisiert und der Restgewinn rechtfertigt das gebundene Kapital nicht mehr — dieselbe EV-Rechnung wie bei der 55k-Nov-Position am 27.11., die +99,85 USD brachte). NOTAUSSTIEG bei Bid >= 0,50, falls die Invalidierung eintritt (3 Tagesschlüsse über 47.500): dann ist die 11%-Distanz wieder auf >18% gewachsen und der Optionsanker stützt nicht mehr. Kein Stop-Loss auf Instrumentebene (Wette, max. Verlust = Einsatz 249 USD).",
    "entscheidung_id": "db1b1ca8a",
    "invalidierung": "BTC 3 Tagesschlüsse in Folge über 47.500 (Touch-Distanz wieder >18%), ODER: der 35k-Touch-Markt fällt unter 0,20 (dann preist der Markt die ganze Abwärtskette plötzlich als tot = Regimewechsel), ODER eine offizielle Fed-Erklärung, die eine Notfall-Liquiditätsfazilität für Krypto-Kreditgeber ankündig",
-   "kurs": 0.3515,
-   "wert": 139.6
+   "kurs": 0.3465,
+   "wert": 138.4
   },
   {
    "id": "p7efe8c41",
@@ -252,8 +252,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
    "entscheidung_id": "dd1c6fa92",
    "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge).",
-   "kurs": 0.9504999999999999,
-   "wert": 711.75
+   "kurs": 0.9524999999999999,
+   "wert": 713.25
   }
  ],
  "realisiert": 81.37384400218394,
@@ -261,7 +261,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796626768.8770313,
+ "letzter_tick": 1796627669.2209787,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
