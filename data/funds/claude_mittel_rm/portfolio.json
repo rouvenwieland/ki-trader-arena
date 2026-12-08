@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 47554.045,
-   "wert": 674.85
+   "kurs": 47563.585,
+   "wert": 674.98
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 345.13,
-   "wert": 849.12
+   "kurs": 345.0,
+   "wert": 848.8
   },
   {
    "id": "p3b9e74b7",
@@ -254,8 +254,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d0a642430",
-   "kurs": 91.452,
-   "wert": 908.31
+   "kurs": 91.455,
+   "wert": 908.34
   },
   {
    "id": "p96f26326",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.756,
-   "wert": 370.97
+   "kurs": 0.755,
+   "wert": 370.48
   },
   {
    "id": "p75b03ffe",
@@ -356,8 +356,8 @@
    "ausstiegsplan": "Bis Vereidigung halten; schließen, wenn beide Beine zusammen ≥0.97 verkaufbar.",
    "entscheidung_id": "d5f5d56d9",
    "invalidierung": "Nachweislich abweichende PredictIt-Regel, die Eisenkot-JA bei PredictIt und NEIN bei Polymarket zulässt.",
-   "kurs": 0.9415,
-   "wert": 658.0
+   "kurs": 0.946,
+   "wert": 659.4
   },
   {
    "id": "p2567180c",
@@ -489,7 +489,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796755659.6053932,
+ "letzter_tick": 1796756559.535277,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
