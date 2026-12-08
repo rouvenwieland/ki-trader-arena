@@ -33,7 +33,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.022,
+   "kurs": 0.0215,
    "wert": 12.54
   },
   {
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.066,
-   "wert": 16.0
+   "kurs": 0.0665,
+   "wert": 16.25
   },
   {
    "id": "p7e5c2e70",
@@ -321,8 +321,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9105000000000001,
-   "wert": 182.91
+   "kurs": 0.9175,
+   "wert": 183.31
   },
   {
    "id": "pd54b5964",
@@ -961,8 +961,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9195,
-   "wert": 158.86
+   "kurs": 0.923,
+   "wert": 159.91
   },
   {
    "id": "pf5fa03a1",
@@ -993,7 +993,7 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8545,
+   "kurs": 0.8534999999999999,
    "wert": 208.25
   },
   {
@@ -1025,7 +1025,7 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.972,
+   "kurs": 0.9715,
    "wert": 252.46
   },
   {
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9624999999999999,
-   "wert": 189.12
+   "kurs": 0.9615,
+   "wert": 188.53
   },
   {
    "id": "pd5c96588",
@@ -1089,8 +1089,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9205000000000001,
-   "wert": 261.63
+   "kurs": 0.9215,
+   "wert": 262.2
   }
  ],
  "realisiert": -3847.70916,
@@ -1098,6 +1098,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796723909.6413965,
+ "letzter_tick": 1796724809.95543,
  "kontrolle_bis": 1796689470.4366882
 }
