@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 46327.085,
-   "wert": 993.01,
+   "kurs": 46425.665,
+   "wert": 995.13,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d33c0c3fc",
-   "kurs": 720.07,
-   "wert": 2598.34,
+   "kurs": 720.77,
+   "wert": 2600.87,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.385,
-   "wert": 596.03
+   "kurs": 62.51,
+   "wert": 597.22
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d77d24766",
-   "kurs": 55.9,
-   "wert": 410.43
+   "kurs": 55.915,
+   "wert": 410.54
   },
   {
    "id": "p2b691401",
@@ -108,8 +108,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 95.766,
-   "wert": 1549.63
+   "kurs": 95.72,
+   "wert": 1548.89
   },
   {
    "id": "pa6e34ca3",
@@ -129,8 +129,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 269.365,
-   "wert": 704.4
+   "kurs": 269.33,
+   "wert": 704.31
   },
   {
    "id": "p3c4bcade",
@@ -150,8 +150,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 345.99,
-   "wert": 412.74
+   "kurs": 345.475,
+   "wert": 412.12
   },
   {
    "id": "p085ecc7c",
@@ -184,8 +184,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, keine Gebühr beim Verfall). TEILVERKAUF bei Bid >= 0,85 (dann sind ~85% des maximalen Gewinns realisiert und der Restgewinn rechtfertigt das gebundene Kapital nicht mehr — dieselbe EV-Rechnung wie bei der 55k-Nov-Position am 27.11., die +99,85 USD brachte). NOTAUSSTIEG bei Bid >= 0,50, falls die Invalidierung eintritt (3 Tagesschlüsse über 47.500): dann ist die 11%-Distanz wieder auf >18% gewachsen und der Optionsanker stützt nicht mehr. Kein Stop-Loss auf Instrumentebene (Wette, max. Verlust = Einsatz 249 USD).",
    "entscheidung_id": "db1b1ca8a",
    "invalidierung": "BTC 3 Tagesschlüsse in Folge über 47.500 (Touch-Distanz wieder >18%), ODER: der 35k-Touch-Markt fällt unter 0,20 (dann preist der Markt die ganze Abwärtskette plötzlich als tot = Regimewechsel), ODER eine offizielle Fed-Erklärung, die eine Notfall-Liquiditätsfazilität für Krypto-Kreditgeber ankündig",
-   "kurs": 0.4445,
-   "wert": 177.6
+   "kurs": 0.4505,
+   "wert": 180.0
   },
   {
    "id": "p7efe8c41",
@@ -218,8 +218,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
    "entscheidung_id": "dd1c6fa92",
    "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge).",
-   "kurs": 0.9535,
-   "wert": 714.0
+   "kurs": 0.952,
+   "wert": 713.25
   }
  ],
  "realisiert": -145.33443470983508,
@@ -227,7 +227,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796747425.8446612,
+ "letzter_tick": 1796748327.13447,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
