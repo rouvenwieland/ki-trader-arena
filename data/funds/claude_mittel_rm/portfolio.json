@@ -69,8 +69,8 @@
    "ausstiegsplan": "Halten bis 31.12.; Gewinnmitnahme ≥0,93 oder Neubewertung nach NVDA-Earnings 17./19.11.",
    "entscheidung_id": "dce9924e1",
    "invalidierung": "NVDA-Marktkap > Apple −10 % (NVDA >~210 bei Apple ~355) oder Apple −20 % binnen Tagen",
-   "kurs": 0.983,
-   "wert": 1311.95
+   "kurs": 0.982,
+   "wert": 1310.62
   },
   {
    "id": "pea9d23a3",
@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 722.89,
-   "wert": 2155.7
+   "kurs": 723.75,
+   "wert": 2158.27
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 46845.835,
-   "wert": 664.8
+   "kurs": 47019.535,
+   "wert": 667.26
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 345.505,
-   "wert": 850.04
+   "kurs": 345.36,
+   "wert": 849.68
   },
   {
    "id": "p3b9e74b7",
@@ -254,8 +254,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d0a642430",
-   "kurs": 91.452,
-   "wert": 908.31
+   "kurs": 91.455,
+   "wert": 908.34
   },
   {
    "id": "p96f26326",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.759,
-   "wert": 372.94
+   "kurs": 0.756,
+   "wert": 370.97
   },
   {
    "id": "p75b03ffe",
@@ -356,8 +356,8 @@
    "ausstiegsplan": "Bis Vereidigung halten; schließen, wenn beide Beine zusammen ≥0.97 verkaufbar.",
    "entscheidung_id": "d5f5d56d9",
    "invalidierung": "Nachweislich abweichende PredictIt-Regel, die Eisenkot-JA bei PredictIt und NEIN bei Polymarket zulässt.",
-   "kurs": 0.9424999999999999,
-   "wert": 658.7
+   "kurs": 0.9415,
+   "wert": 658.0
   },
   {
    "id": "p2567180c",
@@ -424,8 +424,8 @@
    "ausstiegsplan": "Halten bis Abrechnung (Mai 2027). Neu bewerten nach Le-Pen-Kassationsurteil (bis Jan. 2027) und Kandidatenliste (März 2027). Teilverkauf bei NEIN ≥0.95.",
    "entscheidung_id": "d08d37898",
    "invalidierung": "Mélenchon ≥20 % in ≥2 seriösen Umfragen (Ifop/Elabe/Odoxa) oder Stichwahl gegen RN ≤58:42; oder NEIN-Preis <0.75",
-   "kurs": 0.89,
-   "wert": 301.84
+   "kurs": 0.895,
+   "wert": 305.27
   },
   {
    "id": "p51c17729",
@@ -489,7 +489,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796752059.8038242,
+ "letzter_tick": 1796752959.3499854,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
