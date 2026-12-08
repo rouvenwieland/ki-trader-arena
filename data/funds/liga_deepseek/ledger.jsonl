@@ -228,3 +228,4 @@
 {"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "rebalancing": true}
 {"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "rebalancing": true}
 {"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "rebalancing": true}
+{"ok": true, "ts": 1796740225.5613344, "aktion": "teilweise_geschlossen", "fonds_id": "liga_deepseek", "position_id": "p9a8fa083", "inst_id": "stock:SPY", "seite": "long", "menge": 0.7256469978780948, "preis": 722.5688535109194, "einstand": 744.0460056582896, "gebuehr": 0.0, "brutto_pnl": -15.584830978710215, "netto_pnl": -15.584830978710215, "grund": "Rebalancing-Regel", "tiefe_stufen": 1, "kategorie": "stock:aktien", "eroeffnet": 1793820796.9785986, "rebalancing": true}
