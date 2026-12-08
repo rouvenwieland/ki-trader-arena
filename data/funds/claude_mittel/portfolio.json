@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 46941.415,
-   "wert": 1326.83
+   "kurs": 46857.365000000005,
+   "wert": 1324.46
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1434.01,
-   "wert": 325.43
+   "kurs": 1433.0749999999998,
+   "wert": 325.24
   },
   {
    "id": "p1ad6082a",
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796692079.4741645,
+ "letzter_tick": 1796692980.4274106,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796692079.4741645,
+   "geprueft_bis": 1796692980.4274106,
    "gueltig_bis": 1797001480.899957
   }
  ],
