@@ -36,40 +36,6 @@
    "wert": 312.94
   },
   {
-   "id": "pc5fe767d",
-   "inst": {
-    "id": "pm:polymarket:3215054:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will no one dissent the December Fed decision?",
-    "schliesst": 1796878740.0,
-    "ref": {
-     "id": "3215054",
-     "token_ja": "13134579510499246276339499133610682986894436673109113893814960984717743140594",
-     "token_nein": "22315982299077697156105776706554246661838117294236577543396990667140881813833",
-     "tick": 0.01,
-     "condition": "0x6a57f797374375cc63db50ef8bba44c8581c6b5b9ae93110d84bdebadcabac85",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-no-one-dissent-the-december-fed-decision-20260730000304474"
-   },
-   "seite": "long",
-   "menge": 538.0,
-   "einstand": 0.36,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793610876.0777717,
-   "gebuehren": 6.19776,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis 9.12.; Verkauf, wenn NEIN-Bid >0,55 oder bei Invalidierung.",
-   "entscheidung_id": "d25f2be12",
-   "invalidierung": "Fed-Signale (Warsh/Williams/Jefferson) für klaren Hike mit breitem Konsens, oder CME-Hike >90 % ohne Tauben-Widerspruch.",
-   "kurs": null,
-   "wert": 193.68
-  },
-  {
    "id": "pbcdb744c",
    "inst": {
     "id": "stock:AGG",
@@ -89,8 +55,8 @@
    "ausstiegsplan": "Kern halten; Stop 91,5; Rebalancing bei Abweichung >5pp.",
    "entscheidung_id": "d50916521",
    "invalidierung": "AGG schließt unter 91,5 oder 10J-Rendite >5,3 %",
-   "kurs": 95.925,
-   "wert": 1543.34
+   "kurs": 95.91,
+   "wert": 1543.36
   },
   {
    "id": "pd1046bd9",
@@ -112,8 +78,8 @@
    "ausstiegsplan": "Halten; Stop 74.",
    "entscheidung_id": "d123eb847",
    "invalidierung": "10J-Rendite schließt über 5,3 % / TLT unter 74",
-   "kurs": 81.1,
-   "wert": 527.29
+   "kurs": 81.07,
+   "wert": 527.16
   },
   {
    "id": "pbfa54762",
@@ -167,8 +133,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dea75aef6",
-   "kurs": 352.35,
-   "wert": 563.85
+   "kurs": 352.71,
+   "wert": 564.5
   },
   {
    "id": "p6ba61024",
@@ -188,8 +154,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dea75aef6",
-   "kurs": 724.31,
-   "wert": 1353.04
+   "kurs": 724.69,
+   "wert": 1353.9
   },
   {
    "id": "p61078fad",
@@ -209,16 +175,16 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dea75aef6",
-   "kurs": 101.78,
-   "wert": 558.87
+   "kurs": 101.8,
+   "wert": 559.06
   }
  ],
- "realisiert": -384.36203269307157,
+ "realisiert": -578.0420326930716,
  "gebuehren": 28.481579999999997,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796849967.0131013,
+ "letzter_tick": 1796850866.8298967,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

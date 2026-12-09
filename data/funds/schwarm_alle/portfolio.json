@@ -5,70 +5,6 @@
  "cash": 10373.585789273286,
  "positionen": [
   {
-   "id": "p94f69125",
-   "inst": {
-    "id": "pm:polymarket:3215008:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-    "schliesst": 1796860740.0,
-    "ref": {
-     "id": "3215008",
-     "token_ja": "111662129652828266889360374468657435151479595863413519836161861837506140152890",
-     "token_nein": "94483965432909797688470702512207472940215538148754820061518518664128018848687",
-     "tick": 0.01,
-     "condition": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
-   },
-   "seite": "long",
-   "menge": 488.0,
-   "einstand": 0.2,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793805368.7943668,
-   "gebuehren": 3.904,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": null,
-   "wert": 97.6
-  },
-  {
-   "id": "pd9f9e40a",
-   "inst": {
-    "id": "pm:polymarket:3215007:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-    "schliesst": 1796860740.0,
-    "ref": {
-     "id": "3215007",
-     "token_ja": "42865728742506860386768556888821101266630139112044622335353850919229585308601",
-     "token_nein": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
-     "tick": 0.01,
-     "condition": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
-   },
-   "seite": "long",
-   "menge": 378.0,
-   "einstand": 0.21,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793982416.739606,
-   "gebuehren": 3.13551,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": null,
-   "wert": 79.38
-  },
-  {
    "id": "p7f78b6d2",
    "inst": {
     "id": "pm:polymarket:1811265:JA",
@@ -97,7 +33,7 @@
    "gebuehren": 2.60958,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.09,
+   "kurs": 0.08499999999999999,
    "wert": 24.4
   },
   {
@@ -133,38 +69,6 @@
    "wert": 35.2
   },
   {
-   "id": "pb73e4ff6",
-   "inst": {
-    "id": "pm:polymarket:3215009:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-    "schliesst": 1796860740.0,
-    "ref": {
-     "id": "3215009",
-     "token_ja": "35090254409399344650860070211816464534198960801264823587796928404808383727584",
-     "token_nein": "17037715451587457598270390992151934195448806241696976473961259598235638233970",
-     "tick": 0.001,
-     "condition": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
-   },
-   "seite": "long",
-   "menge": 804.0,
-   "einstand": 0.07384328358208955,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794492566.4660053,
-   "gebuehren": 2.7493,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": null,
-   "wert": 59.37
-  },
-  {
    "id": "p2d8e5efc",
    "inst": {
     "id": "pm:polymarket:3128886:JA",
@@ -193,14 +97,14 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.074,
-   "wert": 22.05
+   "kurs": 0.0735,
+   "wert": 21.74
   }
  ],
- "realisiert": -135.81898000000018,
+ "realisiert": -372.1689800000002,
  "gebuehren": 112.11634000000001,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796849967.0131013
+ "letzter_tick": 1796850866.8298967
 }

@@ -2,72 +2,8 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1004.1454692732849,
+ "cash": 1735.145469273285,
  "positionen": [
-  {
-   "id": "p9e535f2b",
-   "inst": {
-    "id": "pm:polymarket:3215008:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-    "schliesst": 1796860740.0,
-    "ref": {
-     "id": "3215008",
-     "token_ja": "111662129652828266889360374468657435151479595863413519836161861837506140152890",
-     "token_nein": "94483965432909797688470702512207472940215538148754820061518518664128018848687",
-     "tick": 0.01,
-     "condition": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
-   },
-   "seite": "long",
-   "menge": 597.0,
-   "einstand": 0.28,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793379225.5430336,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.16
-  },
-  {
-   "id": "pf49ce1c2",
-   "inst": {
-    "id": "pm:polymarket:3215007:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-    "schliesst": 1796860740.0,
-    "ref": {
-     "id": "3215007",
-     "token_ja": "42865728742506860386768556888821101266630139112044622335353850919229585308601",
-     "token_nein": "8077351031134730167836761678618167504307708651130165095377248922919635337796",
-     "tick": 0.01,
-     "condition": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
-   },
-   "seite": "long",
-   "menge": 220.0,
-   "einstand": 0.7599999999999999,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793381024.3823931,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 219.78
-  },
   {
    "id": "p722ad016",
    "inst": {
@@ -97,8 +33,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9735,
-   "wert": 269.94
+   "kurs": 0.972,
+   "wert": 269.66
   },
   {
    "id": "pdcfb5d53",
@@ -129,8 +65,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0405,
-   "wert": 9.75
+   "kurs": 0.037500000000000006,
+   "wert": 8.75
   },
   {
    "id": "p7e5c2e70",
@@ -257,8 +193,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.6065,
-   "wert": 124.84
+   "kurs": 0.6074999999999999,
+   "wert": 125.04
   },
   {
    "id": "p21e9c816",
@@ -289,8 +225,8 @@
    "gebuehren": 1.85338,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.985,
-   "wert": 193.65
+   "kurs": 0.9884999999999999,
+   "wert": 194.64
   },
   {
    "id": "pc0b8a31d",
@@ -357,38 +293,6 @@
    "wert": 167.32
   },
   {
-   "id": "p54f0e36a",
-   "inst": {
-    "id": "pm:polymarket:1439555:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Fed rate cut by December 2026 meeting?",
-    "schliesst": 1801198740.0,
-    "ref": {
-     "id": "1439555",
-     "token_ja": "85002355202646770038788297383084634166875614093071220064343011133051368772502",
-     "token_nein": "55388042878106612984650771012856953294835512286392194574801105901687237873381",
-     "tick": 0.001,
-     "condition": "0xc60022fe066abd6f96c375adb09f38d92c4931f09c10b805354581b4e5465e93",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/fed-rate-cut-by-december-2026-meeting"
-   },
-   "seite": "long",
-   "menge": 169.0,
-   "einstand": 0.989,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793560676.2203774,
-   "gebuehren": 0.09193,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 168.83
-  },
-  {
    "id": "pa1fe7c67",
    "inst": {
     "id": "pm:polymarket:6404228:NEIN",
@@ -419,38 +323,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.125,
    "wert": 54.2
-  },
-  {
-   "id": "pf242aeda",
-   "inst": {
-    "id": "pm:polymarket:3215009:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-    "schliesst": 1796860740.0,
-    "ref": {
-     "id": "3215009",
-     "token_ja": "35090254409399344650860070211816464534198960801264823587796928404808383727584",
-     "token_nein": "17037715451587457598270390992151934195448806241696976473961259598235638233970",
-     "tick": 0.001,
-     "condition": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
-   },
-   "seite": "long",
-   "menge": 170.0,
-   "einstand": 0.9790000000000001,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793726549.3139398,
-   "gebuehren": 0.17475,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 169.83
   },
   {
    "id": "p0abe393e",
@@ -513,8 +385,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9339999999999999,
-   "wert": 175.18
+   "kurs": 0.9295,
+   "wert": 174.79
   },
   {
    "id": "pf5e1aa21",
@@ -609,40 +481,8 @@
    "gebuehren": 3.9984,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.345,
-   "wert": 108.8
-  },
-  {
-   "id": "p396ede21",
-   "inst": {
-    "id": "pm:polymarket:3215057:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will three people dissent the December Fed decision?",
-    "schliesst": 1796831940.0,
-    "ref": {
-     "id": "3215057",
-     "token_ja": "111507960925525270994926027703100307454760388565837337124822856979198514054315",
-     "token_nein": "71172329644199256613113670116037017710125816935158791587133036046681136721410",
-     "tick": 0.001,
-     "condition": "0xe43c3d2b64ead284cb903280d5d4156954d8c682174c35ad20e732d2f9f2c50e",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-three-people-dissent-the-december-fed-decision-20260730000304477"
-   },
-   "seite": "long",
-   "menge": 172.0,
-   "einstand": 0.9701395348837208,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794454520.8247,
-   "gebuehren": 0.24913,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 171.83
+   "kurs": 0.315,
+   "wert": 99.2
   },
   {
    "id": "p766850e1",
@@ -897,7 +737,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.915,
+   "kurs": 0.9145000000000001,
    "wert": 217.73
   },
   {
@@ -961,8 +801,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.93,
-   "wert": 161.47
+   "kurs": 0.9315,
+   "wert": 161.65
   },
   {
    "id": "pf5fa03a1",
@@ -993,8 +833,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8915,
-   "wert": 218.3
+   "kurs": 0.8965000000000001,
+   "wert": 219.52
   },
   {
    "id": "p58d049a1",
@@ -1025,8 +865,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.973,
-   "wert": 252.72
+   "kurs": 0.9715,
+   "wert": 251.94
   },
   {
    "id": "p19982443",
@@ -1057,8 +897,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.955,
-   "wert": 187.35
+   "kurs": 0.958,
+   "wert": 188.33
   },
   {
    "id": "pd5c96588",
@@ -1089,8 +929,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.923,
-   "wert": 262.77
+   "kurs": 0.9255,
+   "wert": 263.34
   },
   {
    "id": "p95431f71",
@@ -1157,11 +997,11 @@
    "wert": 154.66
   }
  ],
- "realisiert": -3847.70916,
+ "realisiert": -3951.5041599999995,
  "gebuehren": 316.0824099999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796849967.0131013,
+ "letzter_tick": 1796850866.8298967,
  "kontrolle_bis": 1796842868.100153
 }
