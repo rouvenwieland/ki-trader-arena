@@ -248,14 +248,23 @@
     },
     "anteil": 0.15
    },
-   "stock:TLT": {
+   "stock:XLF": {
     "inst": {
-     "id": "stock:TLT",
+     "id": "stock:XLF",
      "art": "stock",
      "venue": "yahoo",
-     "symbol": "TLT"
+     "symbol": "XLF"
     },
-    "anteil": 0.1
+    "anteil": 0.05
+   },
+   "stock:XLE": {
+    "inst": {
+     "id": "stock:XLE",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "XLE"
+    },
+    "anteil": 0.06
    },
    "stock:IWM": {
     "inst": {
@@ -266,23 +275,14 @@
     },
     "anteil": 0.07
    },
-   "stock:XLE": {
+   "spot:BTC-USD": {
     "inst": {
-     "id": "stock:XLE",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLE"
+     "id": "spot:BTC-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "BTC-USD"
     },
-    "anteil": 0.07
-   },
-   "stock:XLF": {
-    "inst": {
-     "id": "stock:XLF",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLF"
-    },
-    "anteil": 0.06
+    "anteil": 0.1
    },
    "stock:GLD": {
     "inst": {
@@ -292,20 +292,11 @@
      "symbol": "GLD"
     },
     "anteil": 0.04
-   },
-   "spot:BTC-USD": {
-    "inst": {
-     "id": "spot:BTC-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "BTC-USD"
-    },
-    "anteil": 0.09
    }
   },
-  "schwelle_pp": 3.0,
-  "seit": 1796742136.9957814,
-  "entscheidung_id": "da135d994"
+  "schwelle_pp": 4.0,
+  "seit": 1796829243.3058343,
+  "entscheidung_id": "d67b2f2c2"
  },
  "auftraege": []
 }
