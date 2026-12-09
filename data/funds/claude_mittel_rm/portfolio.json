@@ -69,8 +69,8 @@
    "ausstiegsplan": "Halten bis 31.12.; Gewinnmitnahme ≥0,93 oder Neubewertung nach NVDA-Earnings 17./19.11.",
    "entscheidung_id": "dce9924e1",
    "invalidierung": "NVDA-Marktkap > Apple −10 % (NVDA >~210 bei Apple ~355) oder Apple −20 % binnen Tagen",
-   "kurs": 0.9844999999999999,
-   "wert": 1314.62
+   "kurs": 0.9835,
+   "wert": 1313.29
   },
   {
    "id": "pea9d23a3",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 50118.895000000004,
-   "wert": 711.24
+   "kurs": 50263.195,
+   "wert": 713.29
   },
   {
    "id": "p994b6370",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.6665000000000001,
-   "wert": 327.18
+   "kurs": 0.665,
+   "wert": 325.7
   },
   {
    "id": "p75b03ffe",
@@ -356,8 +356,8 @@
    "ausstiegsplan": "Bis Vereidigung halten; schließen, wenn beide Beine zusammen ≥0.97 verkaufbar.",
    "entscheidung_id": "d5f5d56d9",
    "invalidierung": "Nachweislich abweichende PredictIt-Regel, die Eisenkot-JA bei PredictIt und NEIN bei Polymarket zulässt.",
-   "kurs": 0.9595,
-   "wert": 670.6
+   "kurs": 0.9604999999999999,
+   "wert": 672.0
   },
   {
    "id": "p2567180c",
@@ -489,7 +489,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796855366.5178697,
+ "letzter_tick": 1796856266.834889,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
