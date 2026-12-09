@@ -1,11 +1,11 @@
 {
  "version": 1,
- "stand": 1796809290.7020495,
+ "stand": 1796810102.496223,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
   "heute_eur": 0.0,
-  "gesamt_eur": 151.6,
+  "gesamt_eur": 151.57,
   "tagesdeckel_eur": 12.0,
   "gesamtdeckel_eur": 190.0,
   "claude_ende": "2026-11-14",
@@ -87,16 +87,16 @@
    "id": "liga_kimi",
    "name": "Kimi (Moonshot)",
    "typ": "liga",
-   "rendite_pct": 28.23,
-   "equity_eur": 13201.06,
+   "rendite_pct": 28.4,
+   "equity_eur": 13216.01,
    "max_drawdown_pct": -46.15,
    "status": "pausiert (kein Guthaben)",
    "modell": "kimi-k3",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 0.0,
    "rendite_ki_pct": [
-    -36.57,
-    182.85
+    -36.49,
+    183.58
    ],
    "verlauf_pct": [
     0.0,
@@ -138,7 +138,7 @@
     36.95,
     28.96,
     29.56,
-    28.23
+    28.4
    ]
   },
   {
@@ -146,16 +146,16 @@
    "id": "schwarm_claude",
    "name": "Schwarm (nur Claude)",
    "typ": "schwarm",
-   "rendite_pct": 0.93,
-   "equity_eur": 10364.82,
+   "rendite_pct": 1.01,
+   "equity_eur": 10371.89,
    "max_drawdown_pct": -3.99,
    "status": "wartet auf ersten Lauf",
    "modell": null,
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 0.0,
    "rendite_ki_pct": [
-    -6.54,
-    9.11
+    -6.41,
+    9.14
    ],
    "verlauf_pct": [
     -0.04,
@@ -167,11 +167,11 @@
     2.76,
     2.76,
     2.76,
-    2.56,
+    2.51,
     2.92,
     3.58,
     2.38,
-    0.19,
+    0.2,
     1.31,
     1.25,
     0.97,
@@ -182,10 +182,10 @@
     1.11,
     0.91,
     1.05,
-    0.97,
+    0.96,
     0.94,
     1.04,
-    1.16,
+    1.17,
     1.2,
     1.14,
     1.04,
@@ -197,7 +197,7 @@
     1.28,
     1.28,
     1.01,
-    0.93
+    1.01
    ]
   },
   {
@@ -206,7 +206,7 @@
    "name": "OpenAI",
    "typ": "liga",
    "rendite_pct": 0.0,
-   "equity_eur": 10294.87,
+   "equity_eur": 10293.01,
    "max_drawdown_pct": 0.0,
    "status": "Fehler: Modellfehler: gpt-5-mini: HTTP 400 {\n  \"error\": {\n    \"message\": \"Unsupported parameter: 'max_tokens' is not supported with this model. Use ",
    "modell": "gpt-5-mini",
@@ -265,7 +265,7 @@
    "name": "Kontrolle: Markt-Kopierer",
    "typ": "benchmark",
    "rendite_pct": -0.0,
-   "equity_eur": 10269.6,
+   "equity_eur": 10267.74,
    "max_drawdown_pct": 0.0,
    "status": "läuft",
    "modell": null,
@@ -324,14 +324,14 @@
    "name": "Schwarm (nur Liga)",
    "typ": "schwarm",
    "rendite_pct": -2.56,
-   "equity_eur": 10006.56,
+   "equity_eur": 10005.1,
    "max_drawdown_pct": -9.16,
    "status": "wartet auf ersten Lauf",
    "modell": null,
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 0.0,
    "rendite_ki_pct": [
-    -9.7,
+    -9.69,
     5.97
    ],
    "verlauf_pct": [
@@ -368,7 +368,7 @@
     -2.49,
     -2.47,
     -2.4,
-    -2.47,
+    -2.48,
     -2.44,
     -2.51,
     -2.53,
@@ -382,16 +382,16 @@
    "id": "claude_mittel_rm",
    "name": "Claude Mittel+RM (A/B)",
    "typ": "claude",
-   "rendite_pct": -2.79,
-   "equity_eur": 9981.9,
+   "rendite_pct": -2.75,
+   "equity_eur": 9984.71,
    "max_drawdown_pct": -12.8,
    "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
-   "kosten_gesamt_eur": 36.149,
+   "kosten_gesamt_eur": 36.142,
    "rendite_ki_pct": [
-    -17.63,
-    14.02
+    -17.58,
+    14.03
    ],
    "verlauf_pct": [
     0.0,
@@ -399,41 +399,41 @@
     0.13,
     0.15,
     -0.0,
-    2.78,
+    2.77,
     2.59,
     1.73,
     1.09,
     1.4,
-    2.59,
-    3.99,
+    2.52,
+    3.78,
     0.58,
     -1.08,
     -0.35,
-    -0.67,
-    -0.01,
+    -0.59,
+    -0.06,
     2.77,
     0.86,
     1.97,
-    -2.01,
-    -4.19,
-    -5.21,
+    -2.0,
+    -4.16,
+    -5.19,
     -4.85,
     -5.68,
-    -4.99,
-    -3.93,
-    -3.08,
+    -4.97,
+    -3.91,
+    -3.14,
     -2.95,
     -2.26,
-    -2.2,
-    -2.12,
-    -2.32,
-    -3.09,
+    -2.21,
+    -2.08,
+    -2.26,
+    -3.16,
     -3.14,
     -3.59,
-    -3.4,
+    -3.42,
+    -2.85,
     -2.89,
-    -2.88,
-    -2.79
+    -2.75
    ]
   },
   {
@@ -442,12 +442,12 @@
    "name": "Claude Vorsichtig",
    "typ": "claude",
    "rendite_pct": -2.94,
-   "equity_eur": 9992.17,
+   "equity_eur": 9990.36,
    "max_drawdown_pct": -6.34,
    "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (Netzwerk: ReadTimeout)",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
-   "kosten_gesamt_eur": 38.386,
+   "kosten_gesamt_eur": 38.379,
    "rendite_ki_pct": [
     -12.86,
     4.21
@@ -501,7 +501,7 @@
    "name": "60/40 (SPY/AGG)",
    "typ": "benchmark",
    "rendite_pct": -3.17,
-   "equity_eur": 9968.13,
+   "equity_eur": 9966.33,
    "max_drawdown_pct": -6.44,
    "status": "läuft",
    "modell": null,
@@ -560,7 +560,7 @@
    "name": "Gemini Flash",
    "typ": "liga",
    "rendite_pct": -3.98,
-   "equity_eur": 9884.63,
+   "equity_eur": 9882.84,
    "max_drawdown_pct": -7.04,
    "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
    "modell": "models/nano-banana-pro-preview",
@@ -619,7 +619,7 @@
    "name": "S&P-500-ETF (SPY)",
    "typ": "benchmark",
    "rendite_pct": -4.71,
-   "equity_eur": 9810.11,
+   "equity_eur": 9808.34,
    "max_drawdown_pct": -10.6,
    "status": "läuft",
    "modell": null,
@@ -677,8 +677,8 @@
    "id": "schwarm_alle",
    "name": "Schwarm (alle KI)",
    "typ": "schwarm",
-   "rendite_pct": -6.08,
-   "equity_eur": 9645.25,
+   "rendite_pct": -6.05,
+   "equity_eur": 9646.77,
    "max_drawdown_pct": -18.63,
    "status": "wartet auf ersten Lauf",
    "modell": null,
@@ -686,7 +686,7 @@
    "kosten_gesamt_eur": 0.0,
    "rendite_ki_pct": [
     -26.05,
-    17.04
+    17.07
    ],
    "verlauf_pct": [
     -0.03,
@@ -698,37 +698,37 @@
     9.09,
     8.65,
     5.67,
-    6.67,
+    6.76,
     7.51,
     6.71,
     2.03,
-    -2.59,
-    -1.0,
+    -2.61,
+    -0.96,
     -4.65,
     -4.66,
     -4.92,
-    -5.01,
-    -4.62,
+    -5.03,
+    -4.67,
     -4.87,
     -4.74,
     -4.87,
     -4.97,
-    -5.31,
+    -5.32,
     -5.38,
     -5.31,
-    -5.21,
+    -5.17,
     -5.31,
     -5.45,
     -5.46,
     -5.28,
-    -5.29,
     -5.28,
+    -5.29,
     -5.39,
     -5.59,
-    -5.63,
+    -5.64,
     -5.84,
     -5.95,
-    -6.08
+    -6.05
    ]
   },
   {
@@ -736,8 +736,8 @@
    "id": "liga_deepseek",
    "name": "DeepSeek",
    "typ": "liga",
-   "rendite_pct": -6.76,
-   "equity_eur": 9599.11,
+   "rendite_pct": -6.75,
+   "equity_eur": 9597.94,
    "max_drawdown_pct": -20.73,
    "status": "aktiv",
    "modell": "deepseek-chat",
@@ -787,7 +787,7 @@
     -5.8,
     -6.45,
     -6.81,
-    -6.76
+    -6.75
    ]
   },
   {
@@ -795,16 +795,16 @@
    "id": "claude_mittel",
    "name": "Claude Mittel",
    "typ": "claude",
-   "rendite_pct": -9.57,
-   "equity_eur": 9309.61,
+   "rendite_pct": -9.59,
+   "equity_eur": 9305.66,
    "max_drawdown_pct": -13.43,
    "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
-   "kosten_gesamt_eur": 38.306,
+   "kosten_gesamt_eur": 38.299,
    "rendite_ki_pct": [
     -19.84,
-    -0.77
+    -0.82
    ],
    "verlauf_pct": [
     0.0,
@@ -846,7 +846,7 @@
     -10.44,
     -9.23,
     -9.87,
-    -9.57
+    -9.59
    ]
   },
   {
@@ -855,12 +855,12 @@
    "name": "Claude Aggressiv",
    "typ": "claude",
    "rendite_pct": -10.96,
-   "equity_eur": 9166.87,
+   "equity_eur": 9164.69,
    "max_drawdown_pct": -24.83,
    "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
-   "kosten_gesamt_eur": 37.417,
+   "kosten_gesamt_eur": 37.41,
    "rendite_ki_pct": [
     -37.38,
     12.92
@@ -913,16 +913,16 @@
    "id": "ko_shannon",
    "name": "Kontrolle: Shannons Dämon (BTC/Cash 50/50)",
    "typ": "benchmark",
-   "rendite_pct": -20.27,
-   "equity_eur": 8204.02,
+   "rendite_pct": -20.32,
+   "equity_eur": 8196.66,
    "max_drawdown_pct": -27.32,
    "status": "läuft",
    "modell": null,
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 0.0,
    "rendite_ki_pct": [
-    -39.8,
-    0.36
+    -39.89,
+    0.15
    ],
    "verlauf_pct": [
     -0.31,
@@ -939,32 +939,32 @@
     -3.07,
     -5.06,
     -6.57,
-    -9.18,
-    -8.64,
-    -8.61,
-    -8.74,
+    -8.71,
+    -8.63,
+    -8.71,
+    -8.73,
     -9.82,
     -10.5,
-    -13.37,
-    -11.9,
+    -13.12,
+    -11.91,
     -11.43,
     -11.25,
     -12.23,
     -12.32,
-    -11.7,
-    -12.31,
-    -12.53,
-    -12.19,
-    -12.71,
-    -11.36,
-    -12.21,
-    -17.83,
-    -17.89,
-    -25.09,
-    -22.9,
-    -20.39,
-    -20.65,
-    -20.27
+    -11.81,
+    -12.38,
+    -12.51,
+    -12.17,
+    -12.91,
+    -11.54,
+    -12.22,
+    -18.0,
+    -17.48,
+    -25.56,
+    -23.04,
+    -20.49,
+    -20.58,
+    -20.32
    ]
   },
   {
@@ -972,8 +972,8 @@
    "id": "bm_affe",
    "name": "Zufallsaffe",
    "typ": "benchmark",
-   "rendite_pct": -29.07,
-   "equity_eur": 7301.91,
+   "rendite_pct": -29.1,
+   "equity_eur": 7297.51,
    "max_drawdown_pct": -31.64,
    "status": "läuft",
    "modell": null,
@@ -981,7 +981,7 @@
    "kosten_gesamt_eur": 0.0,
    "rendite_ki_pct": [
     -45.51,
-    -14.47
+    -14.5
    ],
    "verlauf_pct": [
     -0.28,
@@ -1023,7 +1023,7 @@
     -29.78,
     -28.53,
     -28.63,
-    -29.07
+    -29.1
    ]
   },
   {
@@ -1032,7 +1032,7 @@
    "name": "Kontrolle: Immer NEIN",
    "typ": "benchmark",
    "rendite_pct": -36.17,
-   "equity_eur": 6554.86,
+   "equity_eur": 6553.4,
    "max_drawdown_pct": -43.53,
    "status": "läuft",
    "modell": null,
@@ -1052,36 +1052,36 @@
     -17.96,
     -20.32,
     -19.13,
-    -18.94,
+    -18.97,
     -19.65,
     -22.61,
     -21.64,
-    -26.25,
-    -25.58,
+    -26.37,
+    -25.45,
     -27.02,
     -25.03,
     -25.34,
-    -26.15,
-    -27.07,
+    -26.24,
+    -27.21,
     -27.38,
     -26.51,
-    -27.31,
-    -27.93,
-    -29.0,
+    -27.35,
+    -27.91,
+    -29.08,
     -29.43,
     -30.77,
-    -30.36,
-    -30.67,
-    -29.85,
+    -30.4,
+    -30.68,
+    -29.86,
     -32.3,
-    -31.32,
-    -30.87,
-    -31.91,
-    -34.73,
-    -37.58,
-    -37.45,
-    -36.19,
-    -34.6,
+    -31.28,
+    -30.96,
+    -31.98,
+    -34.97,
+    -37.53,
+    -37.49,
+    -36.25,
+    -34.58,
     -36.17
    ]
   },
@@ -1090,16 +1090,16 @@
    "id": "bm_btc",
    "name": "Buy & Hold BTC",
    "typ": "benchmark",
-   "rendite_pct": -37.54,
-   "equity_eur": 6430.63,
+   "rendite_pct": -37.62,
+   "equity_eur": 6420.89,
    "max_drawdown_pct": -48.5,
    "status": "läuft",
    "modell": null,
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 0.0,
    "rendite_ki_pct": [
-    -64.18,
-    -2.16
+    -64.23,
+    -2.3
    ],
    "verlauf_pct": [
     -0.65,
@@ -1141,7 +1141,7 @@
     -43.2,
     -37.54,
     -38.41,
-    -37.54
+    -37.62
    ]
   },
   {
@@ -1150,7 +1150,7 @@
    "name": "Regelfonds: Wetter-Ensemble",
    "typ": "benchmark",
    "rendite_pct": -94.37,
-   "equity_eur": 578.4,
+   "equity_eur": 578.29,
    "max_drawdown_pct": -94.91,
    "status": "läuft",
    "modell": null,
@@ -1166,18 +1166,18 @@
     -28.23,
     -40.46,
     -47.04,
-    -52.51,
+    -55.06,
     -37.04,
     -37.44,
     -49.15,
     -55.38,
     -58.13,
-    -65.24,
+    -65.07,
     -69.56,
     -62.83,
     -56.83,
-    -70.26,
-    -73.13,
+    -70.15,
+    -72.36,
     -74.44,
     -77.68,
     -78.57,
@@ -1187,8 +1187,8 @@
     -89.28,
     -90.06,
     -91.07,
-    -92.3,
-    -93.38,
+    -92.28,
+    -93.15,
     -93.67,
     -94.37,
     -94.37,
@@ -1276,6 +1276,31 @@
  ],
  "ereignisse": [
   {
+   "ts": 1796810018.885093,
+   "typ": "nachricht_position",
+   "titel": "Nachricht zu pm:polymarket:3215009:NEIN: Trump aide ‘emailed Fed officials urging them to cut interest rates’ (Guardian Welt)"
+  },
+  {
+   "ts": 1796810018.885093,
+   "typ": "nachricht_position",
+   "titel": "Nachricht zu pm:polymarket:3215007:NEIN: Trump aide ‘emailed Fed officials urging them to cut interest rates’ (Guardian Welt)"
+  },
+  {
+   "ts": 1796810018.885093,
+   "typ": "nachricht_position",
+   "titel": "Nachricht zu pm:polymarket:3215009:JA: Trump aide ‘emailed Fed officials urging them to cut interest rates’ (Guardian Welt)"
+  },
+  {
+   "ts": 1796810018.885093,
+   "typ": "nachricht_position",
+   "titel": "Nachricht zu pm:polymarket:3215007:JA: Trump aide ‘emailed Fed officials urging them to cut interest rates’ (Guardian Welt)"
+  },
+  {
+   "ts": 1796810018.885093,
+   "typ": "nachricht_position",
+   "titel": "Nachricht zu pm:polymarket:3215008:NEIN: Trump aide ‘emailed Fed officials urging them to cut interest rates’ (Guardian Welt)"
+  },
+  {
    "ts": 1796808218.5905988,
    "typ": "wettmarkt_bewegung",
    "titel": "Wette „Will Avengers: Doomsday be the top grossing movie of 2026?“ +6 Prozentpunkte in 1 h (0.26→0.32)"
@@ -1289,31 +1314,6 @@
    "ts": 1796807319.0418088,
    "typ": "nachricht_position",
    "titel": "Nachricht zu pm:polymarket:682705:NEIN: Public sector to be banned from paying ransoms to hackers under government’s cyber plan – UK politics live (Guardian Welt)"
-  },
-  {
-   "ts": 1796807319.0418088,
-   "typ": "nachricht_position",
-   "titel": "Nachricht zu pm:polymarket:682708:JA: Public sector to be banned from paying ransoms to hackers under government’s cyber plan – UK politics live (Guardian Welt)"
-  },
-  {
-   "ts": 1796807319.0418088,
-   "typ": "nachricht_position",
-   "titel": "Nachricht zu spot:ETH-USD: Ethereum Foundation declares ‘war mode’ to fast-track quantum security (Cointelegraph)"
-  },
-  {
-   "ts": 1796805519.0337596,
-   "typ": "nachricht_position",
-   "titel": "Nachricht zu opt:BTC-25DEC26-72000-P: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows (Cointelegraph)"
-  },
-  {
-   "ts": 1796805519.0337596,
-   "typ": "nachricht_position",
-   "titel": "Nachricht zu spot:BTC-USD: Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows (Cointelegraph)"
-  },
-  {
-   "ts": 1796801798.072665,
-   "typ": "volatilitaet",
-   "titel": "Volatilitätsausbruch spot:XRP-USD: +1.7 % in 1 h (normal ≈ 0.57 %)"
   }
  ]
 }
