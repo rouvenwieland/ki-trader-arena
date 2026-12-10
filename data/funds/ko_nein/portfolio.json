@@ -2,72 +2,8 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 3379.316709273285,
+ "cash": 3657.316709273285,
  "positionen": [
-  {
-   "id": "p722ad016",
-   "inst": {
-    "id": "pm:polymarket:682705:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-    "schliesst": 1793159940.0,
-    "ref": {
-     "id": "682705",
-     "token_ja": "20006732765674855733524007935991362439352594042415161039767275461950712817548",
-     "token_nein": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
-     "tick": 0.01,
-     "condition": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election"
-   },
-   "seite": "long",
-   "menge": 278.0,
-   "einstand": 0.6,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793382823.7048643,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.8
-  },
-  {
-   "id": "pdcfb5d53",
-   "inst": {
-    "id": "pm:polymarket:682708:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
-    "schliesst": 1793159940.0,
-    "ref": {
-     "id": "682708",
-     "token_ja": "52487256270918227930942830546248720603566203568229607048093730748840489555808",
-     "token_nein": "1507744758511144558263623459899956467548763419522526462308518027912401299177",
-     "tick": 0.001,
-     "condition": "0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election"
-   },
-   "seite": "long",
-   "menge": 250.0,
-   "einstand": 0.6692653199999999,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793382823.7048643,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.32
-  },
   {
    "id": "p7e5c2e70",
    "inst": {
@@ -193,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.6575,
-   "wert": 135.34
+   "kurs": 0.6595,
+   "wert": 135.75
   },
   {
    "id": "p21e9c816",
@@ -385,7 +321,7 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8795,
+   "kurs": 0.8785000000000001,
    "wert": 163.35
   },
   {
@@ -577,8 +513,8 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.44499999999999995,
-   "wert": 166.32
+   "kurs": 0.435,
+   "wert": 162.36
   },
   {
    "id": "p9176f163",
@@ -705,8 +641,8 @@
    "gebuehren": 0.55088,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9704999999999999,
-   "wert": 240.04
+   "kurs": 0.972,
+   "wert": 240.78
   },
   {
    "id": "pa7ff9249",
@@ -802,7 +738,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9315,
-   "wert": 161.82
+   "wert": 161.99
   },
   {
    "id": "pf5fa03a1",
@@ -833,8 +769,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8405,
-   "wert": 205.8
+   "kurs": 0.8334999999999999,
+   "wert": 204.08
   },
   {
    "id": "p58d049a1",
@@ -897,8 +833,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9615,
-   "wert": 188.73
+   "kurs": 0.961,
+   "wert": 188.92
   },
   {
    "id": "pd5c96588",
@@ -929,8 +865,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.93,
-   "wert": 264.76
+   "kurs": 0.937,
+   "wert": 265.91
   },
   {
    "id": "p95431f71",
@@ -1061,11 +997,11 @@
    "wert": 139.36
   }
  ],
- "realisiert": -1970.3041599999997,
+ "realisiert": -2026.4204899999995,
  "gebuehren": 321.0237699999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796946067.9814057,
+ "letzter_tick": 1796946968.0488927,
  "kontrolle_bis": 1796915460.6256287
 }
