@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 703.72,
-   "wert": 2098.76
+   "kurs": 703.5,
+   "wert": 2098.11
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 47253.725000000006,
-   "wert": 670.58
+   "kurs": 47398.229999999996,
+   "wert": 672.63
   },
   {
    "id": "p994b6370",
@@ -199,8 +199,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.065,
-   "wert": 12.0
+   "kurs": 0.055,
+   "wert": 10.0
   },
   {
    "id": "p6edb4531",
@@ -489,7 +489,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796937967.3866825,
+ "letzter_tick": 1796938867.4198687,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
