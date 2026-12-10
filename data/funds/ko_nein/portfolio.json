@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1567.831739273285,
+ "cash": 1400.508579273285,
  "positionen": [
   {
    "id": "p722ad016",
@@ -33,8 +33,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.984,
-   "wert": 272.72
+   "kurs": 0.9775,
+   "wert": 269.38
   },
   {
    "id": "pdcfb5d53",
@@ -65,8 +65,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0225,
-   "wert": 5.25
+   "kurs": 0.027499999999999997,
+   "wert": 4.75
   },
   {
    "id": "p7e5c2e70",
@@ -385,8 +385,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9295,
-   "wert": 176.54
+   "kurs": 0.929,
+   "wert": 176.35
   },
   {
    "id": "pf5e1aa21",
@@ -545,8 +545,8 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.986,
-   "wert": 165.48
+   "kurs": 0.9864999999999999,
+   "wert": 165.65
   },
   {
    "id": "pe3de2c63",
@@ -769,8 +769,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.025500000000000002,
-   "wert": 9.93
+   "kurs": 0.0445,
+   "wert": 15.61
   },
   {
    "id": "p77d44c54",
@@ -833,8 +833,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8795,
-   "wert": 215.35
+   "kurs": 0.8855,
+   "wert": 216.09
   },
   {
    "id": "p58d049a1",
@@ -1027,13 +1027,45 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.175,
    "wert": 176.29
+  },
+  {
+   "id": "p0515fe10",
+   "inst": {
+    "id": "pm:polymarket:7483135:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
+    "schliesst": 1801457940.0,
+    "ref": {
+     "id": "7483135",
+     "token_ja": "19911149085355716665861085655822618253983780633577263822015476686923456611887",
+     "token_nein": "33824188058809549120240914700613455641313944727712843640671703357157954395781",
+     "tick": 0.01,
+     "condition": "0x46375e6b364dd2226b5026e608e931c833f9533d6be62ec56c65df95df1799b5",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/time-person-of-the-year-2026-which-theme"
+   },
+   "seite": "long",
+   "menge": 1276.0,
+   "einstand": 0.13,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796883635.50671,
+   "gebuehren": 1.44316,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.125,
+   "wert": 153.12
   }
  ],
  "realisiert": -3951.5041599999995,
- "gebuehren": 317.47613999999993,
+ "gebuehren": 318.9192999999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796882735.3360176,
- "kontrolle_bis": 1796861115.7645404
+ "letzter_tick": 1796883635.50671,
+ "kontrolle_bis": 1796882832.7993495
 }
