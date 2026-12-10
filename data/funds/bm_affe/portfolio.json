@@ -2,10 +2,10 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3887.242311848958,
+ "cash": 3270.4420499948305,
  "positionen": [
   {
-   "id": "p152b9dfb",
+   "id": "pbfffbf2c",
    "inst": {
     "id": "spot:DOGE-USD",
     "art": "spot",
@@ -13,60 +13,60 @@
     "symbol": "DOGE-USD"
    },
    "seite": "long",
-   "menge": 29501.089227637367,
-   "einstand": 0.048529704,
+   "menge": 44682.27329263495,
+   "einstand": 0.04925767138512599,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1796774667.8151653,
-   "gebuehren": 8.59007476736898,
+   "eroeffnet": 1796861023.5421126,
+   "gebuehren": 13.205668407534024,
    "funding": 0.0,
-   "kurs": 0.049505,
-   "wert": 1460.01
+   "kurs": 0.049229999999999996,
+   "wert": 2198.81
   },
   {
-   "id": "pbf054836",
+   "id": "pd8af6944",
    "inst": {
-    "id": "spot:BTC-USD",
+    "id": "spot:SOL-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "BTC-USD"
+    "symbol": "SOL-USD"
    },
    "seite": "long",
-   "menge": 0.026239811219201006,
-   "einstand": 47344.854903995016,
+   "menge": 13.172298157952333,
+   "einstand": 62.242445999999994,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1796774667.8151653,
-   "gebuehren": 7.453920329287754,
+   "eroeffnet": 1796861023.5421126,
+   "gebuehren": 4.919256340753485,
    "funding": 0.0,
-   "kurs": 50525.685,
-   "wert": 1325.78
+   "kurs": 62.224999999999994,
+   "wert": 819.58
   },
   {
-   "id": "p9d2940ca",
+   "id": "p8525c930",
    "inst": {
-    "id": "spot:XRP-USD",
+    "id": "spot:ADA-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "XRP-USD"
+    "symbol": "ADA-USD"
    },
    "seite": "long",
-   "menge": 1698.3891800527713,
-   "einstand": 0.7895578799999999,
+   "menge": 12967.739426258931,
+   "einstand": 0.1305759446398365,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1796774667.8151653,
-   "gebuehren": 8.045859362504425,
+   "eroeffnet": 1796861023.5421126,
+   "gebuehren": 10.159648952562067,
    "funding": 0.0,
-   "kurs": 0.81735,
-   "wert": 1388.09
+   "kurs": 0.13052,
+   "wert": 1691.77
   }
  ],
- "realisiert": -2359.5422551094466,
- "gebuehren": 1813.345187132241,
+ "realisiert": -2248.938069647987,
+ "gebuehren": 1866.5326577867424,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796860124.208301,
- "letzter_tag": "2026-12-09"
+ "letzter_tick": 1796861023.5421126,
+ "letzter_tag": "2026-12-10"
 }
