@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1735.145469273285,
+ "cash": 1567.831739273285,
  "positionen": [
   {
    "id": "p722ad016",
@@ -33,8 +33,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.977,
-   "wert": 271.05
+   "kurs": 0.97,
+   "wert": 267.99
   },
   {
    "id": "pdcfb5d53",
@@ -65,8 +65,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0395,
-   "wert": 9.75
+   "kurs": 0.036500000000000005,
+   "wert": 8.5
   },
   {
    "id": "p7e5c2e70",
@@ -737,8 +737,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.918,
-   "wert": 218.45
+   "kurs": 0.9215,
+   "wert": 219.88
   },
   {
    "id": "p170762ed",
@@ -802,7 +802,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9415,
-   "wert": 162.52
+   "wert": 162.69
   },
   {
    "id": "pf5fa03a1",
@@ -833,8 +833,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.904,
-   "wert": 221.24
+   "kurs": 0.9005000000000001,
+   "wert": 220.25
   },
   {
    "id": "p58d049a1",
@@ -865,8 +865,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9735,
-   "wert": 252.98
+   "kurs": 0.9744999999999999,
+   "wert": 253.24
   },
   {
    "id": "p19982443",
@@ -897,7 +897,7 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9644999999999999,
+   "kurs": 0.9635,
    "wert": 189.32
   },
   {
@@ -929,8 +929,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9275,
-   "wert": 263.91
+   "kurs": 0.931,
+   "wert": 264.76
   },
   {
    "id": "p95431f71",
@@ -961,8 +961,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.335,
-   "wert": 175.89
+   "kurs": 0.345,
+   "wert": 181.22
   },
   {
    "id": "p59ee68b2",
@@ -995,13 +995,45 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.44,
    "wert": 170.94
+  },
+  {
+   "id": "p06478483",
+   "inst": {
+    "id": "pm:polymarket:2363844:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+    "schliesst": 1798675200.0,
+    "ref": {
+     "id": "2363844",
+     "token_ja": "75219721190829533004296881569889865263645607082195400521306397405990606723860",
+     "token_nein": "114169068717289116554861249264824916099637224786297311464587351996474994462411",
+     "tick": 0.01,
+     "condition": "0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/time-person-of-the-year-2026"
+   },
+   "seite": "long",
+   "menge": 1037.0,
+   "einstand": 0.16,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796861924.1550093,
+   "gebuehren": 1.39373,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.155,
+   "wert": 155.55
   }
  ],
  "realisiert": -3951.5041599999995,
- "gebuehren": 316.0824099999999,
+ "gebuehren": 317.47613999999993,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796861023.5421126,
- "kontrolle_bis": 1796842868.100153
+ "letzter_tick": 1796861924.1550093,
+ "kontrolle_bis": 1796861115.7645404
 }
