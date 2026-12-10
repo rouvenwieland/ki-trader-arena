@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 48522.104999999996,
-   "wert": 688.58
+   "kurs": 48429.195,
+   "wert": 687.27
   },
   {
    "id": "p994b6370",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.6615,
-   "wert": 324.72
+   "kurs": 0.664,
+   "wert": 326.2
   },
   {
    "id": "p75b03ffe",
@@ -357,7 +357,7 @@
    "entscheidung_id": "d5f5d56d9",
    "invalidierung": "Nachweislich abweichende PredictIt-Regel, die Eisenkot-JA bei PredictIt und NEIN bei Polymarket zulässt.",
    "kurs": 0.9755,
-   "wert": 681.8
+   "wert": 681.1
   },
   {
    "id": "p2567180c",
@@ -424,8 +424,8 @@
    "ausstiegsplan": "Halten bis Abrechnung (Mai 2027). Neu bewerten nach Le-Pen-Kassationsurteil (bis Jan. 2027) und Kandidatenliste (März 2027). Teilverkauf bei NEIN ≥0.95.",
    "entscheidung_id": "d08d37898",
    "invalidierung": "Mélenchon ≥20 % in ≥2 seriösen Umfragen (Ifop/Elabe/Odoxa) oder Stichwahl gegen RN ≤58:42; oder NEIN-Preis <0.75",
-   "kurs": 0.895,
-   "wert": 305.27
+   "kurs": 0.885,
+   "wert": 301.84
   },
   {
    "id": "p51c17729",
@@ -489,7 +489,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796889036.2947369,
+ "letzter_tick": 1796889935.8883018,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
