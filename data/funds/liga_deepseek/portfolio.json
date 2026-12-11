@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 45832.835,
-   "wert": 982.42,
+   "kurs": 45953.805,
+   "wert": 985.01,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d33c0c3fc",
-   "kurs": 703.64,
-   "wert": 2539.05,
+   "kurs": 703.68,
+   "wert": 2539.2,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 59.0,
-   "wert": 563.68
+   "kurs": 59.01,
+   "wert": 563.78
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dda218855",
-   "kurs": 54.62,
-   "wert": 816.64
+   "kurs": 54.75,
+   "wert": 818.59
   },
   {
    "id": "p2b691401",
@@ -108,8 +108,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 96.365,
-   "wert": 1559.33
+   "kurs": 96.38,
+   "wert": 1559.57
   },
   {
    "id": "pa6e34ca3",
@@ -129,8 +129,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 263.2,
-   "wert": 688.28
+   "kurs": 263.96,
+   "wert": 690.26
   },
   {
    "id": "p3c4bcade",
@@ -150,8 +150,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 338.495,
-   "wert": 403.8
+   "kurs": 337.56,
+   "wert": 402.68
   },
   {
    "id": "p085ecc7c",
@@ -185,7 +185,7 @@
    "entscheidung_id": "db1b1ca8a",
    "invalidierung": "BTC 3 Tagesschlüsse in Folge über 47.500 (Touch-Distanz wieder >18%), ODER: der 35k-Touch-Markt fällt unter 0,20 (dann preist der Markt die ganze Abwärtskette plötzlich als tot = Regimewechsel), ODER eine offizielle Fed-Erklärung, die eine Notfall-Liquiditätsfazilität für Krypto-Kreditgeber ankündig",
    "kurs": 0.4585,
-   "wert": 182.8
+   "wert": 183.2
   },
   {
    "id": "p7efe8c41",
@@ -218,8 +218,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
    "entscheidung_id": "dd1c6fa92",
    "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge).",
-   "kurs": 0.9684999999999999,
-   "wert": 722.25
+   "kurs": 0.9664999999999999,
+   "wert": 721.5
   }
  ],
  "realisiert": -145.33443470983508,
@@ -227,7 +227,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797001410.703949,
+ "letzter_tick": 1797002310.9656746,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {

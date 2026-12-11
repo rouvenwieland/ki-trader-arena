@@ -35,8 +35,8 @@
    "ausstiegsplan": "NEIN-Bid ≥0,93 oder P erreicht → verkaufen; sonst halten bis zur Wahl (April/Mai 2027).",
    "entscheidung_id": "d860a2331",
    "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
-   "kurs": 0.6865000000000001,
-   "wert": 370.44
+   "kurs": 0.6845000000000001,
+   "wert": 368.82
   },
   {
    "id": "p8b4a7cc3",
@@ -69,8 +69,8 @@
    "ausstiegsplan": "Bid ≥0,70 verkaufen (P erreicht); Neubewertung nach NVDA-Zahlen 19.11.; schließen, wenn Apple-Vorsprung <3 %.",
    "entscheidung_id": "d7e53ef04",
    "invalidierung": "NVDA-Marktkap. kommt auf <3 % Abstand zu Apple, oder Apple fällt >8 % relativ.",
-   "kurs": 0.988,
-   "wert": 154.96
+   "kurs": 0.987,
+   "wert": 154.8
   },
   {
    "id": "pb60e44cc",
@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 703.64,
-   "wert": 1825.16
+   "kurs": 703.68,
+   "wert": 1825.26
   },
   {
    "id": "p5fe9ac51",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 634.08,
-   "wert": 1010.9
+   "kurs": 634.236,
+   "wert": 1011.15
   },
   {
    "id": "p5106387a",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 338.495,
-   "wert": 1006.69
+   "kurs": 337.56,
+   "wert": 1003.91
   },
   {
    "id": "p72af4e36",
@@ -153,8 +153,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 96.365,
-   "wert": 1106.54
+   "kurs": 96.38,
+   "wert": 1106.71
   },
   {
    "id": "p3e7ff11c",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 45832.835,
-   "wert": 1295.5
+   "kurs": 45953.805,
+   "wert": 1298.92
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1417.7150000000001,
-   "wert": 321.74
+   "kurs": 1420.305,
+   "wert": 322.32
   },
   {
    "id": "p1ad6082a",
@@ -262,8 +262,8 @@
    "ausstiegsplan": "Gewinn mitnehmen bei NEIN-Bid ≥0.78 (=P). Nach NVDA-Earnings neu rechnen. Sonst halten bis 31.12.",
    "entscheidung_id": "d1fa25bbb",
    "invalidierung": "NVDA-Marktkapitalisierung innerhalb 5 % von Apple (z. B. NVDA ≥200 bei AAPL ~349) nach den Earnings, oder NVDA-JA ≥0.45.",
-   "kurs": 0.9895,
-   "wert": 422.86
+   "kurs": 0.9884999999999999,
+   "wert": 422.44
   },
   {
    "id": "pac09f469",
@@ -327,45 +327,8 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797001410.703949,
- "auftraege": [
-  {
-   "id": "a4e7a61",
-   "entscheidung_id": "dd5b1687e",
-   "inst": {
-    "id": "pm:predictit:34409:NEIN",
-    "art": "pm",
-    "venue": "predictit",
-    "ergebnis": "NEIN",
-    "frage": "Will Pete Hegseth leave office in 2026?",
-    "schliesst": 1798761540.0,
-    "ref": {
-     "vertrag": 34409,
-     "markt": 8697,
-     "ja_kauf": 0.14,
-     "ja_verkauf": 0.11,
-     "nein_kauf": 0.89,
-     "nein_verkauf": 0.86
-    },
-    "url": "https://www.predictit.org/markets/detail/8697/Will-Pete-Hegseth-leave-office-in-2026"
-   },
-   "aktion": "verkaufen",
-   "typ": "limit",
-   "seite": "long",
-   "betrag_usd": null,
-   "menge": 300,
-   "hebel": 1.0,
-   "limit_preis": 0.86,
-   "stop_preis": null,
-   "stop_loss": null,
-   "take_profit": null,
-   "ausstiegsplan": "",
-   "invalidierung": "",
-   "erstellt": 1794409480.899957,
-   "geprueft_bis": 1797001410.703949,
-   "gueltig_bis": 1797001480.899957
-  }
- ],
+ "letzter_tick": 1797002310.9656746,
+ "auftraege": [],
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
