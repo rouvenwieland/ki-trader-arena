@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 46673.615000000005,
-   "wert": 662.35
+   "kurs": 46720.634999999995,
+   "wert": 663.02
   },
   {
    "id": "p994b6370",
@@ -233,8 +233,8 @@
    "ausstiegsplan": "Halten bis Wahl April 2027; teilweise verkaufen wenn NEIN ≥0.72 oder Le Pen-Preis ≤0.30; neu bewerten bei Umfragen Stichwahl Le Pen vs. Philippe/Mitte >55 % für RN.",
    "entscheidung_id": "dc6f84fd5",
    "invalidierung": "Seriöse Stichwahl-Umfragen (Ifop, Elabe) zeigen RN-Kandidat dauerhaft ≥54 % gegen jeden Gegner, oder Preis Le Pen JA ≥0.55.",
-   "kurs": 0.6165,
-   "wert": 194.66
+   "kurs": 0.6154999999999999,
+   "wert": 194.34
   },
   {
    "id": "p8b2743ca",
@@ -289,41 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.6305000000000001,
-   "wert": 309.47
-  },
-  {
-   "id": "p75b03ffe",
-   "inst": {
-    "id": "pm:predictit:34101:NEIN",
-    "art": "pm",
-    "venue": "predictit",
-    "ergebnis": "NEIN",
-    "frage": "Who will be the Prime Minister of Israel after the 2026 election? — Gadi Eisenkot",
-    "schliesst": null,
-    "ref": {
-     "vertrag": 34101,
-     "markt": 8643,
-     "ja_kauf": 0.85,
-     "ja_verkauf": 0.8,
-     "nein_kauf": 0.2,
-     "nein_verkauf": 0.15
-    },
-    "url": "https://www.predictit.org/markets/detail/8643/Who-will-be-the-Prime-Minister-of-Israel-after-the-2026-election"
-   },
-   "seite": "long",
-   "menge": 700.0,
-   "einstand": 0.23,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794064526.130473,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Beide Beine bis Abrechnung (Vereidigung des nächsten PM) halten; vorzeitig schließen, wenn Spread sich schließt (Summe ≥0.97).",
-   "entscheidung_id": "d41480bd3",
-   "invalidierung": "Polymarket-Bein lässt sich nicht zu ≤0.645 füllen (dann PredictIt-Bein zurückverkaufen) oder PredictIt-Regeltext weicht nachweislich ab.",
-   "kurs": 0.175,
-   "wert": 105.0
+   "kurs": 0.631,
+   "wert": 309.96
   },
   {
    "id": "p2567180c",
@@ -450,12 +417,12 @@
    "wert": 38.24
   }
  ],
- "realisiert": -187.15420775582515,
+ "realisiert": -348.15420775582515,
  "gebuehren": 59.73851633920157,
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1796965073.2112262,
+ "letzter_tick": 1796965972.6686385,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
