@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 46720.634999999995,
-   "wert": 1001.45,
+   "kurs": 46682.405,
+   "wert": 1000.63,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -184,8 +184,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, keine Gebühr beim Verfall). TEILVERKAUF bei Bid >= 0,85 (dann sind ~85% des maximalen Gewinns realisiert und der Restgewinn rechtfertigt das gebundene Kapital nicht mehr — dieselbe EV-Rechnung wie bei der 55k-Nov-Position am 27.11., die +99,85 USD brachte). NOTAUSSTIEG bei Bid >= 0,50, falls die Invalidierung eintritt (3 Tagesschlüsse über 47.500): dann ist die 11%-Distanz wieder auf >18% gewachsen und der Optionsanker stützt nicht mehr. Kein Stop-Loss auf Instrumentebene (Wette, max. Verlust = Einsatz 249 USD).",
    "entscheidung_id": "db1b1ca8a",
    "invalidierung": "BTC 3 Tagesschlüsse in Folge über 47.500 (Touch-Distanz wieder >18%), ODER: der 35k-Touch-Markt fällt unter 0,20 (dann preist der Markt die ganze Abwärtskette plötzlich als tot = Regimewechsel), ODER eine offizielle Fed-Erklärung, die eine Notfall-Liquiditätsfazilität für Krypto-Kreditgeber ankündig",
-   "kurs": 0.3885,
-   "wert": 155.2
+   "kurs": 0.3895,
+   "wert": 155.6
   },
   {
    "id": "p7efe8c41",
@@ -218,8 +218,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
    "entscheidung_id": "dd1c6fa92",
    "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge).",
-   "kurs": 0.949,
-   "wert": 708.75
+   "kurs": 0.9495,
+   "wert": 709.5
   }
  ],
  "realisiert": -145.33443470983508,
@@ -227,7 +227,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796965972.6686385,
+ "letzter_tick": 1796966873.2236452,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
