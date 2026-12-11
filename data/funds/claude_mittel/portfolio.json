@@ -35,8 +35,8 @@
    "ausstiegsplan": "NEIN-Bid ≥0,93 oder P erreicht → verkaufen; sonst halten bis zur Wahl (April/Mai 2027).",
    "entscheidung_id": "d860a2331",
    "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
-   "kurs": 0.688,
-   "wert": 370.98
+   "kurs": 0.6825,
+   "wert": 365.04
   },
   {
    "id": "p8b4a7cc3",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 46767.685,
-   "wert": 1321.92
+   "kurs": 46996.384999999995,
+   "wert": 1328.39
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1459.5949999999998,
-   "wert": 331.26
+   "kurs": 1464.725,
+   "wert": 332.41
   },
   {
    "id": "p1ad6082a",
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1796987011.3029373,
+ "letzter_tick": 1796987911.0301437,
  "auftraege": [
   {
    "id": "a4e7a61",
@@ -362,7 +362,7 @@
    "ausstiegsplan": "",
    "invalidierung": "",
    "erstellt": 1794409480.899957,
-   "geprueft_bis": 1796987011.3029373,
+   "geprueft_bis": 1796987911.0301437,
    "gueltig_bis": 1797001480.899957
   }
  ],
