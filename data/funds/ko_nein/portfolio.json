@@ -65,8 +65,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9884999999999999,
-   "wert": 343.48
+   "kurs": 0.989,
+   "wert": 343.82
   },
   {
    "id": "p1f028824",
@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8785000000000001,
-   "wert": 163.35
+   "kurs": 0.88,
+   "wert": 163.54
   },
   {
    "id": "pf5e1aa21",
@@ -481,7 +481,7 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9875,
+   "kurs": 0.988,
    "wert": 165.82
   },
   {
@@ -513,8 +513,8 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.435,
-   "wert": 162.36
+   "kurs": 0.44,
+   "wert": 166.32
   },
   {
    "id": "p9176f163",
@@ -641,8 +641,8 @@
    "gebuehren": 0.55088,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.972,
-   "wert": 240.78
+   "kurs": 0.9724999999999999,
+   "wert": 241.03
   },
   {
    "id": "pa7ff9249",
@@ -675,38 +675,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9464999999999999,
    "wert": 225.38
-  },
-  {
-   "id": "p170762ed",
-   "inst": {
-    "id": "pm:polymarket:7489691:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "US x Iran effective ceasefire continues through December 7, 2026?",
-    "schliesst": 1796675340.0,
-    "ref": {
-     "id": "7489691",
-     "token_ja": "108277603435848313356579213623743574570896774202040663499311289056672680361066",
-     "token_nein": "47749294763210975399772211538905568749154187819345394767334399567488682953705",
-     "tick": 0.01,
-     "condition": "0x82206d156b087469157276eb2f20d46e273795d208d57eca44dedbd675253ef7",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130"
-   },
-   "seite": "long",
-   "menge": 473.0,
-   "einstand": 0.3536575052854123,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796257247.687378,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.02,
-   "wert": 5.68
   },
   {
    "id": "p77d44c54",
@@ -769,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8334999999999999,
-   "wert": 204.08
+   "kurs": 0.8265,
+   "wert": 202.12
   },
   {
    "id": "p58d049a1",
@@ -801,7 +769,7 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.981,
+   "kurs": 0.9804999999999999,
    "wert": 254.8
   },
   {
@@ -833,8 +801,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.961,
-   "wert": 188.92
+   "kurs": 0.9604999999999999,
+   "wert": 188.73
   },
   {
    "id": "pd5c96588",
@@ -865,8 +833,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.937,
-   "wert": 265.91
+   "kurs": 0.9395,
+   "wert": 266.48
   },
   {
    "id": "p95431f71",
@@ -997,11 +965,11 @@
    "wert": 139.36
   }
  ],
- "realisiert": -2026.4204899999995,
+ "realisiert": -2193.7004899999997,
  "gebuehren": 321.0237699999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796946968.0488927,
+ "letzter_tick": 1796947867.929513,
  "kontrolle_bis": 1796915460.6256287
 }
