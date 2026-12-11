@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 46837.175,
-   "wert": 1003.95,
+   "kurs": 46636.895000000004,
+   "wert": 999.65,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d33c0c3fc",
-   "kurs": 708.245,
-   "wert": 2555.67,
+   "kurs": 707.46,
+   "wert": 2552.84,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 59.32,
-   "wert": 566.74
+   "kurs": 59.235,
+   "wert": 565.93
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dda218855",
-   "kurs": 54.6,
-   "wert": 816.34
+   "kurs": 54.52,
+   "wert": 815.15
   },
   {
    "id": "p2b691401",
@@ -108,8 +108,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 96.22,
-   "wert": 1556.99
+   "kurs": 96.27,
+   "wert": 1557.79
   },
   {
    "id": "pa6e34ca3",
@@ -129,8 +129,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 264.705,
-   "wert": 692.21
+   "kurs": 264.37,
+   "wert": 691.34
   },
   {
    "id": "p3c4bcade",
@@ -150,8 +150,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 341.28,
-   "wert": 407.12
+   "kurs": 340.49,
+   "wert": 406.18
   },
   {
    "id": "p085ecc7c",
@@ -227,7 +227,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797016114.5991971,
+ "letzter_tick": 1797017014.4427316,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
