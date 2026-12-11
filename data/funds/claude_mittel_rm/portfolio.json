@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 707.015,
-   "wert": 2108.36
+   "kurs": 706.365,
+   "wert": 2101.28
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 46536.505000000005,
-   "wert": 660.41
+   "kurs": 46518.979999999996,
+   "wert": 660.16
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 340.83,
-   "wert": 838.54
+   "kurs": 340.76,
+   "wert": 836.34
   },
   {
    "id": "p3b9e74b7",
@@ -233,8 +233,8 @@
    "ausstiegsplan": "Halten bis Wahl April 2027; teilweise verkaufen wenn NEIN ≥0.72 oder Le Pen-Preis ≤0.30; neu bewerten bei Umfragen Stichwahl Le Pen vs. Philippe/Mitte >55 % für RN.",
    "entscheidung_id": "dc6f84fd5",
    "invalidierung": "Seriöse Stichwahl-Umfragen (Ifop, Elabe) zeigen RN-Kandidat dauerhaft ≥54 % gegen jeden Gegner, oder Preis Le Pen JA ≥0.55.",
-   "kurs": 0.571,
-   "wert": 180.12
+   "kurs": 0.57,
+   "wert": 179.8
   },
   {
    "id": "p8b2743ca",
@@ -254,8 +254,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d0a642430",
-   "kurs": 91.509,
-   "wert": 908.88
+   "kurs": null,
+   "wert": 908.86
   },
   {
    "id": "p96f26326",
@@ -289,7 +289,7 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.592,
+   "kurs": 0.5894999999999999,
    "wert": 288.8
   },
   {
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1797021640.0346122,
+ "letzter_tick": 1797022537.5201602,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
