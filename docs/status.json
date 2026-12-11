@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1796979884.398872,
+ "stand": 1796980317.6226013,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -444,7 +444,7 @@
    "rendite_pct": -4.8,
    "equity_eur": 9805.65,
    "max_drawdown_pct": -12.8,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "status": "aktiv (Modell: Gemini Flash)",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.259,
@@ -857,8 +857,8 @@
    "rendite_pct": -12.17,
    "equity_eur": 9069.07,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.531,
    "rendite_ki_pct": [
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1796980107.7813995,
+   "fonds": "Claude Mittel+RM (A/B)",
+   "instrument": "pm:polymarket:679022:NEIN",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
+   "ts": 1796980096.4622993,
+   "fonds": "Claude Mittel+RM (A/B)",
+   "instrument": "pm:polymarket:679022:NEIN",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
    "ts": 1796670480.0339992,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7489691:NEIN",
@@ -1258,20 +1272,6 @@
    "instrument": "pm:polymarket:701502:JA",
    "aktion": "kaufen",
    "zuversicht": 0.62
-  },
-  {
-   "ts": 1796411005.4654,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:701502:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.62
-  },
-  {
-   "ts": 1796397191.1659138,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7494889:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.72
   }
  ],
  "ereignisse": [

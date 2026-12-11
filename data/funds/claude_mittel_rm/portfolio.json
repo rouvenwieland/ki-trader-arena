@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel_rm",
  "waehrung": "USD",
  "start_kapital": 11156.327353966788,
- "cash": 2732.637166273734,
+ "cash": 2457.404806273734,
  "positionen": [
   {
    "id": "pe8186cc2",
@@ -415,10 +415,44 @@
    "invalidierung": "NVDA-Marktkap innerhalb von 10 % zu Apple (NVDA >~195 bei Apple ~358) oder Polymarket NVDA-JA >0,25",
    "kurs": 0.9559584476513974,
    "wert": 38.24
+  },
+  {
+   "id": "pb493377a",
+   "inst": {
+    "id": "pm:polymarket:679022:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will David Lisnard win the 2027 French presidential election?",
+    "schliesst": 1808107140.0,
+    "ref": {
+     "id": "679022",
+     "token_ja": "55404192439775628931124671719520886657525387168536821457706619003199189099864",
+     "token_nein": "79358475953126059185096320578578995575874288599466094920037110232928386404141",
+     "tick": 0.001,
+     "condition": "0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56",
+     "gebuehr_rate": 0.05,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/next-french-presidential-election"
+   },
+   "seite": "long",
+   "menge": 400.0,
+   "einstand": 0.67715,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796980107.783198,
+   "gebuehren": 4.37236,
+   "funding": 0.0,
+   "stop_loss": 0.5,
+   "take_profit": 0.88,
+   "ausstiegsplan": "Halten bis Abrechnung nach den Wahlen im Mai 2027 oder vorzeitige Gewinnmitnahme bei NEIN-Preis >= 0.88.",
+   "entscheidung_id": "dfa01b387",
+   "invalidierung": "Lisnard erreicht in mindestens 2 etablierten Instituten (Ifop, Elabe) >=18 % im ersten Wahlgang oder NEIN-Preis fällt unter 0.50."
   }
  ],
  "realisiert": -348.15420775582515,
- "gebuehren": 59.73851633920157,
+ "gebuehren": 64.11087633920157,
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
