@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 3657.316709273285,
+ "cash": 3490.7241792732852,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.868,
-   "wert": 163.74
+   "kurs": 0.8694999999999999,
+   "wert": 164.32
   },
   {
    "id": "pf5e1aa21",
@@ -353,7 +353,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.1,
+   "kurs": 0.095,
    "wert": 33.39
   },
   {
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.923,
-   "wert": 160.25
+   "kurs": 0.9235,
+   "wert": 160.43
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.821,
-   "wert": 200.9
+   "kurs": 0.8274999999999999,
+   "wert": 202.37
   },
   {
    "id": "p58d049a1",
@@ -865,8 +865,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.22,
-   "wert": 111.93
+   "kurs": 0.21000000000000002,
+   "wert": 106.6
   },
   {
    "id": "p59ee68b2",
@@ -963,13 +963,45 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.715,
    "wert": 147.68
+  },
+  {
+   "id": "p6c350366",
+   "inst": {
+    "id": "pm:polymarket:7580402:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will the price of Ethereum be above $1,500 on December 11?",
+    "schliesst": 1797008400.0,
+    "ref": {
+     "id": "7580402",
+     "token_ja": "675732051782916564441145111330460398632408658434843109323158626306445279232",
+     "token_nein": "675732051782916564441145111330460398632408658434843109323158626306445279233",
+     "tick": 0.01,
+     "condition": "0x017e7366d3af9a979268f9f71c3975e6f4000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/ethereum-above-on-december-11-2026"
+   },
+   "seite": "long",
+   "menge": 181.0,
+   "einstand": 0.9196618784530387,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1796969807.2118013,
+   "gebuehren": 0.13373,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.91,
+   "wert": 162.9
   }
  ],
  "realisiert": -2193.7004899999997,
- "gebuehren": 321.0237699999999,
+ "gebuehren": 321.1574999999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1796968906.893363,
- "kontrolle_bis": 1796915460.6256287
+ "letzter_tick": 1796969807.2118013,
+ "kontrolle_bis": 1796968994.3814085
 }
