@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797001500.408675,
+ "stand": 1797001831.3186853,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -208,7 +208,7 @@
    "rendite_pct": 0.0,
    "equity_eur": 10368.72,
    "max_drawdown_pct": 0.0,
-   "status": "Fehler: Modellfehler: gpt-5-mini: HTTP 400 {\n  \"error\": {\n    \"message\": \"Unsupported parameter: 'max_tokens' is not supported with this model. Use ",
+   "status": "pausiert (kein Guthaben)",
    "modell": "gpt-5-mini",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 0.0,
@@ -444,7 +444,7 @@
    "rendite_pct": -4.79,
    "equity_eur": 9846.83,
    "max_drawdown_pct": -12.8,
-   "status": "aktiv (Modell: Gemini Flash)",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.408,
@@ -798,8 +798,8 @@
    "rendite_pct": -10.72,
    "equity_eur": 9257.61,
    "max_drawdown_pct": -13.43,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.581,
    "rendite_ki_pct": [
