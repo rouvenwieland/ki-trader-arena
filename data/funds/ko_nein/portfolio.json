@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 3504.4035792732852,
+ "cash": 3170.773089273285,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -321,7 +321,7 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9615,
+   "kurs": 0.961,
    "wert": 183.33
   },
   {
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.952,
-   "wert": 165.13
+   "kurs": 0.954,
+   "wert": 165.82
   },
   {
    "id": "pf5fa03a1",
@@ -995,13 +995,77 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.055,
    "wert": 94.8
+  },
+  {
+   "id": "p37925167",
+   "inst": {
+    "id": "pm:polymarket:2431414:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will OpenAI have the best AI model at the end of December 2026?",
+    "schliesst": 1798779540.0,
+    "ref": {
+     "id": "2431414",
+     "token_ja": "11618352164642571612474787703303143172652563366398775298371663379526651448339",
+     "token_nein": "46139126981840754805284654909166478580319063560175200352549484585453210508880",
+     "tick": 0.001,
+     "condition": "0xccc84033ab481e4c1ed49fce3889e54a9f6c127b819a3bc17bbf2359d1e4c2bd",
+     "gebuehr_rate": 0.05,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026"
+   },
+   "seite": "long",
+   "menge": 174.0,
+   "einstand": 0.956,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797066838.8769965,
+   "gebuehren": 0.36596,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.9484999999999999,
+   "wert": 163.73
+  },
+  {
+   "id": "pcd8e59ac",
+   "inst": {
+    "id": "pm:polymarket:7650765:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Bitcoin reach $52,000 December 7-13?",
+    "schliesst": 1797224400.0,
+    "ref": {
+     "id": "7650765",
+     "token_ja": "686194104154065948284183316278202029263387373933417428690068600233813606400",
+     "token_nein": "686194104154065948284183316278202029263387373933417428690068600233813606401",
+     "tick": 0.001,
+     "condition": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-december-7-13-2026"
+   },
+   "seite": "long",
+   "menge": 170.0,
+   "einstand": 0.9817058823529411,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797066838.8769965,
+   "gebuehren": 0.03053,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.979,
+   "wert": 165.92
   }
  ],
  "realisiert": -2179.1592899999996,
- "gebuehren": 321.1574999999999,
+ "gebuehren": 321.5539899999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797065939.1701097,
- "kontrolle_bis": 1797001514.4055505
+ "letzter_tick": 1797066838.8769965,
+ "kontrolle_bis": 1797066014.1253068
 }
