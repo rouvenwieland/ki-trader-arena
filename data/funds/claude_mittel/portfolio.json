@@ -2,76 +2,8 @@
  "fonds_id": "claude_mittel",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2171.9064985758064,
+ "cash": 2695.6109185758064,
  "positionen": [
-  {
-   "id": "p51e71031",
-   "inst": {
-    "id": "pm:polymarket:679022:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will David Lisnard win the 2027 French presidential election?",
-    "schliesst": 1808107140.0,
-    "ref": {
-     "id": "679022",
-     "token_ja": "55404192439775628931124671719520886657525387168536821457706619003199189099864",
-     "token_nein": "79358475953126059185096320578578995575874288599466094920037110232928386404141",
-     "tick": 0.001,
-     "condition": "0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/next-french-presidential-election"
-   },
-   "seite": "long",
-   "menge": 540.0,
-   "einstand": 0.8292592592592593,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793437467.9324644,
-   "gebuehren": 1.17521,
-   "funding": 0.0,
-   "ausstiegsplan": "NEIN-Bid ≥0,93 oder P erreicht → verkaufen; sonst halten bis zur Wahl (April/Mai 2027).",
-   "entscheidung_id": "d860a2331",
-   "invalidierung": "Lisnard in mehreren Umfragen ≥12 % im 1. Wahlgang oder Rückzug von Philippe/Retailleau zu seinen Gunsten bzw. Sieg in einer Rechts-Primaire.",
-   "kurs": 0.6835,
-   "wert": 368.82
-  },
-  {
-   "id": "p8b4a7cc3",
-   "inst": {
-    "id": "pm:polymarket:676741:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Will Apple be the largest company in the world by market cap on December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "676741",
-     "token_ja": "9875273331604434310973374077817381730908757452538191940842519381772366848",
-     "token_nein": "102723918081644490126383882876216056971015484595406893020273651317068912986031",
-     "tick": 0.001,
-     "condition": "0x55a5a4b50b7947482e95af8f638fa0b8d9a46740c5cd04c6799443e83565176a",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291"
-   },
-   "seite": "long",
-   "menge": 157.0,
-   "einstand": 0.5658658319604613,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793560019.8486197,
-   "gebuehren": 1.491212899505766,
-   "funding": 0.0,
-   "ausstiegsplan": "Bid ≥0,70 verkaufen (P erreicht); Neubewertung nach NVDA-Zahlen 19.11.; schließen, wenn Apple-Vorsprung <3 %.",
-   "entscheidung_id": "d7e53ef04",
-   "invalidierung": "NVDA-Marktkap. kommt auf <3 % Abstand zu Apple, oder Apple fällt >8 % relativ.",
-   "kurs": 0.9884999999999999,
-   "wert": 155.12
-  },
   {
    "id": "pb60e44cc",
    "inst": {
@@ -322,8 +254,8 @@
    "wert": 55.83
   }
  ],
- "realisiert": -162.00299104050265,
- "gebuehren": 68.44758090580653,
+ "realisiert": -174.93950665829504,
+ "gebuehren": 68.52793090580653,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,

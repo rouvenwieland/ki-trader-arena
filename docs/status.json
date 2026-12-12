@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797066003.4189951,
+ "stand": 1797066667.8426132,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -12,7 +12,7 @@
   "ziel_tag_eur": 11.0,
   "tempo_faktor": 1.0
  },
- "ueberlappung_claude_pct": 57.1,
+ "ueberlappung_claude_pct": 58.5,
  "prognosen": [
   {
    "id": "claude_vorsichtig",
@@ -503,7 +503,7 @@
    "rendite_pct": -4.9,
    "equity_eur": 9863.41,
    "max_drawdown_pct": -6.84,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "status": "Fehler: FileNotFoundError",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.672,
@@ -798,7 +798,7 @@
    "rendite_pct": -10.02,
    "equity_eur": 9332.57,
    "max_drawdown_pct": -13.43,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "status": "aktiv (Modell: Gemini Flash)",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.592,
@@ -857,8 +857,8 @@
    "rendite_pct": -11.82,
    "equity_eur": 9145.53,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.697,
    "rendite_ki_pct": [
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797066537.4457693,
+   "fonds": "Claude Mittel",
+   "instrument": "pm:polymarket:679022:NEIN",
+   "aktion": "verkaufen",
+   "zuversicht": 0.85
+  },
+  {
+   "ts": 1797066537.4448485,
+   "fonds": "Claude Mittel",
+   "instrument": "pm:polymarket:676741:JA",
+   "aktion": "verkaufen",
+   "zuversicht": 0.95
+  },
+  {
    "ts": 1796980107.7813995,
    "fonds": "Claude Mittel+RM (A/B)",
    "instrument": "pm:polymarket:679022:NEIN",
@@ -1258,20 +1272,6 @@
    "instrument": "pm:polymarket:701504:NEIN",
    "aktion": "kaufen",
    "zuversicht": 0.58
-  },
-  {
-   "ts": 1796467179.6220074,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:1339768:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.66
-  },
-  {
-   "ts": 1796411008.9086607,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:701502:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.62
   }
  ],
  "ereignisse": [
