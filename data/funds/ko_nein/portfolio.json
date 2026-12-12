@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 3170.773089273285,
+ "cash": 2669.3847292732853,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.6785000000000001,
-   "wert": 139.46
+   "kurs": 0.6765000000000001,
+   "wert": 139.26
   },
   {
    "id": "p21e9c816",
@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.961,
-   "wert": 183.52
+   "kurs": 0.9604999999999999,
+   "wert": 183.33
   },
   {
    "id": "pf5e1aa21",
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9575,
-   "wert": 227.77
+   "kurs": 0.9604999999999999,
+   "wert": 228.01
   },
   {
    "id": "p77d44c54",
@@ -705,7 +705,7 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9624999999999999,
+   "kurs": 0.963,
    "wert": 167.21
   },
   {
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9085000000000001,
-   "wert": 222.22
+   "kurs": 0.9105000000000001,
+   "wert": 222.95
   },
   {
    "id": "p58d049a1",
@@ -769,8 +769,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9875,
-   "wert": 256.62
+   "kurs": 0.9864999999999999,
+   "wert": 256.36
   },
   {
    "id": "p19982443",
@@ -801,8 +801,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.974,
-   "wert": 191.48
+   "kurs": 0.9764999999999999,
+   "wert": 191.88
   },
   {
    "id": "pd5c96588",
@@ -833,8 +833,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.935,
-   "wert": 265.91
+   "kurs": 0.938,
+   "wert": 266.76
   },
   {
    "id": "p95431f71",
@@ -993,8 +993,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.04,
-   "wert": 56.88
+   "kurs": 0.039999999999999994,
+   "wert": 68.26
   },
   {
    "id": "p37925167",
@@ -1025,8 +1025,8 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.944,
-   "wert": 163.73
+   "kurs": 0.9444999999999999,
+   "wert": 163.91
   },
   {
    "id": "pcd8e59ac",
@@ -1057,15 +1057,111 @@
    "gebuehren": 0.03053,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9735,
+   "kurs": 0.974,
    "wert": 165.24
+  },
+  {
+   "id": "p35dd0910",
+   "inst": {
+    "id": "pm:polymarket:7638252:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will the price of Ethereum be above $1,500 on December 13?",
+    "schliesst": 1797181200.0,
+    "ref": {
+     "id": "7638252",
+     "token_ja": "651266906452747031040779343241806644611937277513109087954278521447288668160",
+     "token_nein": "651266906452747031040779343241806644611937277513109087954278521447288668161",
+     "tick": 0.01,
+     "condition": "0x01709aa026cb20c65bfeb4ee43b4adf432000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/ethereum-above-on-december-13-2026"
+   },
+   "seite": "long",
+   "menge": 214.0,
+   "einstand": 0.78,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797088629.2047613,
+   "gebuehren": 0.36722,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.775,
+   "wert": 164.78
+  },
+  {
+   "id": "p83cc6119",
+   "inst": {
+    "id": "pm:polymarket:7393476:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Iran full airspace closure by December 15, 2026?",
+    "schliesst": 1797397140.0,
+    "ref": {
+     "id": "7393476",
+     "token_ja": "60334728322755728651948753466407142412171531973247759248865420413821215288990",
+     "token_nein": "60730745928797065185120835367538680192781544605174726191127542798507314723678",
+     "tick": 0.001,
+     "condition": "0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1
+    },
+    "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
+   },
+   "seite": "long",
+   "menge": 298.0,
+   "einstand": 0.560909865771812,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797088629.2047613,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.55,
+   "wert": 155.56
+  },
+  {
+   "id": "p1cc607d1",
+   "inst": {
+    "id": "pm:polymarket:3128768:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Iran full airspace closure by December 31?",
+    "schliesst": 1798779540.0,
+    "ref": {
+     "id": "3128768",
+     "token_ja": "29437165757872171455593111483309548889820974982069052877568301892400345063381",
+     "token_nein": "38920824596940566520627325808924938453425845390003657036912369412019539683738",
+     "tick": 0.01,
+     "condition": "0x506a2f7a1aae43e74f04d412afdc5982f669c7274c26463da72c23b28b2a6004",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1
+    },
+    "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
+   },
+   "seite": "long",
+   "menge": 303.0,
+   "einstand": 0.550990099009901,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797088629.2047613,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.53,
+   "wert": 151.5
   }
  ],
  "realisiert": -2179.1592899999996,
- "gebuehren": 321.5539899999999,
+ "gebuehren": 321.92120999999986,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797087728.8243432,
- "kontrolle_bis": 1797066014.1253068
+ "letzter_tick": 1797088629.2047613,
+ "kontrolle_bis": 1797088014.881551
 }
