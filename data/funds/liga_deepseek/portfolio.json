@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1676.4802359324474,
+ "cash": 1983.979074477214,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -13,17 +13,17 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.021434810833554217,
+   "menge": 0.014980375502780526,
    "einstand": 60576.369297569545,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793819896.6280587,
-   "gebuehren": 7.790658101261549,
+   "gebuehren": 5.444740552036183,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 47690.905,
-   "wert": 1022.25,
+   "kurs": 47938.645000000004,
+   "wert": 718.14,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -222,12 +222,12 @@
    "wert": 728.25
   }
  ],
- "realisiert": -145.33443470983508,
- "gebuehren": 270.0570161441717,
+ "realisiert": -228.82185436929618,
+ "gebuehren": 271.9131459543011,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797081428.3710887,
+ "letzter_tick": 1797082328.5137537,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
