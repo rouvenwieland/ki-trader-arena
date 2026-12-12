@@ -69,8 +69,8 @@
    "ausstiegsplan": "Halten bis 31.12.; Gewinnmitnahme ≥0,93 oder Neubewertung nach NVDA-Earnings 17./19.11.",
    "entscheidung_id": "dce9924e1",
    "invalidierung": "NVDA-Marktkap > Apple −10 % (NVDA >~210 bei Apple ~355) oder Apple −20 % binnen Tagen",
-   "kurs": 0.9875,
-   "wert": 1318.63
+   "kurs": 0.9884999999999999,
+   "wert": 1319.97
   },
   {
    "id": "pea9d23a3",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 47492.425,
-   "wert": 673.97
+   "kurs": 47456.725000000006,
+   "wert": 673.47
   },
   {
    "id": "p994b6370",
@@ -289,7 +289,7 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.6255,
+   "kurs": 0.6214999999999999,
    "wert": 303.56
   },
   {
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1797064138.8137598,
+ "letzter_tick": 1797065038.949482,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

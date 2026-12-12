@@ -69,8 +69,8 @@
    "ausstiegsplan": "Bid ≥0,70 verkaufen (P erreicht); Neubewertung nach NVDA-Zahlen 19.11.; schließen, wenn Apple-Vorsprung <3 %.",
    "entscheidung_id": "d7e53ef04",
    "invalidierung": "NVDA-Marktkap. kommt auf <3 % Abstand zu Apple, oder Apple fällt >8 % relativ.",
-   "kurs": 0.9875,
-   "wert": 154.96
+   "kurs": 0.9884999999999999,
+   "wert": 155.12
   },
   {
    "id": "pb60e44cc",
@@ -174,8 +174,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 47492.425,
-   "wert": 1342.41
+   "kurs": 47456.725000000006,
+   "wert": 1341.4
   },
   {
    "id": "pe3015b77",
@@ -195,8 +195,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1460.865,
-   "wert": 331.52
+   "kurs": 1458.995,
+   "wert": 331.11
   },
   {
    "id": "p1ad6082a",
@@ -327,7 +327,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797064138.8137598,
+ "letzter_tick": 1797065038.949482,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
