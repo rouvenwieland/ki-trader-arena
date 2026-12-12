@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 47846.045,
-   "wert": 716.75,
+   "kurs": 47926.965,
+   "wert": 717.96,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -185,7 +185,7 @@
    "entscheidung_id": "d52350650",
    "invalidierung": "BTC-Tagesschluss über 52.000 innerhalb der nächsten 5 Tage, oder DVOL <55 bei gleichzeitig realisierter 20d-Vola <60 — dann ist die 16%-Fallstrecke in der Restzeit statistisch nicht mehr plausibel.",
    "kurs": 0.2625,
-   "wert": 247.95
+   "wert": 248.9
   },
   {
    "id": "p7efe8c41",
@@ -227,7 +227,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797083229.0362015,
+ "letzter_tick": 1797084128.6414497,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
