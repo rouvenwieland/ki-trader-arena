@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2669.3847292732853,
+ "cash": 2335.2046192732855,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.6595,
-   "wert": 135.55
+   "kurs": 0.6575,
+   "wert": 135.34
   },
   {
    "id": "p21e9c816",
@@ -193,8 +193,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9864999999999999,
-   "wert": 198.19
+   "kurs": 0.986,
+   "wert": 197.98
   },
   {
    "id": "pd54b5964",
@@ -705,7 +705,7 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9524999999999999,
+   "kurs": 0.953,
    "wert": 165.47
   },
   {
@@ -737,7 +737,7 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9015,
+   "kurs": 0.9025000000000001,
    "wert": 220.75
   },
   {
@@ -801,7 +801,7 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9775,
+   "kurs": 0.978,
    "wert": 192.07
   },
   {
@@ -865,8 +865,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.14,
-   "wert": 69.29
+   "kurs": 0.14500000000000002,
+   "wert": 74.62
   },
   {
    "id": "p59ee68b2",
@@ -1025,8 +1025,8 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9575,
-   "wert": 165.3
+   "kurs": 0.958,
+   "wert": 165.65
   },
   {
    "id": "pcd8e59ac",
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.03053,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9884999999999999,
-   "wert": 167.79
+   "kurs": 0.986,
+   "wert": 167.45
   },
   {
    "id": "p35dd0910",
@@ -1089,8 +1089,8 @@
    "gebuehren": 0.36722,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.905,
-   "wert": 192.6
+   "kurs": 0.89,
+   "wert": 188.32
   },
   {
    "id": "p83cc6119",
@@ -1122,7 +1122,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.535,
-   "wert": 152.28
+   "wert": 153.17
   },
   {
    "id": "p1cc607d1",
@@ -1153,15 +1153,79 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.505,
-   "wert": 148.47
+   "kurs": 0.485,
+   "wert": 142.41
+  },
+  {
+   "id": "p3c1caa26",
+   "inst": {
+    "id": "pm:polymarket:7650777:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Bitcoin dip to $44,000 December 7-13?",
+    "schliesst": 1797224400.0,
+    "ref": {
+     "id": "7650777",
+     "token_ja": "810312029026115160729580525765086515100734722279265616726844692053884928000",
+     "token_nein": "810312029026115160729580525765086515100734722279265616726844692053884928001",
+     "tick": 0.001,
+     "condition": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-december-7-13-2026"
+   },
+   "seite": "long",
+   "menge": 172.0,
+   "einstand": 0.97,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797103135.4576123,
+   "gebuehren": 0.05005,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.963,
+   "wert": 164.43
+  },
+  {
+   "id": "pee4dfc7a",
+   "inst": {
+    "id": "pm:polymarket:6684984:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will FURIA Win the PGL Major Singapore 2026?",
+    "schliesst": 1797310740.0,
+    "ref": {
+     "id": "6684984",
+     "token_ja": "21449974998058969470633012519434032326778555080921351600243940089382423955930",
+     "token_nein": "107284318603127824141296897317338592741299671696589656327590665033388481497376",
+     "tick": 0.01,
+     "condition": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+     "gebuehr_rate": 0.05,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000"
+   },
+   "seite": "long",
+   "menge": 427.0,
+   "einstand": 0.38,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797103135.4576123,
+   "gebuehren": 5.03006,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.375,
+   "wert": 157.99
   }
  ],
  "realisiert": -2179.1592899999996,
- "gebuehren": 321.92120999999986,
+ "gebuehren": 327.00131999999985,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797102236.0577376,
- "kontrolle_bis": 1797088014.881551
+ "letzter_tick": 1797103135.4576123,
+ "kontrolle_bis": 1797102490.1429267
 }
