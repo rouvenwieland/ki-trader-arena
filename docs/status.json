@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797067904.8011851,
+ "stand": 1797068141.2272727,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -798,7 +798,7 @@
    "rendite_pct": -10.0,
    "equity_eur": 9334.81,
    "max_drawdown_pct": -13.43,
-   "status": "aktiv (Modell: Gemini Flash)",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.592,
@@ -857,8 +857,8 @@
    "rendite_pct": -11.82,
    "equity_eur": 9146.21,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.697,
    "rendite_ki_pct": [
@@ -1218,6 +1218,27 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797068129.9200635,
+   "fonds": "DeepSeek",
+   "instrument": "opt:BTC-25DEC26-45000-P",
+   "aktion": "kaufen",
+   "zuversicht": 0.55
+  },
+  {
+   "ts": 1797068125.6926756,
+   "fonds": "DeepSeek",
+   "instrument": "opt:BTC-25DEC26-45000-P",
+   "aktion": "kaufen",
+   "zuversicht": 0.55
+  },
+  {
+   "ts": 1797068120.3929815,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:1339768:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.62
+  },
+  {
    "ts": 1797066537.4457693,
    "fonds": "Claude Mittel",
    "instrument": "pm:polymarket:679022:NEIN",
@@ -1251,27 +1272,6 @@
    "instrument": "pm:polymarket:7489691:NEIN",
    "aktion": "verkaufen",
    "zuversicht": 0.6
-  },
-  {
-   "ts": 1796498170.5992846,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7489691:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.6
-  },
-  {
-   "ts": 1796498167.7306132,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7489691:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.6
-  },
-  {
-   "ts": 1796483688.047758,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:701504:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.58
   }
  ],
  "ereignisse": [

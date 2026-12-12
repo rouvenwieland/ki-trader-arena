@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1827.1693259324475,
+ "cash": 1676.4802359324474,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -174,16 +174,16 @@
     "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
    },
    "seite": "long",
-   "menge": 400.0,
-   "einstand": 0.623249675,
+   "menge": 950.0,
+   "einstand": 0.41989459999999995,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1796467179.622195,
-   "gebuehren": 0.93924,
+   "gebuehren": 2.02833,
    "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, keine Gebühr beim Verfall). TEILVERKAUF bei Bid >= 0,85 (dann sind ~85% des maximalen Gewinns realisiert und der Restgewinn rechtfertigt das gebundene Kapital nicht mehr — dieselbe EV-Rechnung wie bei der 55k-Nov-Position am 27.11., die +99,85 USD brachte). NOTAUSSTIEG bei Bid >= 0,50, falls die Invalidierung eintritt (3 Tagesschlüsse über 47.500): dann ist die 11%-Distanz wieder auf >18% gewachsen und der Optionsanker stützt nicht mehr. Kein Stop-Loss auf Instrumentebene (Wette, max. Verlust = Einsatz 249 USD).",
-   "entscheidung_id": "db1b1ca8a",
-   "invalidierung": "BTC 3 Tagesschlüsse in Folge über 47.500 (Touch-Distanz wieder >18%), ODER: der 35k-Touch-Markt fällt unter 0,20 (dann preist der Markt die ganze Abwärtskette plötzlich als tot = Regimewechsel), ODER eine offizielle Fed-Erklärung, die eine Notfall-Liquiditätsfazilität für Krypto-Kreditgeber ankündig",
+   "ausstiegsplan": "Teilverkauf bei JA-Bid >=0,45; Rest bis Abrechnung 31.12. halten, wenn BTC unter 45.000 bleibt.",
+   "entscheidung_id": "d52350650",
+   "invalidierung": "BTC-Tagesschluss über 52.000 innerhalb der nächsten 5 Tage, oder DVOL <55 bei gleichzeitig realisierter 20d-Vola <60 — dann ist die 16%-Fallstrecke in der Restzeit statistisch nicht mehr plausibel.",
    "kurs": 0.2715,
    "wert": 108.4
   },
@@ -223,7 +223,7 @@
   }
  ],
  "realisiert": -145.33443470983508,
- "gebuehren": 268.9679261441717,
+ "gebuehren": 270.0570161441717,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
