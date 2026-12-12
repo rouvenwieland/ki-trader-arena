@@ -35,8 +35,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.; vorzeitig verkaufen, wenn NEIN-Preis auf ≥0.62 steigt (Gewinn mitnehmen) oder unter 0.38 fällt.",
    "entscheidung_id": "dbf84bba3",
    "invalidierung": "NVDA schließt wieder dauerhaft über Apple-Marktkap (NVDA >~210 bei AAPL ~343) oder starke NVDA-Zahlen mit Rally >8%; dann neu bewerten/verkaufen.",
-   "kurs": 0.9915,
-   "wert": 553.97
+   "kurs": 0.991,
+   "wert": 553.41
   },
   {
    "id": "pbb4d5e0c",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 47486.015,
-   "wert": 673.88
+   "kurs": 47423.274999999994,
+   "wert": 672.99
   },
   {
    "id": "p994b6370",
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1797046936.6765146,
+ "letzter_tick": 1797047836.8559248,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
