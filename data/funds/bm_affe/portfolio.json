@@ -2,71 +2,33 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2631.5330487971523,
+ "cash": 6515.671533385168,
  "positionen": [
   {
-   "id": "pcce3db21",
+   "id": "p12f45405",
    "inst": {
-    "id": "spot:XRP-USD",
+    "id": "spot:ADA-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "XRP-USD"
+    "symbol": "ADA-USD"
    },
    "seite": "long",
-   "menge": 2812.7059109925667,
-   "einstand": 0.7783556400000001,
+   "menge": 8862.02732361624,
+   "einstand": 0.1252388370893247,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1796947867.929513,
-   "gebuehren": 13.135713056894415,
+   "eroeffnet": 1797034238.1284294,
+   "gebuehren": 6.659219977581111,
    "funding": 0.0,
-   "kurs": 0.77495,
-   "wert": 2179.57
-  },
-  {
-   "id": "p82a63d42",
-   "inst": {
-    "id": "spot:DOGE-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "DOGE-USD"
-   },
-   "seite": "long",
-   "menge": 24299.517228252218,
-   "einstand": 0.04695939,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796947867.929513,
-   "gebuehren": 6.846543037999289,
-   "funding": 0.0,
-   "kurs": 0.047305,
-   "wert": 1149.12
-  },
-  {
-   "id": "p7cbd8825",
-   "inst": {
-    "id": "spot:SOL-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "SOL-USD"
-   },
-   "seite": "long",
-   "menge": 29.680478354976366,
-   "einstand": 57.9388775533462,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796947867.929513,
-   "gebuehren": 10.317921606802308,
-   "funding": 0.0,
-   "kurs": 57.265,
-   "wert": 1699.5
+   "kurs": 0.125205,
+   "wert": 1109.44
   }
  ],
- "realisiert": -2521.6128930028967,
- "gebuehren": 1923.6422165354404,
+ "realisiert": -2570.974809123117,
+ "gebuehren": 1960.4865534194346,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797033337.4571545,
- "letzter_tag": "2026-12-11"
+ "letzter_tick": 1797034238.1284294,
+ "letzter_tag": "2026-12-12"
 }
