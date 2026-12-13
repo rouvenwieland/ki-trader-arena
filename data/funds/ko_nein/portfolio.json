@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1687.9329692732854,
+ "cash": 1520.5719892732855,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -706,7 +706,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.959,
-   "wert": 166.52
+   "wert": 166.69
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9035,
-   "wert": 220.99
+   "kurs": 0.9045000000000001,
+   "wert": 221.48
   },
   {
    "id": "p58d049a1",
@@ -801,8 +801,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9804999999999999,
-   "wert": 192.67
+   "kurs": 0.9815,
+   "wert": 193.06
   },
   {
    "id": "pd5c96588",
@@ -833,7 +833,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.951,
+   "kurs": 0.9515,
    "wert": 270.46
   },
   {
@@ -1057,7 +1057,7 @@
    "gebuehren": 0.03053,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.99,
+   "kurs": 0.9895,
    "wert": 167.96
   },
   {
@@ -1090,7 +1090,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9299999999999999,
-   "wert": 194.74
+   "wert": 196.88
   },
   {
    "id": "p83cc6119",
@@ -1121,8 +1121,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7525,
-   "wert": 219.33
+   "kurs": 0.731,
+   "wert": 213.67
   },
   {
    "id": "p1cc607d1",
@@ -1153,8 +1153,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.745,
-   "wert": 221.19
+   "kurs": 0.7,
+   "wert": 209.07
   },
   {
    "id": "p3c1caa26",
@@ -1185,8 +1185,8 @@
    "gebuehren": 0.05005,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9904999999999999,
-   "wert": 169.76
+   "kurs": 0.993,
+   "wert": 170.45
   },
   {
    "id": "pee4dfc7a",
@@ -1249,8 +1249,8 @@
    "gebuehren": 1.07805,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.69,
-   "wert": 321.64
+   "kurs": 0.67,
+   "wert": 312.18
   },
   {
    "id": "pf804159b",
@@ -1281,8 +1281,8 @@
    "gebuehren": 3.0303,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.625,
-   "wert": 161.2
+   "kurs": 0.125,
+   "wert": 31.2
   },
   {
    "id": "p49f80375",
@@ -1313,8 +1313,8 @@
    "gebuehren": 1.56978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.805,
-   "wert": 163.2
+   "kurs": 0.885,
+   "wert": 179.52
   },
   {
    "id": "p11a08c82",
@@ -1345,15 +1345,47 @@
    "gebuehren": 1.60857,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0185,
-   "wert": 28.2
+   "kurs": 0.0025,
+   "wert": 11.28
+  },
+  {
+   "id": "pe22e0d73",
+   "inst": {
+    "id": "pm:polymarket:7607115:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Arsenal FC win on 2026-12-13?",
+    "schliesst": 1797170400.0,
+    "ref": {
+     "id": "7607115",
+     "token_ja": "1311163474359034404362266975223140822956377897044394775712768382549482274816",
+     "token_nein": "1311163474359034404362266975223140822956377897044394775712768382549482274817",
+     "tick": 0.001,
+     "condition": "0x02e6179c3c8ac0a4b5a98b1f535c773b00000300000000000000000000000000",
+     "gebuehr_rate": 0.05,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/epl-ars-bou-2026-12-13"
+   },
+   "seite": "long",
+   "menge": 159399.0,
+   "einstand": 0.001,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797176534.513446,
+   "gebuehren": 7.96198,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": null,
+   "wert": 159.4
   }
  ],
  "realisiert": -2157.9792899999998,
- "gebuehren": 334.4759599999999,
+ "gebuehren": 342.43793999999986,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797175634.5843163,
- "kontrolle_bis": 1797174836.340816
+ "letzter_tick": 1797176534.513446,
+ "kontrolle_bis": 1797174836.341816
 }
