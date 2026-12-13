@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1520.5719892732855,
+ "cash": 1724.5719892732855,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -289,8 +289,8 @@
    "gebuehren": 1.73366,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9675,
-   "wert": 201.69
+   "kurs": 0.9664999999999999,
+   "wert": 201.27
   },
   {
    "id": "pff668a53",
@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9604999999999999,
-   "wert": 182.36
+   "kurs": 0.961,
+   "wert": 182.55
   },
   {
    "id": "pf5e1aa21",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.904,
-   "wert": 221.24
+   "kurs": 0.9025000000000001,
+   "wert": 220.99
   },
   {
    "id": "p58d049a1",
@@ -833,8 +833,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9535,
-   "wert": 271.6
+   "kurs": 0.946,
+   "wert": 269.32
   },
   {
    "id": "p95431f71",
@@ -993,8 +993,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.042499999999999996,
-   "wert": 73.94
+   "kurs": 0.040999999999999995,
+   "wert": 72.05
   },
   {
    "id": "p37925167",
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.03053,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9884999999999999,
-   "wert": 167.96
+   "kurs": 0.993,
+   "wert": 168.64
   },
   {
    "id": "p35dd0910",
@@ -1121,8 +1121,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.738,
-   "wert": 213.67
+   "kurs": 0.7455,
+   "wert": 218.43
   },
   {
    "id": "p1cc607d1",
@@ -1185,8 +1185,8 @@
    "gebuehren": 0.05005,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.986,
-   "wert": 169.25
+   "kurs": 0.982,
+   "wert": 168.73
   },
   {
    "id": "pee4dfc7a",
@@ -1249,40 +1249,8 @@
    "gebuehren": 1.07805,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.925,
-   "wert": 435.16
-  },
-  {
-   "id": "p49f80375",
-   "inst": {
-    "id": "pm:polymarket:7606762:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will FC Internazionale Milano win on 2026-12-13?",
-    "schliesst": 1797170400.0,
-    "ref": {
-     "id": "7606762",
-     "token_ja": "978673825692338076614519021649894353687246011608823755221419600732326199296",
-     "token_nein": "978673825692338076614519021649894353687246011608823755221419600732326199297",
-     "tick": 0.01,
-     "condition": "0x0229e8e5bcdd0f2e1f102a9536f5979fc0000300000000000000000000000000",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/sea-int-tor-2026-12-13"
-   },
-   "seite": "long",
-   "menge": 204.0,
-   "einstand": 0.81,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797175634.5843163,
-   "gebuehren": 1.56978,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 203.8
+   "kurs": 0.9884999999999999,
+   "wert": 466.85
   },
   {
    "id": "p11a08c82",
@@ -1314,14 +1282,14 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.003,
-   "wert": 11.28
+   "wert": 5.64
   }
  ],
- "realisiert": -2481.17829,
+ "realisiert": -2442.4182899999996,
  "gebuehren": 342.43793999999986,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797179234.6129775,
+ "letzter_tick": 1797180134.8455079,
  "kontrolle_bis": 1797174836.341816
 }
