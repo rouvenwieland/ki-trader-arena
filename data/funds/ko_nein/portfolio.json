@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2188.9086292732854,
+ "cash": 1687.9329692732854,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -193,8 +193,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9864999999999999,
-   "wert": 198.19
+   "kurs": 0.986,
+   "wert": 197.98
   },
   {
    "id": "pd54b5964",
@@ -513,7 +513,7 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.405,
+   "kurs": 0.4,
    "wert": 154.44
   },
   {
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9595,
-   "wert": 166.69
+   "kurs": 0.959,
+   "wert": 166.52
   },
   {
    "id": "pf5fa03a1",
@@ -737,7 +737,7 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.903,
+   "kurs": 0.9035,
    "wert": 220.99
   },
   {
@@ -833,7 +833,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9504999999999999,
+   "kurs": 0.951,
    "wert": 270.46
   },
   {
@@ -865,8 +865,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.125,
-   "wert": 63.96
+   "kurs": 0.12,
+   "wert": 58.63
   },
   {
    "id": "p59ee68b2",
@@ -897,8 +897,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.365,
-   "wert": 142.45
+   "kurs": 0.37,
+   "wert": 146.52
   },
   {
    "id": "p156d7258",
@@ -1026,7 +1026,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9715,
-   "wert": 168.78
+   "wert": 168.95
   },
   {
    "id": "pcd8e59ac",
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.03053,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.989,
-   "wert": 167.79
+   "kurs": 0.99,
+   "wert": 167.96
   },
   {
    "id": "p35dd0910",
@@ -1089,8 +1089,8 @@
    "gebuehren": 0.36722,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.88,
-   "wert": 184.04
+   "kurs": 0.9299999999999999,
+   "wert": 194.74
   },
   {
    "id": "p83cc6119",
@@ -1121,8 +1121,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.72,
-   "wert": 211.88
+   "kurs": 0.7525,
+   "wert": 219.33
   },
   {
    "id": "p1cc607d1",
@@ -1153,8 +1153,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.71,
-   "wert": 212.1
+   "kurs": 0.745,
+   "wert": 221.19
   },
   {
    "id": "p3c1caa26",
@@ -1185,8 +1185,8 @@
    "gebuehren": 0.05005,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9895,
-   "wert": 170.11
+   "kurs": 0.9904999999999999,
+   "wert": 169.76
   },
   {
    "id": "pee4dfc7a",
@@ -1249,15 +1249,111 @@
    "gebuehren": 1.07805,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.485,
-   "wert": 227.04
+   "kurs": 0.69,
+   "wert": 321.64
+  },
+  {
+   "id": "pf804159b",
+   "inst": {
+    "id": "pm:polymarket:7605499:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will FC Lorient win on 2026-12-13?",
+    "schliesst": 1797170400.0,
+    "ref": {
+     "id": "7605499",
+     "token_ja": "941449722337005586894747003831015906250599985268224226335465648892757934080",
+     "token_nein": "941449722337005586894747003831015906250599985268224226335465648892757934081",
+     "tick": 0.01,
+     "condition": "0x0214d77701ad838d966a27276b91ccbd83000300000000000000000000000000",
+     "gebuehr_rate": 0.05,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/fl1-lor-lil-2026-12-13"
+   },
+   "seite": "long",
+   "menge": 260.0,
+   "einstand": 0.63,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797175634.5843163,
+   "gebuehren": 3.0303,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.625,
+   "wert": 161.2
+  },
+  {
+   "id": "p49f80375",
+   "inst": {
+    "id": "pm:polymarket:7606762:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will FC Internazionale Milano win on 2026-12-13?",
+    "schliesst": 1797170400.0,
+    "ref": {
+     "id": "7606762",
+     "token_ja": "978673825692338076614519021649894353687246011608823755221419600732326199296",
+     "token_nein": "978673825692338076614519021649894353687246011608823755221419600732326199297",
+     "tick": 0.01,
+     "condition": "0x0229e8e5bcdd0f2e1f102a9536f5979fc0000300000000000000000000000000",
+     "gebuehr_rate": 0.05,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/sea-int-tor-2026-12-13"
+   },
+   "seite": "long",
+   "menge": 204.0,
+   "einstand": 0.81,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797175634.5843163,
+   "gebuehren": 1.56978,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.805,
+   "wert": 163.2
+  },
+  {
+   "id": "p11a08c82",
+   "inst": {
+    "id": "pm:polymarket:7638294:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will the price of Bitcoin be above $46,000 on December 13?",
+    "schliesst": 1797181200.0,
+    "ref": {
+     "id": "7638294",
+     "token_ja": "711183655018661039475285102080001225982963216452792690647634497142924509184",
+     "token_nein": "711183655018661039475285102080001225982963216452792690647634497142924509185",
+     "tick": 0.001,
+     "condition": "0x01928403dfe821870d9dacc5e2a95cfba7000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/bitcoin-above-on-december-13-2026"
+   },
+   "seite": "long",
+   "menge": 5640.0,
+   "einstand": 0.029384221631205677,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797175634.5843163,
+   "gebuehren": 1.60857,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.0185,
+   "wert": 28.2
   }
  ],
  "realisiert": -2157.9792899999998,
- "gebuehren": 328.2673099999999,
+ "gebuehren": 334.4759599999999,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797174734.6502385,
- "kontrolle_bis": 1797153127.0801945
+ "letzter_tick": 1797175634.5843163,
+ "kontrolle_bis": 1797174836.340816
 }
