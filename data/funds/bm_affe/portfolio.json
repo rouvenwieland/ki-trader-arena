@@ -2,33 +2,33 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 6515.671533385168,
+ "cash": 5956.720075909785,
  "positionen": [
   {
-   "id": "p12f45405",
+   "id": "p9c8965c0",
    "inst": {
-    "id": "spot:ADA-USD",
+    "id": "spot:XRP-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "ADA-USD"
+    "symbol": "XRP-USD"
    },
    "seite": "long",
-   "menge": 8862.02732361624,
-   "einstand": 0.1252388370893247,
+   "menge": 2102.979964846335,
+   "einstand": 0.77725542,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797034238.1284294,
-   "gebuehren": 6.659219977581111,
+   "eroeffnet": 1797120332.2015514,
+   "gebuehren": 9.80731545496934,
    "funding": 0.0,
-   "kurs": 0.123405,
-   "wert": 1093.49
+   "kurs": 0.77705,
+   "wert": 1634.02
   }
  ],
- "realisiert": -2570.974809123117,
- "gebuehren": 1960.4865534194346,
+ "realisiert": -2595.4363715788254,
+ "gebuehren": 1976.84563004427,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797119431.734633,
- "letzter_tag": "2026-12-12"
+ "letzter_tick": 1797120332.2015514,
+ "letzter_tag": "2026-12-13"
 }
