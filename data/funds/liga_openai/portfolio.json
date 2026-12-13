@@ -9,5 +9,32 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797188342.0083451
+ "letzter_tick": 1797188342.0083451,
+ "auftraege": [
+  {
+   "id": "a773eed",
+   "entscheidung_id": "dfa2c0804",
+   "inst": {
+    "id": "stock:QQQ",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "QQQ"
+   },
+   "aktion": "kaufen",
+   "typ": "eroeffnung",
+   "seite": "long",
+   "betrag_usd": 5700,
+   "menge": null,
+   "hebel": 1.0,
+   "limit_preis": null,
+   "stop_preis": null,
+   "stop_loss": 616,
+   "take_profit": null,
+   "ausstiegsplan": "Stop Loss oder fundamentale Veränderung der Lage",
+   "invalidierung": "Kurs fällt einen Tag unter 615 USD",
+   "erstellt": 1797188528.348122,
+   "geprueft_bis": 1797188528.348122,
+   "gueltig_bis": 1797282000.0
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797188416.1127875,
+ "stand": 1797188677.3555882,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -1218,6 +1218,13 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797188528.3461049,
+   "fonds": "OpenAI",
+   "instrument": "stock:QQQ",
+   "aktion": "kaufen",
+   "zuversicht": 0.7
+  },
+  {
    "ts": 1797068129.9200635,
    "fonds": "DeepSeek",
    "instrument": "opt:BTC-25DEC26-45000-P",
@@ -1265,13 +1272,6 @@
    "instrument": "pm:polymarket:679022:NEIN",
    "aktion": "kaufen",
    "zuversicht": 0.75
-  },
-  {
-   "ts": 1796670480.0339992,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7489691:NEIN",
-   "aktion": "verkaufen",
-   "zuversicht": 0.6
   }
  ],
  "ereignisse": [
