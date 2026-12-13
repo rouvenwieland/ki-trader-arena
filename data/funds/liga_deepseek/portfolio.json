@@ -257,15 +257,6 @@
     },
     "anteil": 0.08
    },
-   "stock:XLE": {
-    "inst": {
-     "id": "stock:XLE",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLE"
-    },
-    "anteil": 0.04
-   },
    "stock:IWM": {
     "inst": {
      "id": "stock:IWM",
@@ -274,6 +265,15 @@
      "symbol": "IWM"
     },
     "anteil": 0.06
+   },
+   "stock:XLE": {
+    "inst": {
+     "id": "stock:XLE",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "XLE"
+    },
+    "anteil": 0.05
    },
    "stock:GLD": {
     "inst": {
@@ -295,8 +295,8 @@
    }
   },
   "schwelle_pp": 3.0,
-  "seit": 1797088014.881551,
-  "entscheidung_id": "d7e5abfed"
+  "seit": 1797174836.341816,
+  "entscheidung_id": "d8a85b89b"
  },
  "auftraege": []
 }

@@ -8,12 +8,12 @@
  "risiko": "mittel",
  "persoenlichkeit": "Sachlich, mittleres Risiko, gleiche Regeln wie alle anderen.",
  "start": 1793319819.7411644,
- "status": "pausiert (kein Guthaben)",
- "status_ts": 1797142136.9709177,
+ "status": "aktiv",
+ "status_ts": 1797174836.341816,
  "modell_aktuell": "gpt-4.1-mini",
- "letzte_runde": 1797088014.881551,
- "letzte_runde_abbruch": "Kein Guthaben: gpt-4.1-mini: HTTP 429 kein Guthaben/Kontingent ({\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://pla)",
- "pausiert_bis": 1797160014.881551,
+ "letzte_runde": 1797174836.341816,
+ "letzte_runde_abbruch": "",
+ "pausiert_bis": 0,
  "modell_aufgeloest": "gpt-4.1-mini",
  "modell_konfiguriert": "gpt-5-mini"
 }
