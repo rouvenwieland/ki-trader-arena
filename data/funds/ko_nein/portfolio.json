@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.961,
-   "wert": 182.55
+   "kurs": 0.9550000000000001,
+   "wert": 180.81
   },
   {
    "id": "pf5e1aa21",
@@ -417,8 +417,8 @@
    "gebuehren": 3.9984,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.245,
-   "wert": 76.8
+   "kurs": 0.235,
+   "wert": 73.6
   },
   {
    "id": "p766850e1",
@@ -769,8 +769,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9844999999999999,
-   "wert": 255.84
+   "kurs": 0.981,
+   "wert": 254.8
   },
   {
    "id": "p19982443",
@@ -833,8 +833,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.946,
-   "wert": 269.32
+   "kurs": 0.951,
+   "wert": 269.89
   },
   {
    "id": "p95431f71",
@@ -929,8 +929,8 @@
    "gebuehren": 0.41625,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.775,
-   "wert": 170.94
+   "kurs": 0.785,
+   "wert": 173.16
   },
   {
    "id": "p125afe36",
@@ -1121,8 +1121,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7455,
-   "wert": 218.43
+   "kurs": 0.7055,
+   "wert": 206.81
   },
   {
    "id": "p1cc607d1",
@@ -1153,8 +1153,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.72,
-   "wert": 215.13
+   "kurs": 0.69,
+   "wert": 206.04
   },
   {
    "id": "p3c1caa26",
@@ -1185,40 +1185,8 @@
    "gebuehren": 0.05005,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.982,
-   "wert": 168.73
-  },
-  {
-   "id": "pee4dfc7a",
-   "inst": {
-    "id": "pm:polymarket:6684984:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will FURIA Win the PGL Major Singapore 2026?",
-    "schliesst": 1797310740.0,
-    "ref": {
-     "id": "6684984",
-     "token_ja": "21449974998058969470633012519434032326778555080921351600243940089382423955930",
-     "token_nein": "107284318603127824141296897317338592741299671696589656327590665033388481497376",
-     "tick": 0.01,
-     "condition": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/pgl-major-singapore-2026-winner-1793811600000"
-   },
-   "seite": "long",
-   "menge": 427.0,
-   "einstand": 0.38,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797103135.4576123,
-   "gebuehren": 5.03006,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 162.26
+   "kurs": 0.9835,
+   "wert": 169.08
   },
   {
    "id": "p3df70b39",
@@ -1249,8 +1217,8 @@
    "gebuehren": 1.07805,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9884999999999999,
-   "wert": 466.85
+   "kurs": 0.999,
+   "wert": 472.53
   },
   {
    "id": "p11a08c82",
@@ -1281,15 +1249,15 @@
    "gebuehren": 1.60857,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.003,
-   "wert": 5.64
+   "kurs": null,
+   "wert": 165.73
   }
  ],
- "realisiert": -2442.4182899999996,
+ "realisiert": -2604.67829,
  "gebuehren": 342.43793999999986,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797180134.8455079,
+ "letzter_tick": 1797181034.6281676,
  "kontrolle_bis": 1797174836.341816
 }
