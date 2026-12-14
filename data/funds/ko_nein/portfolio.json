@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1910.9033392732856,
+ "cash": 2082.9033392732854,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -353,7 +353,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.10500000000000001,
+   "kurs": 0.11,
    "wert": 37.1
   },
   {
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.941,
-   "wert": 224.42
+   "kurs": 0.9415,
+   "wert": 224.66
   },
   {
    "id": "p77d44c54",
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.954,
-   "wert": 165.82
+   "kurs": 0.947,
+   "wert": 164.26
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.904,
-   "wert": 220.75
+   "kurs": 0.9005000000000001,
+   "wert": 220.5
   },
   {
    "id": "p58d049a1",
@@ -801,8 +801,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.977,
-   "wert": 192.07
+   "kurs": 0.971,
+   "wert": 190.5
   },
   {
    "id": "pd5c96588",
@@ -865,7 +865,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.22999999999999998,
+   "kurs": 0.225,
    "wert": 117.26
   },
   {
@@ -897,8 +897,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.435,
-   "wert": 175.01
+   "kurs": 0.425,
+   "wert": 170.94
   },
   {
    "id": "p156d7258",
@@ -993,8 +993,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.031,
-   "wert": 51.19
+   "kurs": 0.0325,
+   "wert": 53.09
   },
   {
    "id": "p37925167",
@@ -1025,7 +1025,7 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.963,
+   "kurs": 0.964,
    "wert": 167.21
   },
   {
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.03053,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 169.83
+   "kurs": null,
+   "wert": 166.89
   },
   {
    "id": "p83cc6119",
@@ -1089,8 +1089,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.727,
-   "wert": 214.56
+   "kurs": 0.733,
+   "wert": 214.86
   },
   {
    "id": "p1cc607d1",
@@ -1123,38 +1123,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.705,
    "wert": 212.1
-  },
-  {
-   "id": "p3c1caa26",
-   "inst": {
-    "id": "pm:polymarket:7650777:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $44,000 December 7-13?",
-    "schliesst": 1797224400.0,
-    "ref": {
-     "id": "7650777",
-     "token_ja": "810312029026115160729580525765086515100734722279265616726844692053884928000",
-     "token_nein": "810312029026115160729580525765086515100734722279265616726844692053884928001",
-     "tick": 0.001,
-     "condition": "0x01ca9ecf9ed2518e5db9c882a519425962000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-december-7-13-2026"
-   },
-   "seite": "long",
-   "menge": 172.0,
-   "einstand": 0.97,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797103135.4576123,
-   "gebuehren": 0.05005,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 171.83
   },
   {
    "id": "p6adc5775",
@@ -1253,11 +1221,11 @@
    "wert": 154.5
   }
  ],
- "realisiert": -2416.5353,
+ "realisiert": -2411.3753,
  "gebuehren": 344.07439999999986,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797224565.7777443,
+ "letzter_tick": 1797225465.8707151,
  "kontrolle_bis": 1797188427.362861
 }
