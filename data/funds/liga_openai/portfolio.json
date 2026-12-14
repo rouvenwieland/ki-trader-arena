@@ -2,13 +2,61 @@
  "fonds_id": "liga_openai",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 11184.88579861696,
- "positionen": [],
+ "cash": 8984.885798616964,
+ "positionen": [
+  {
+   "id": "p781a4c7c",
+   "inst": {
+    "id": "stock:QQQ",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "QQQ"
+   },
+   "seite": "long",
+   "menge": 3.399785969505437,
+   "einstand": 647.0995585407478,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797261305.2464204,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "stop_loss": 623.7,
+   "take_profit": 670,
+   "ausstiegsplan": "Stop Loss bei Bruch des kurzfr. Aufwärtstrends unter 624 USD; Take Profit bei Erreichen von 670 USD; Ziel: mittelfristiges Halten; Risiko ca. 5 % Verlust akzeptiert; keine Spekulation an Fed-Entscheidungen.",
+   "entscheidung_id": "d91a21932",
+   "invalidierung": "QQQ fällt dauerhaft unter 620 USD."
+  }
+ ],
  "realisiert": 0.0,
  "gebuehren": 0.0,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
  "letzter_tick": 1797260888.842673,
- "auftraege": []
+ "auftraege": [],
+ "rebalancing": {
+  "ziele": {
+   "stock:QQQ": {
+    "inst": {
+     "id": "stock:QQQ",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "QQQ"
+    },
+    "anteil": 0.2
+   },
+   "stock:SPY": {
+    "inst": {
+     "id": "stock:SPY",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "SPY"
+    },
+    "anteil": 0.4
+   }
+  },
+  "schwelle_pp": 5.0,
+  "seit": 1797261191.5816174,
+  "entscheidung_id": "dca86bf0d"
+ }
 }

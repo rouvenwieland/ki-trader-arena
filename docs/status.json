@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797261179.9362993,
+ "stand": 1797261734.0364008,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -444,8 +444,8 @@
    "rendite_pct": -4.87,
    "equity_eur": 9896.89,
    "max_drawdown_pct": -6.84,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.791,
    "rendite_ki_pct": [
@@ -503,7 +503,7 @@
    "rendite_pct": -4.94,
    "equity_eur": 9864.42,
    "max_drawdown_pct": -12.8,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "status": "aktiv (Modell: Gemini Flash)",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.53,
@@ -798,8 +798,8 @@
    "rendite_pct": -10.05,
    "equity_eur": 9357.5,
    "max_drawdown_pct": -13.43,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.71,
    "rendite_ki_pct": [
@@ -857,8 +857,8 @@
    "rendite_pct": -11.78,
    "equity_eur": 9177.66,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.812,
    "rendite_ki_pct": [
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797261437.4205155,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7704666:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.62
+  },
+  {
+   "ts": 1797261305.1696649,
+   "fonds": "OpenAI",
+   "instrument": "stock:QQQ",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
    "ts": 1797216682.2096791,
    "fonds": "DeepSeek",
    "instrument": "opt:ETH-29JAN27-1400-P",
@@ -1258,20 +1272,6 @@
    "instrument": "pm:polymarket:1339768:JA",
    "aktion": "kaufen",
    "zuversicht": 0.62
-  },
-  {
-   "ts": 1797066537.4457693,
-   "fonds": "Claude Mittel",
-   "instrument": "pm:polymarket:679022:NEIN",
-   "aktion": "verkaufen",
-   "zuversicht": 0.85
-  },
-  {
-   "ts": 1797066537.4448485,
-   "fonds": "Claude Mittel",
-   "instrument": "pm:polymarket:676741:JA",
-   "aktion": "verkaufen",
-   "zuversicht": 0.95
   }
  ],
  "ereignisse": [
