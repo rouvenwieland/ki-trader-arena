@@ -2,33 +2,33 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 5956.720075909785,
+ "cash": 5405.9330156982305,
  "positionen": [
   {
-   "id": "p9c8965c0",
+   "id": "pf8a281a0",
    "inst": {
-    "id": "spot:XRP-USD",
+    "id": "spot:SOL-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "XRP-USD"
+    "symbol": "SOL-USD"
    },
    "seite": "long",
-   "menge": 2102.979964846335,
-   "einstand": 0.77725542,
+   "menge": 37.93380720098688,
+   "einstand": 57.391476000000004,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797120332.2015514,
-   "gebuehren": 9.80731545496934,
+   "eroeffnet": 1797206443.5462651,
+   "gebuehren": 13.062463113384393,
    "funding": 0.0,
-   "kurs": 0.78495,
-   "wert": 1650.63
+   "kurs": 57.375,
+   "wert": 2176.26
   }
  ],
- "realisiert": -2595.4363715788254,
- "gebuehren": 1976.84563004427,
+ "realisiert": -2590.6363589411535,
+ "gebuehren": 1999.8035816192191,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797205544.1401198,
- "letzter_tag": "2026-12-13"
+ "letzter_tick": 1797206443.5462651,
+ "letzter_tag": "2026-12-14"
 }
