@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2262.0033392732853,
+ "cash": 1760.3682092732854,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -289,8 +289,8 @@
    "gebuehren": 1.73366,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9615,
-   "wert": 199.18
+   "kurs": 0.962,
+   "wert": 199.39
   },
   {
    "id": "pff668a53",
@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9545,
-   "wert": 180.42
+   "kurs": 0.9595,
+   "wert": 182.55
   },
   {
    "id": "pf5e1aa21",
@@ -481,8 +481,8 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9884999999999999,
-   "wert": 165.98
+   "kurs": 0.9835,
+   "wert": 165.14
   },
   {
    "id": "pe3de2c63",
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.978,
-   "wert": 233.26
+   "kurs": 0.9784999999999999,
+   "wert": 233.5
   },
   {
    "id": "p77d44c54",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.891,
-   "wert": 217.56
+   "kurs": 0.8985000000000001,
+   "wert": 219.77
   },
   {
    "id": "p58d049a1",
@@ -769,8 +769,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9855,
-   "wert": 256.1
+   "kurs": 0.985,
+   "wert": 255.84
   },
   {
    "id": "p19982443",
@@ -865,8 +865,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.245,
-   "wert": 122.59
+   "kurs": 0.25,
+   "wert": 127.92
   },
   {
    "id": "p59ee68b2",
@@ -897,7 +897,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.45999999999999996,
+   "kurs": 0.46499999999999997,
    "wert": 183.15
   },
   {
@@ -993,8 +993,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.037500000000000006,
-   "wert": 66.36
+   "kurs": 0.038,
+   "wert": 68.26
   },
   {
    "id": "p37925167",
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7295,
-   "wert": 215.75
+   "kurs": 0.757,
+   "wert": 222.61
   },
   {
    "id": "p1cc607d1",
@@ -1089,8 +1089,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.725,
-   "wert": 218.16
+   "kurs": 0.75,
+   "wert": 224.22
   },
   {
    "id": "pdf38ad89",
@@ -1153,8 +1153,8 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0805,
-   "wert": 189.39
+   "kurs": 0.0835,
+   "wert": 204.34
   },
   {
    "id": "p3c87dcf5",
@@ -1179,15 +1179,111 @@
    "gebuehren": 2.08,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.725,
-   "wert": 138.69
+   "kurs": 0.78,
+   "wert": 148.74
+  },
+  {
+   "id": "p7bd642cc",
+   "inst": {
+    "id": "pm:polymarket:7704666:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+    "schliesst": 1798779600.0,
+    "ref": {
+     "id": "7704666",
+     "token_ja": "96379509707172845066178214219965808880447014294580640384821067921724439272462",
+     "token_nein": "72859219246571153021620392902797245287683823692557295689773355126091831455439",
+     "tick": 0.01,
+     "condition": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
+   },
+   "seite": "long",
+   "menge": 520.0,
+   "einstand": 0.31917826923076925,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797261789.3548143,
+   "gebuehren": 1.12998,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.305,
+   "wert": 150.8
+  },
+  {
+   "id": "p7824b8de",
+   "inst": {
+    "id": "pm:polymarket:678414:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+    "schliesst": 1799384340.0,
+    "ref": {
+     "id": "678414",
+     "token_ja": "28161183422242370392388296744035422249088647252796713903067039294971789722479",
+     "token_nein": "80757130658075377588211268321341672637109151783616954046136590997276659075008",
+     "tick": 0.01,
+     "condition": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/highest-grossing-movie-in-2026"
+   },
+   "seite": "long",
+   "menge": 396.0,
+   "einstand": 0.41994242424242423,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797261789.3548143,
+   "gebuehren": 0.96462,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.41000000000000003,
+   "wert": 158.4
+  },
+  {
+   "id": "pab7cd2ec",
+   "inst": {
+    "id": "pm:polymarket:678416:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+    "schliesst": 1799384340.0,
+    "ref": {
+     "id": "678416",
+     "token_ja": "89576274136595202327975910079635847102293810595609428633134997662847357374694",
+     "token_nein": "95857328899006698426560952919509163544152315663112942013127648104914930931076",
+     "tick": 0.001,
+     "condition": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/highest-grossing-movie-in-2026"
+   },
+   "seite": "long",
+   "menge": 275.0,
+   "einstand": 0.6058689090909091,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797261789.3548143,
+   "gebuehren": 0.65668,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.5985,
+   "wert": 162.53
   }
  ],
  "realisiert": -2398.8653,
- "gebuehren": 346.15439999999984,
+ "gebuehren": 348.90567999999985,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797260888.842673,
- "kontrolle_bis": 1797225674.4955018
+ "letzter_tick": 1797261789.3548143,
+ "kontrolle_bis": 1797261191.5806174
 }
