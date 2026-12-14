@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797216420.3622997,
+ "stand": 1797216688.1513486,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797216682.2096791,
+   "fonds": "DeepSeek",
+   "instrument": "opt:ETH-29JAN27-1400-P",
+   "aktion": "kaufen",
+   "zuversicht": 0.58
+  },
+  {
+   "ts": 1797216678.4128387,
+   "fonds": "DeepSeek",
+   "instrument": "opt:ETH-29JAN27-1400-P",
+   "aktion": "kaufen",
+   "zuversicht": 0.58
+  },
+  {
    "ts": 1797188528.3461049,
    "fonds": "OpenAI",
    "instrument": "stock:QQQ",
@@ -1258,20 +1272,6 @@
    "instrument": "pm:polymarket:676741:JA",
    "aktion": "verkaufen",
    "zuversicht": 0.95
-  },
-  {
-   "ts": 1796980107.7813995,
-   "fonds": "Claude Mittel+RM (A/B)",
-   "instrument": "pm:polymarket:679022:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
-  },
-  {
-   "ts": 1796980096.4622993,
-   "fonds": "Claude Mittel+RM (A/B)",
-   "instrument": "pm:polymarket:679022:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
   }
  ],
  "ereignisse": [
