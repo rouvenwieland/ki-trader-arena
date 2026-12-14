@@ -1,1 +1,2 @@
 {"ok": true, "aktion": "vorgemerkt", "auftrag_id": "a773eed", "inst_id": "stock:QQQ", "auftragstyp": "eroeffnung", "grund": "Börse geschlossen – Auftrag zur Eröffnung vorgemerkt, gültig bis 14.12. 21:00 UTC; Ausführung im 15-min-Takt zum dann gültigen Kurs (Limits gelten dann)", "entscheidung_id": "dfa2c0804"}
+{"ok": false, "grund": "Einzelposition würde 51.0 % des Vermögens übersteigen (Limit 40 %)", "ts": 1797259089.1772585, "fonds_id": "liga_openai", "entscheidung_id": "dfa2c0804", "auftrag": "a773eed", "auftragstyp": "eroeffnung"}
