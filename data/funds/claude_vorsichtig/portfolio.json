@@ -55,8 +55,8 @@
    "ausstiegsplan": "Kern halten; Stop 91,5; Rebalancing bei Abweichung >5pp.",
    "entscheidung_id": "d50916521",
    "invalidierung": "AGG schließt unter 91,5 oder 10J-Rendite >5,3 %",
-   "kurs": 96.236,
-   "wert": 1548.35
+   "kurs": 96.255,
+   "wert": 1548.66
   },
   {
    "id": "pd1046bd9",
@@ -78,8 +78,8 @@
    "ausstiegsplan": "Halten; Stop 74.",
    "entscheidung_id": "d123eb847",
    "invalidierung": "10J-Rendite schließt über 5,3 % / TLT unter 74",
-   "kurs": 81.82,
-   "wert": 531.97
+   "kurs": 81.88,
+   "wert": 532.36
   },
   {
    "id": "pbfa54762",
@@ -133,8 +133,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dea75aef6",
-   "kurs": 336.73,
-   "wert": 538.85
+   "kurs": 336.985,
+   "wert": 539.26
   },
   {
    "id": "p6ba61024",
@@ -154,8 +154,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dea75aef6",
-   "kurs": 710.23,
-   "wert": 1326.74
+   "kurs": 709.33,
+   "wert": 1325.05
   },
   {
    "id": "p61078fad",
@@ -175,8 +175,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dea75aef6",
-   "kurs": 98.515,
-   "wert": 540.94
+   "kurs": 98.425,
+   "wert": 540.45
   }
  ],
  "realisiert": -578.0420326930716,
@@ -184,7 +184,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797261789.3548143,
+ "letzter_tick": 1797262689.9707637,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
