@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 2082.9033392732854,
+ "cash": 2086.0033392732853,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9415,
-   "wert": 224.66
+   "kurs": 0.941,
+   "wert": 224.42
   },
   {
    "id": "p77d44c54",
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.947,
-   "wert": 164.26
+   "kurs": 0.9455,
+   "wert": 163.91
   },
   {
    "id": "pf5fa03a1",
@@ -801,8 +801,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.971,
-   "wert": 190.5
+   "kurs": 0.9715,
+   "wert": 190.7
   },
   {
    "id": "pd5c96588",
@@ -993,8 +993,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0325,
-   "wert": 53.09
+   "kurs": 0.033,
+   "wert": 54.98
   },
   {
    "id": "p37925167",
@@ -1029,38 +1029,6 @@
    "wert": 167.21
   },
   {
-   "id": "pcd8e59ac",
-   "inst": {
-    "id": "pm:polymarket:7650765:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin reach $52,000 December 7-13?",
-    "schliesst": 1797224400.0,
-    "ref": {
-     "id": "7650765",
-     "token_ja": "686194104154065948284183316278202029263387373933417428690068600233813606400",
-     "token_nein": "686194104154065948284183316278202029263387373933417428690068600233813606401",
-     "tick": 0.001,
-     "condition": "0x01845f41eabc633127b520e860b7c91a16000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-december-7-13-2026"
-   },
-   "seite": "long",
-   "menge": 170.0,
-   "einstand": 0.9817058823529411,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797066838.8769965,
-   "gebuehren": 0.03053,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.89
-  },
-  {
    "id": "p83cc6119",
    "inst": {
     "id": "pm:polymarket:7393476:NEIN",
@@ -1089,8 +1057,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.733,
-   "wert": 214.86
+   "kurs": 0.7284999999999999,
+   "wert": 214.56
   },
   {
    "id": "p1cc607d1",
@@ -1219,13 +1187,39 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.0625,
    "wert": 154.5
+  },
+  {
+   "id": "p3c87dcf5",
+   "inst": {
+    "id": "pm:kalshi:KXBTCTHRESHOLD-14DEC26-BELOW:NEIN",
+    "art": "pm",
+    "venue": "kalshi",
+    "ergebnis": "NEIN",
+    "frage": "Where will Bitcoin end today? [Below $46,250]",
+    "schliesst": 1797310740.0,
+    "ref": {
+     "ticker": "KXBTCTHRESHOLD-14DEC26-BELOW"
+    },
+    "url": "https://kalshi.com/markets/KXBTCTHRESHOLD-14DEC26"
+   },
+   "seite": "long",
+   "menge": 201.0,
+   "einstand": 0.82,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797226366.1577344,
+   "gebuehren": 2.08,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.7749999999999999,
+   "wert": 146.73
   }
  ],
- "realisiert": -2411.3753,
- "gebuehren": 344.07439999999986,
+ "realisiert": -2408.2653,
+ "gebuehren": 346.15439999999984,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797225465.8707151,
- "kontrolle_bis": 1797188427.362861
+ "letzter_tick": 1797226366.1577344,
+ "kontrolle_bis": 1797225674.4955018
 }
