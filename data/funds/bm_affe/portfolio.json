@@ -2,10 +2,29 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 5405.9330156982305,
+ "cash": 3557.6492410219253,
  "positionen": [
   {
-   "id": "pf8a281a0",
+   "id": "pfce83317",
+   "inst": {
+    "id": "spot:DOGE-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "DOGE-USD"
+   },
+   "seite": "long",
+   "menge": 17348.020055137913,
+   "einstand": 0.045837484780361835,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797293419.6942055,
+   "gebuehren": 4.771137631480776,
+   "funding": 0.0,
+   "kurs": 0.045815,
+   "wert": 794.54
+  },
+  {
+   "id": "pe685161a",
    "inst": {
     "id": "spot:SOL-USD",
     "art": "spot",
@@ -13,22 +32,41 @@
     "symbol": "SOL-USD"
    },
    "seite": "long",
-   "menge": 37.93380720098688,
-   "einstand": 57.391476000000004,
+   "menge": 37.25940054930084,
+   "einstand": 55.89549940395616,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797206443.5462651,
-   "gebuehren": 13.062463113384393,
+   "eroeffnet": 1797293419.6942055,
+   "gebuehren": 12.495796807171255,
    "funding": 0.0,
-   "kurs": 55.695,
-   "wert": 2112.53
+   "kurs": 55.879999999999995,
+   "wert": 2081.68
+  },
+  {
+   "id": "p23283799",
+   "inst": {
+    "id": "spot:ETH-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "ETH-USD"
+   },
+   "seite": "long",
+   "menge": 0.759113710936528,
+   "einstand": 1387.2758799079218,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797293419.6942055,
+   "gebuehren": 6.318600847737838,
+   "funding": 0.0,
+   "kurs": 1386.905,
+   "wert": 1052.75
   }
  ],
- "realisiert": -2590.6363589411535,
- "gebuehren": 1999.8035816192191,
+ "realisiert": -2661.4892361634907,
+ "gebuehren": 2036.1027445213538,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797292520.284165,
- "letzter_tag": "2026-12-14"
+ "letzter_tick": 1797293419.6942055,
+ "letzter_tag": "2026-12-15"
 }
