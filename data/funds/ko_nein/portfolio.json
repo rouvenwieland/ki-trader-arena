@@ -193,8 +193,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.989,
-   "wert": 198.59
+   "kurs": 0.9895,
+   "wert": 198.79
   },
   {
    "id": "pd54b5964",
@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.965,
-   "wert": 184.11
+   "kurs": 0.9604999999999999,
+   "wert": 182.55
   },
   {
    "id": "pf5e1aa21",
@@ -609,8 +609,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.945,
-   "wert": 245.34
+   "kurs": 0.96,
+   "wert": 247.95
   },
   {
    "id": "p1f92beeb",
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.908,
-   "wert": 157.64
+   "kurs": 0.9095,
+   "wert": 158.17
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8125,
-   "wert": 198.21
+   "kurs": 0.8035000000000001,
+   "wert": 196.74
   },
   {
    "id": "p58d049a1",
@@ -833,8 +833,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9475,
-   "wert": 269.61
+   "kurs": 0.9464999999999999,
+   "wert": 269.04
   },
   {
    "id": "p95431f71",
@@ -897,8 +897,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.36,
-   "wert": 142.45
+   "kurs": 0.38,
+   "wert": 150.59
   },
   {
    "id": "p156d7258",
@@ -993,8 +993,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0465,
-   "wert": 81.53
+   "kurs": 0.0455,
+   "wert": 77.74
   },
   {
    "id": "p37925167",
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.995,
-   "wert": 296.21
+   "kurs": 0.9944999999999999,
+   "wert": 295.91
   },
   {
    "id": "p1cc607d1",
@@ -1153,40 +1153,8 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.098,
-   "wert": 239.23
-  },
-  {
-   "id": "p7bd642cc",
-   "inst": {
-    "id": "pm:polymarket:7704666:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "7704666",
-     "token_ja": "96379509707172845066178214219965808880447014294580640384821067921724439272462",
-     "token_nein": "72859219246571153021620392902797245287683823692557295689773355126091831455439",
-     "tick": 0.01,
-     "condition": "0x8bc8bd40aa7ab7f7481b3ffcb019ac8779bac2cdce1f72f201691cc9cffbb643",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-   },
-   "seite": "long",
-   "menge": 520.0,
-   "einstand": 0.31917826923076925,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797261789.3548143,
-   "gebuehren": 1.12998,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 165.97
+   "kurs": 0.11,
+   "wert": 261.66
   },
   {
    "id": "p7824b8de",
@@ -1217,8 +1185,8 @@
    "gebuehren": 0.96462,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.295,
-   "wert": 114.84
+   "kurs": 0.365,
+   "wert": 142.56
   },
   {
    "id": "pab7cd2ec",
@@ -1249,15 +1217,15 @@
    "gebuehren": 0.65668,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.707,
-   "wert": 193.6
+   "kurs": 0.646,
+   "wert": 176.83
   }
  ],
- "realisiert": -2560.1953000000003,
+ "realisiert": -2726.168,
  "gebuehren": 353.93482999999986,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797314356.0552866,
+ "letzter_tick": 1797315256.3196456,
  "kontrolle_bis": 1797302631.5073647
 }
