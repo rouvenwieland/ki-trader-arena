@@ -193,8 +193,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.989,
-   "wert": 198.59
+   "kurs": 0.9904999999999999,
+   "wert": 198.99
   },
   {
    "id": "pd54b5964",
@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.961,
-   "wert": 182.75
+   "kurs": 0.9604999999999999,
+   "wert": 182.94
   },
   {
    "id": "pf5e1aa21",
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.928,
-   "wert": 161.3
+   "kurs": 0.9245000000000001,
+   "wert": 160.78
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8254999999999999,
-   "wert": 202.12
+   "kurs": 0.8214999999999999,
+   "wert": 201.14
   },
   {
    "id": "p58d049a1",
@@ -801,8 +801,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9644999999999999,
-   "wert": 189.71
+   "kurs": 0.965,
+   "wert": 189.91
   },
   {
    "id": "pd5c96588",
@@ -897,8 +897,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.38,
-   "wert": 150.59
+   "kurs": 0.36,
+   "wert": 142.45
   },
   {
    "id": "p156d7258",
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.995,
-   "wert": 296.21
+   "kurs": 0.996,
+   "wert": 296.51
   },
   {
    "id": "p1cc607d1",
@@ -1153,34 +1153,8 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0815,
-   "wert": 201.85
-  },
-  {
-   "id": "p3c87dcf5",
-   "inst": {
-    "id": "pm:kalshi:KXBTCTHRESHOLD-14DEC26-BELOW:NEIN",
-    "art": "pm",
-    "venue": "kalshi",
-    "ergebnis": "NEIN",
-    "frage": "Where will Bitcoin end today? [Below $46,250]",
-    "schliesst": 1797310740.0,
-    "ref": {
-     "ticker": "KXBTCTHRESHOLD-14DEC26-BELOW"
-    },
-    "url": "https://kalshi.com/markets/KXBTCTHRESHOLD-14DEC26"
-   },
-   "seite": "long",
-   "menge": 201.0,
-   "einstand": 0.82,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797226366.1577344,
-   "gebuehren": 2.08,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 164.82
+   "kurs": 0.0865,
+   "wert": 211.82
   },
   {
    "id": "p7bd642cc",
@@ -1243,8 +1217,8 @@
    "gebuehren": 0.96462,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.335,
-   "wert": 130.68
+   "kurs": 0.305,
+   "wert": 118.8
   },
   {
    "id": "pab7cd2ec",
@@ -1275,15 +1249,15 @@
    "gebuehren": 0.65668,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.673,
-   "wert": 184.53
+   "kurs": 0.716,
+   "wert": 193.88
   }
  ],
- "realisiert": -2395.3753,
+ "realisiert": -2560.1953000000003,
  "gebuehren": 353.93482999999986,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797310638.3060024,
+ "letzter_tick": 1797311538.2198064,
  "kontrolle_bis": 1797302631.5073647
 }
