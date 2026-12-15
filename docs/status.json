@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797361675.6671805,
+ "stand": 1797361939.6921017,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -798,8 +798,8 @@
    "rendite_pct": -11.17,
    "equity_eur": 9227.63,
    "max_drawdown_pct": -13.85,
-   "status": "vorübergehend gestört (Anbieter überlastet) – nächster Versuch beim nächsten Lauf",
-   "modell": "gemini-2.5-flash",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.651,
    "rendite_ki_pct": [
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797361851.2283154,
+   "fonds": "OpenAI",
+   "instrument": "stock:NVDA",
+   "aktion": "kaufen",
+   "zuversicht": 0.7
+  },
+  {
+   "ts": 1797361846.3778558,
+   "fonds": "OpenAI",
+   "instrument": "stock:NVDA",
+   "aktion": "kaufen",
+   "zuversicht": 0.7
+  },
+  {
    "ts": 1797261437.4205155,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7704666:JA",
@@ -1258,20 +1272,6 @@
    "instrument": "opt:BTC-25DEC26-45000-P",
    "aktion": "kaufen",
    "zuversicht": 0.55
-  },
-  {
-   "ts": 1797068125.6926756,
-   "fonds": "DeepSeek",
-   "instrument": "opt:BTC-25DEC26-45000-P",
-   "aktion": "kaufen",
-   "zuversicht": 0.55
-  },
-  {
-   "ts": 1797068120.3929815,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:1339768:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.62
   }
  ],
  "ereignisse": [
