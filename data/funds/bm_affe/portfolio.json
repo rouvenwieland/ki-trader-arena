@@ -2,71 +2,33 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3557.6492410219253,
+ "cash": 6006.860700879365,
  "positionen": [
   {
-   "id": "pfce83317",
+   "id": "pa76e4104",
    "inst": {
-    "id": "spot:DOGE-USD",
+    "id": "spot:LINK-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "DOGE-USD"
+    "symbol": "LINK-USD"
    },
    "seite": "long",
-   "menge": 17348.020055137913,
-   "einstand": 0.045837484780361835,
+   "menge": 198.08038737272096,
+   "einstand": 6.890377800000001,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797293419.6942055,
-   "gebuehren": 4.771137631480776,
+   "eroeffnet": 1797379693.7275856,
+   "gebuehren": 8.189092222610384,
    "funding": 0.0,
-   "kurs": 0.044050000000000006,
-   "wert": 764.01
-  },
-  {
-   "id": "pe685161a",
-   "inst": {
-    "id": "spot:SOL-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "SOL-USD"
-   },
-   "seite": "long",
-   "menge": 37.25940054930084,
-   "einstand": 55.89549940395616,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797293419.6942055,
-   "gebuehren": 12.495796807171255,
-   "funding": 0.0,
-   "kurs": 54.815,
-   "wert": 2042.19
-  },
-  {
-   "id": "p23283799",
-   "inst": {
-    "id": "spot:ETH-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "ETH-USD"
-   },
-   "seite": "long",
-   "menge": 0.759113710936528,
-   "einstand": 1387.2758799079218,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797293419.6942055,
-   "gebuehren": 6.318600847737838,
-   "funding": 0.0,
-   "kurs": 1379.4250000000002,
-   "wert": 1047.11
+   "kurs": 6.888,
+   "wert": 1364.18
   }
  ],
- "realisiert": -2661.4892361634907,
- "gebuehren": 2036.1027445213538,
+ "realisiert": -2770.162528046688,
+ "gebuehren": 2067.363763841641,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797378793.8493881,
- "letzter_tag": "2026-12-15"
+ "letzter_tick": 1797379693.7275856,
+ "letzter_tag": "2026-12-16"
 }
