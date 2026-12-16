@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797433373.2695098,
+ "stand": 1797433984.52103,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -385,8 +385,8 @@
    "rendite_pct": -4.37,
    "equity_eur": 9966.07,
    "max_drawdown_pct": -12.8,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.687,
    "rendite_ki_pct": [
@@ -503,8 +503,8 @@
    "rendite_pct": -5.41,
    "equity_eur": 9882.81,
    "max_drawdown_pct": -7.11,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.957,
    "rendite_ki_pct": [
@@ -1218,6 +1218,27 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797433630.1569111,
+   "fonds": "OpenAI",
+   "instrument": "stock:QQQ",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
+   "ts": 1797433621.7345586,
+   "fonds": "OpenAI",
+   "instrument": "stock:QQQ",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
+   "ts": 1797433616.8949413,
+   "fonds": "OpenAI",
+   "instrument": "stock:QQQ",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
    "ts": 1797361851.2283154,
    "fonds": "OpenAI",
    "instrument": "stock:NVDA",
@@ -1251,27 +1272,6 @@
    "instrument": "opt:ETH-29JAN27-1400-P",
    "aktion": "kaufen",
    "zuversicht": 0.58
-  },
-  {
-   "ts": 1797216678.4128387,
-   "fonds": "DeepSeek",
-   "instrument": "opt:ETH-29JAN27-1400-P",
-   "aktion": "kaufen",
-   "zuversicht": 0.58
-  },
-  {
-   "ts": 1797188528.3461049,
-   "fonds": "OpenAI",
-   "instrument": "stock:QQQ",
-   "aktion": "kaufen",
-   "zuversicht": 0.7
-  },
-  {
-   "ts": 1797068129.9200635,
-   "fonds": "DeepSeek",
-   "instrument": "opt:BTC-25DEC26-45000-P",
-   "aktion": "kaufen",
-   "zuversicht": 0.55
   }
  ],
  "ereignisse": [
