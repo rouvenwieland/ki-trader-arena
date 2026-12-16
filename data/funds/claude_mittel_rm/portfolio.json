@@ -35,8 +35,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.; vorzeitig verkaufen, wenn NEIN-Preis auf ≥0.62 steigt (Gewinn mitnehmen) oder unter 0.38 fällt.",
    "entscheidung_id": "dbf84bba3",
    "invalidierung": "NVDA schließt wieder dauerhaft über Apple-Marktkap (NVDA >~210 bei AAPL ~343) oder starke NVDA-Zahlen mit Rally >8%; dann neu bewerten/verkaufen.",
-   "kurs": 0.9964999999999999,
-   "wert": 556.76
+   "kurs": 0.9955,
+   "wert": 555.65
   },
   {
    "id": "pbb4d5e0c",
@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 697.145,
-   "wert": 2078.93
+   "kurs": 696.1,
+   "wert": 2076.04
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 43769.065,
-   "wert": 621.13
+   "kurs": 43701.755000000005,
+   "wert": 620.18
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 334.74,
-   "wert": 823.55
+   "kurs": 335.07,
+   "wert": 824.48
   },
   {
    "id": "p3b9e74b7",
@@ -254,8 +254,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d0a642430",
-   "kurs": 91.538,
-   "wert": 909.17
+   "kurs": 91.54,
+   "wert": 909.32
   },
   {
    "id": "p96f26326",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.9775,
-   "wert": 479.7
+   "kurs": 0.976,
+   "wert": 478.22
   },
   {
    "id": "p2567180c",
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1797454273.3291805,
+ "letzter_tick": 1797455173.1840897,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
