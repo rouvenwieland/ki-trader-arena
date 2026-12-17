@@ -354,3 +354,4 @@
 {"ok": true, "ts": 1797216682.2101662, "aktion": "eroeffnet", "fonds_id": "liga_deepseek", "position_id": "pfc977667", "inst_id": "opt:ETH-29JAN27-1400-P", "seite": "long", "menge": 4.0, "preis": 100.2213, "gebuehr": 0.12026556, "nominal": 400.8852, "hebel": 1.0, "tiefe_stufen": 1, "teilfuellung": false, "liq_preis": null, "auftrag": "a6f089a", "auftragstyp": "limit", "entscheidung_id": "d738e285e"}
 {"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "entscheidung_id": "d4c0251ad"}
 {"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "rebalancing": true}
+{"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "rebalancing": true}
