@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1090.6567092732855,
+ "cash": 1388.6567092732855,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.946,
-   "wert": 164.08
+   "kurs": 0.9475,
+   "wert": 164.43
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8685,
-   "wert": 212.66
+   "kurs": 0.8625,
+   "wert": 210.94
   },
   {
    "id": "p58d049a1",
@@ -1029,38 +1029,6 @@
    "wert": 62.64
   },
   {
-   "id": "p83cc6119",
-   "inst": {
-    "id": "pm:polymarket:7393476:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Iran full airspace closure by December 15, 2026?",
-    "schliesst": 1797397140.0,
-    "ref": {
-     "id": "7393476",
-     "token_ja": "60334728322755728651948753466407142412171531973247759248865420413821215288990",
-     "token_nein": "60730745928797065185120835367538680192781544605174726191127542798507314723678",
-     "tick": 0.001,
-     "condition": "0x59b9450bf0f4c029c4992f4ade12f5b2484264ba9ec9cd2407c63b04ced05106",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
-   },
-   "seite": "long",
-   "menge": 298.0,
-   "einstand": 0.560909865771812,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797088629.2047613,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 297.7
-  },
-  {
    "id": "p1cc607d1",
    "inst": {
     "id": "pm:polymarket:3128768:NEIN",
@@ -1121,7 +1089,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9944999999999999,
+   "kurs": 0.995,
    "wert": 166.99
   },
   {
@@ -1153,8 +1121,8 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.165,
-   "wert": 408.69
+   "kurs": 0.159,
+   "wert": 393.74
   },
   {
    "id": "p7824b8de",
@@ -1186,7 +1154,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.031,
-   "wert": 11.48
+   "wert": 11.88
   },
   {
    "id": "pab7cd2ec",
@@ -1217,8 +1185,8 @@
    "gebuehren": 0.65668,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.968,
-   "wert": 265.93
+   "kurs": 0.97,
+   "wert": 266.2
   },
   {
    "id": "p33ab2509",
@@ -1249,8 +1217,8 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.3265,
-   "wert": 257.75
+   "kurs": 0.3375,
+   "wert": 268.13
   },
   {
    "id": "pb8b2e317",
@@ -1349,11 +1317,11 @@
    "wert": 166.67
   }
  ],
- "realisiert": -2726.168,
+ "realisiert": -2595.31914,
  "gebuehren": 361.5059899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797474208.3408284,
+ "letzter_tick": 1797475108.886872,
  "kontrolle_bis": 1797433389.2035987
 }
