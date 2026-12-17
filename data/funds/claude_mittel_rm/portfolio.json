@@ -35,8 +35,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.; vorzeitig verkaufen, wenn NEIN-Preis auf ≥0.62 steigt (Gewinn mitnehmen) oder unter 0.38 fällt.",
    "entscheidung_id": "dbf84bba3",
    "invalidierung": "NVDA schließt wieder dauerhaft über Apple-Marktkap (NVDA >~210 bei AAPL ~343) oder starke NVDA-Zahlen mit Rally >8%; dann neu bewerten/verkaufen.",
-   "kurs": 0.9824999999999999,
-   "wert": 547.82
+   "kurs": 0.984,
+   "wert": 549.5
   },
   {
    "id": "pbb4d5e0c",
@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 715.345,
-   "wert": 2133.2
+   "kurs": 716.285,
+   "wert": 2136.0
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 46181.155,
-   "wert": 655.36
+   "kurs": 46130.365000000005,
+   "wert": 654.64
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 338.11,
-   "wert": 831.84
+   "kurs": 338.99,
+   "wert": 834.01
   },
   {
    "id": "p3b9e74b7",
@@ -254,8 +254,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d0a642430",
-   "kurs": 91.54,
-   "wert": 909.19
+   "kurs": 91.55,
+   "wert": 909.29
   },
   {
    "id": "p96f26326",
@@ -413,8 +413,8 @@
    "ausstiegsplan": "Bis zur Abrechnung (~8.1.2027) halten. Verkauf, wenn NEIN ≥0,95 oder die Invalidierung eintritt.",
    "entscheidung_id": "dd841b112",
    "invalidierung": "NVDA-Marktkap innerhalb von 10 % zu Apple (NVDA >~195 bei Apple ~358) oder Polymarket NVDA-JA >0,25",
-   "kurs": 0.969718572742511,
-   "wert": 38.79
+   "kurs": 0.9700003629603109,
+   "wert": 38.8
   },
   {
    "id": "pb493377a",
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1797528558.0769672,
+ "letzter_tick": 1797529457.7396905,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
