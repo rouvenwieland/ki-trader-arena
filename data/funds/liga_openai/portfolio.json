@@ -2,7 +2,7 @@
  "fonds_id": "liga_openai",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3389.270678210606,
+ "cash": 1121.2706782106065,
  "positionen": [
   {
    "id": "p781a4c7c",
@@ -48,6 +48,27 @@
    "entscheidung_id": "dca86bf0d",
    "kurs": 716.32,
    "wert": 4489.6
+  },
+  {
+   "id": "p3fae6f37",
+   "inst": {
+    "id": "stock:TSLA",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "TSLA"
+   },
+   "seite": "long",
+   "menge": 6.048784259699506,
+   "einstand": 374.95137909128704,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797534503.829275,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "stop_loss": 350,
+   "ausstiegsplan": "Stop Loss bei Bruch unter ca. 350 USD, Ziel erst mal moderat, technisches Momentum beobachten, Risiko ca. 7 % Verlust auf diese Position",
+   "entscheidung_id": "d0553c89a",
+   "invalidierung": "Kurs fällt deutlich unter 350 USD, Bruch Aufwärtstrend"
   }
  ],
  "realisiert": -7.708543743847258,
