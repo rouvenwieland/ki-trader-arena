@@ -284,15 +284,6 @@
     },
     "anteil": 0.08
    },
-   "stock:XLE": {
-    "inst": {
-     "id": "stock:XLE",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLE"
-    },
-    "anteil": 0.05
-   },
    "stock:IWM": {
     "inst": {
      "id": "stock:IWM",
@@ -319,11 +310,29 @@
      "symbol": "BTC-USD"
     },
     "anteil": 0.07
+   },
+   "stock:QQQ": {
+    "inst": {
+     "id": "stock:QQQ",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "QQQ"
+    },
+    "anteil": 0.06
+   },
+   "stock:XLE": {
+    "inst": {
+     "id": "stock:XLE",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "XLE"
+    },
+    "anteil": 0.05
    }
   },
   "schwelle_pp": 3.0,
-  "seit": 1797496138.5542035,
-  "entscheidung_id": "d559040d6"
+  "seit": 1797519669.5170686,
+  "entscheidung_id": "ddd6abdd9"
  },
  "auftraege": []
 }
