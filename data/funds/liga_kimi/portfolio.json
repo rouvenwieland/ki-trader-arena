@@ -2,7 +2,7 @@
  "fonds_id": "liga_kimi",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1612.0624409547513,
+ "cash": 2206.391944904805,
  "positionen": [
   {
    "id": "p0b5ac550",
@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d3af64508",
-   "kurs": 336.32,
-   "wert": 990.94
+   "kurs": 336.41,
+   "wert": 991.2
   },
   {
    "id": "p3e4bc435",
@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 713.555,
-   "wert": 2691.38
+   "kurs": 714.43,
+   "wert": 2694.68
   },
   {
    "id": "pb315f18b",
@@ -55,17 +55,17 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.05197586477896693,
+   "menge": 0.0388500971325145,
    "einstand": 57784.5214275383,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793820796.9785986,
-   "gebuehren": 18.020402832210294,
+   "gebuehren": 13.469605621294377,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 45491.104999999996,
-   "wert": 2364.44
+   "kurs": 45563.825,
+   "wert": 1770.04
   },
   {
    "id": "p5a2259b8",
@@ -125,8 +125,8 @@
    "ausstiegsplan": "Verkauf bei Wertverdopplung (BTC ~67–68k) oder Halten bis 25.12. Halbierung der Position, wenn BTC über 80k zurückkehrt (Theta-Bremse).",
    "entscheidung_id": "d0fe400cd",
    "invalidierung": "BTC schließt 3 Tage in Folge über 80k mit fallender realisierter Vola (Abwärtstrend gebrochen).",
-   "kurs": 26557.371885999997,
-   "wert": 6606.37
+   "kurs": null,
+   "wert": 643.08
   },
   {
    "id": "p5a6a2ac6",
@@ -146,16 +146,16 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d3af64508",
-   "kurs": 80.805,
-   "wert": 519.63
+   "kurs": 80.795,
+   "wert": 519.56
   }
  ],
- "realisiert": -1133.2431904291232,
- "gebuehren": 99.00979517026299,
+ "realisiert": -1297.3798882983888,
+ "gebuehren": 102.59729720617881,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797524058.4446273,
+ "letzter_tick": 1797524958.12124,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
