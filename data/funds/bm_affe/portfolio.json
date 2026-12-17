@@ -2,33 +2,71 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 6006.860700879365,
+ "cash": 2765.55011048055,
  "positionen": [
   {
-   "id": "pa76e4104",
+   "id": "p4e2abfe2",
    "inst": {
-    "id": "spot:LINK-USD",
+    "id": "spot:ADA-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "LINK-USD"
+    "symbol": "ADA-USD"
    },
    "seite": "long",
-   "menge": 198.08038737272096,
-   "einstand": 6.890377800000001,
+   "menge": 8821.479077235485,
+   "einstand": 0.1205521500797693,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797379693.7275856,
-   "gebuehren": 8.189092222610384,
+   "eroeffnet": 1797466107.8249698,
+   "gebuehren": 6.380689617866622,
    "funding": 0.0,
-   "kurs": 6.9445,
-   "wert": 1375.47
+   "kurs": 0.12051999999999999,
+   "wert": 1062.99
+  },
+  {
+   "id": "p9230b6c0",
+   "inst": {
+    "id": "spot:DOGE-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "DOGE-USD"
+   },
+   "seite": "long",
+   "menge": 45850.95220340663,
+   "einstand": 0.044018802,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797466107.8249698,
+   "gebuehren": 12.109823919319322,
+   "funding": 0.0,
+   "kurs": 0.043995,
+   "wert": 2016.52
+  },
+  {
+   "id": "pdd1caba3",
+   "inst": {
+    "id": "spot:AVAX-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "AVAX-USD"
+   },
+   "seite": "long",
+   "menge": 263.4188736690271,
+   "einstand": 5.6936175821316946,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797466107.8249698,
+   "gebuehren": 8.998837983523803,
+   "funding": 0.0,
+   "kurs": 5.692,
+   "wert": 1498.85
   }
  ],
- "realisiert": -2770.162528046688,
- "gebuehren": 2067.363763841641,
+ "realisiert": -2767.273883908233,
+ "gebuehren": 2103.109075208871,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797465208.239336,
- "letzter_tag": "2026-12-16"
+ "letzter_tick": 1797466107.8249698,
+ "letzter_tag": "2026-12-17"
 }
