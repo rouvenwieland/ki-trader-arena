@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 715.247,
-   "wert": 1855.27
+   "kurs": 715.345,
+   "wert": 1855.52
   },
   {
    "id": "p5fe9ac51",
@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 662.825,
-   "wert": 1056.73
+   "kurs": 662.96,
+   "wert": 1056.94
   },
   {
    "id": "p5106387a",
@@ -64,8 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 337.685,
-   "wert": 1004.28
+   "kurs": 338.11,
+   "wert": 1005.54
   },
   {
    "id": "p72af4e36",
@@ -85,8 +85,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.835,
-   "wert": 1100.46
+   "kurs": 95.825,
+   "wert": 1100.35
   },
   {
    "id": "p3e7ff11c",
@@ -106,8 +106,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 46070.225000000006,
-   "wert": 1302.21
+   "kurs": 46181.155,
+   "wert": 1305.34
   },
   {
    "id": "pe3015b77",
@@ -127,8 +127,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1496.1950000000002,
-   "wert": 339.57
+   "kurs": 1496.455,
+   "wert": 339.62
   },
   {
    "id": "p1ad6082a",
@@ -194,8 +194,8 @@
    "ausstiegsplan": "Gewinn mitnehmen bei NEIN-Bid ≥0.78 (=P). Nach NVDA-Earnings neu rechnen. Sonst halten bis 31.12.",
    "entscheidung_id": "d1fa25bbb",
    "invalidierung": "NVDA-Marktkapitalisierung innerhalb 5 % von Apple (z. B. NVDA ≥200 bei AAPL ~349) nach den Earnings, oder NVDA-JA ≥0.45.",
-   "kurs": 0.983,
-   "wert": 419.87
+   "kurs": 0.9824999999999999,
+   "wert": 419.44
   },
   {
    "id": "pac09f469",
@@ -259,7 +259,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797527657.702367,
+ "letzter_tick": 1797528558.0769672,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
