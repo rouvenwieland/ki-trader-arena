@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 715.87,
-   "wert": 1856.88
+   "kurs": 715.247,
+   "wert": 1855.27
   },
   {
    "id": "p5fe9ac51",
@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 663.389,
-   "wert": 1057.62
+   "kurs": 662.825,
+   "wert": 1056.73
   },
   {
    "id": "p5106387a",
@@ -64,8 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 336.92,
-   "wert": 1002.0
+   "kurs": 337.685,
+   "wert": 1004.28
   },
   {
    "id": "p72af4e36",
@@ -85,8 +85,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.84,
-   "wert": 1100.52
+   "kurs": 95.835,
+   "wert": 1100.46
   },
   {
    "id": "p3e7ff11c",
@@ -106,8 +106,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 45713.884999999995,
-   "wert": 1292.14
+   "kurs": 46070.225000000006,
+   "wert": 1302.21
   },
   {
    "id": "pe3015b77",
@@ -127,8 +127,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1479.26,
-   "wert": 335.72
+   "kurs": 1496.1950000000002,
+   "wert": 339.57
   },
   {
    "id": "p1ad6082a",
@@ -194,7 +194,7 @@
    "ausstiegsplan": "Gewinn mitnehmen bei NEIN-Bid ≥0.78 (=P). Nach NVDA-Earnings neu rechnen. Sonst halten bis 31.12.",
    "entscheidung_id": "d1fa25bbb",
    "invalidierung": "NVDA-Marktkapitalisierung innerhalb 5 % von Apple (z. B. NVDA ≥200 bei AAPL ~349) nach den Earnings, oder NVDA-JA ≥0.45.",
-   "kurs": 0.984,
+   "kurs": 0.983,
    "wert": 419.87
   },
   {
@@ -259,7 +259,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797526757.7811866,
+ "letzter_tick": 1797527657.702367,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
