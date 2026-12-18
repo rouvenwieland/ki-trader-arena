@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 726.95,
-   "wert": 2167.81
+   "kurs": 726.205,
+   "wert": 2165.58
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 45599.215,
-   "wert": 647.11
+   "kurs": 45622.435,
+   "wert": 647.44
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 334.82,
-   "wert": 823.75
+   "kurs": 334.65,
+   "wert": 823.33
   },
   {
    "id": "p3b9e74b7",
@@ -199,8 +199,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.0545,
-   "wert": 10.6
+   "kurs": 0.048,
+   "wert": 9.2
   },
   {
    "id": "p6edb4531",
@@ -233,8 +233,8 @@
    "ausstiegsplan": "Halten bis Wahl April 2027; teilweise verkaufen wenn NEIN ≥0.72 oder Le Pen-Preis ≤0.30; neu bewerten bei Umfragen Stichwahl Le Pen vs. Philippe/Mitte >55 % für RN.",
    "entscheidung_id": "dc6f84fd5",
    "invalidierung": "Seriöse Stichwahl-Umfragen (Ifop, Elabe) zeigen RN-Kandidat dauerhaft ≥54 % gegen jeden Gegner, oder Preis Le Pen JA ≥0.55.",
-   "kurs": 0.5425,
-   "wert": 171.27
+   "kurs": 0.5415000000000001,
+   "wert": 170.96
   },
   {
    "id": "p8b2743ca",
@@ -254,8 +254,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d0a642430",
-   "kurs": 91.575,
-   "wert": 909.54
+   "kurs": 91.58,
+   "wert": 909.59
   },
   {
    "id": "p96f26326",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.9915,
-   "wert": 487.57
+   "kurs": 0.9944999999999999,
+   "wert": 489.05
   },
   {
    "id": "p2567180c",
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1797624668.4532874,
+ "letzter_tick": 1797625537.506909,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
