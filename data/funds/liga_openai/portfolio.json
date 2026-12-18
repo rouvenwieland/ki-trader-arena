@@ -2,32 +2,8 @@
  "fonds_id": "liga_openai",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1121.2706782106065,
+ "cash": 1169.8994499378505,
  "positionen": [
-  {
-   "id": "p781a4c7c",
-   "inst": {
-    "id": "stock:QQQ",
-    "art": "stock",
-    "venue": "yahoo",
-    "symbol": "QQQ"
-   },
-   "seite": "long",
-   "menge": 5.2155530800891565,
-   "einstand": 639.444411754347,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797261305.2464204,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "stop_loss": 623.7,
-   "take_profit": 670,
-   "ausstiegsplan": "Stop Loss bei Bruch des Aufwärtstrends unter 624 USD; Take Profit bei 670 USD; Risiko ca. 5 % Verlust; Rebalancing-Regel.",
-   "entscheidung_id": "dcb2cca41",
-   "invalidierung": "QQQ fällt dauerhaft unter 620 USD.",
-   "kurs": 668.5,
-   "wert": 3486.19
-  },
   {
    "id": "pc1379564",
    "inst": {
@@ -46,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dca86bf0d",
-   "kurs": 720.67,
-   "wert": 4516.86
+   "kurs": 721.985,
+   "wert": 4525.1
   },
   {
    "id": "p3fae6f37",
@@ -69,16 +45,37 @@
    "ausstiegsplan": "Stop Loss bei Bruch unter ca. 350 USD, Ziel erst mal moderat, technisches Momentum beobachten, Risiko ca. 7 % Verlust auf diese Position",
    "entscheidung_id": "d0553c89a",
    "invalidierung": "Kurs fällt deutlich unter 350 USD, Bruch Aufwärtstrend",
-   "kurs": 387.88,
-   "wert": 2345.86
+   "kurs": 386.63,
+   "wert": 2338.3
+  },
+  {
+   "id": "p31d31f3f",
+   "inst": {
+    "id": "stock:QQQ",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "QQQ"
+   },
+   "seite": "long",
+   "menge": 5.14068701523689,
+   "einstand": 669.7248526885609,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797608323.7286692,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Rebalancing-Regel",
+   "entscheidung_id": "d53561c25",
+   "kurs": 669.58,
+   "wert": 3441.7
   }
  ],
- "realisiert": -7.708543743847258,
+ "realisiert": 148.70981070973676,
  "gebuehren": 0.0,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797607424.2863147,
+ "letzter_tick": 1797608323.7286692,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
