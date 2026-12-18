@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 45332.405,
-   "wert": 643.32
+   "kurs": 45271.935,
+   "wert": 642.46
   },
   {
    "id": "p994b6370",
@@ -199,8 +199,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.0375,
-   "wert": 7.4
+   "kurs": 0.037,
+   "wert": 7.2
   },
   {
    "id": "p6edb4531",
@@ -289,8 +289,8 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.988,
-   "wert": 485.6
+   "kurs": 0.987,
+   "wert": 485.11
   },
   {
    "id": "p2567180c",
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1797557599.2921302,
+ "letzter_tick": 1797558499.1835458,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
