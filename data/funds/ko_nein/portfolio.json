@@ -353,7 +353,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.07500000000000001,
+   "kurs": 0.08,
    "wert": 25.97
   },
   {
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9764999999999999,
-   "wert": 169.3
+   "kurs": 0.977,
+   "wert": 169.48
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.945,
-   "wert": 231.03
+   "kurs": 0.9435,
+   "wert": 230.79
   },
   {
    "id": "p58d049a1",
@@ -833,8 +833,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9424999999999999,
-   "wert": 268.19
+   "kurs": 0.9435,
+   "wert": 268.47
   },
   {
    "id": "p59ee68b2",
@@ -1057,8 +1057,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9955,
-   "wert": 167.16
+   "kurs": 0.9964999999999999,
+   "wert": 167.33
   },
   {
    "id": "p27ecaad7",
@@ -1185,8 +1185,8 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.6375,
-   "wert": 505.13
+   "kurs": 0.6225,
+   "wert": 492.37
   },
   {
    "id": "pb8b2e317",
@@ -1217,8 +1217,8 @@
    "gebuehren": 0.35005,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.945,
-   "wert": 198.34
+   "kurs": 0.935,
+   "wert": 196.23
   },
   {
    "id": "p7854369a",
@@ -1281,7 +1281,7 @@
    "gebuehren": 0.09983,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.959,
+   "kurs": 0.9595,
    "wert": 169.39
   }
  ],
@@ -1290,6 +1290,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797717336.2493846,
+ "letzter_tick": 1797718235.4546182,
  "kontrolle_bis": 1797707573.653575
 }
