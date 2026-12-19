@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9755,
-   "wert": 169.3
+   "kurs": 0.9775,
+   "wert": 169.82
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9175,
-   "wert": 224.67
+   "kurs": 0.9205000000000001,
+   "wert": 225.4
   },
   {
    "id": "p58d049a1",
@@ -865,7 +865,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.18,
+   "kurs": 0.175,
    "wert": 69.19
   },
   {
@@ -961,8 +961,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.034,
-   "wert": 56.88
+   "kurs": 0.0335,
+   "wert": 54.98
   },
   {
    "id": "p37925167",
@@ -993,8 +993,8 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.2985,
-   "wert": 51.85
+   "kurs": 0.291,
+   "wert": 49.42
   },
   {
    "id": "p1cc607d1",
@@ -1089,7 +1089,7 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.14,
+   "kurs": 0.1395,
    "wert": 341.4
   },
   {
@@ -1121,7 +1121,7 @@
    "gebuehren": 0.96462,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.010499999999999999,
+   "kurs": 0.01,
    "wert": 3.17
   },
   {
@@ -1185,8 +1185,8 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.4575,
-   "wert": 364.69
+   "kurs": 0.5115000000000001,
+   "wert": 406.98
   },
   {
    "id": "pb8b2e317",
@@ -1217,40 +1217,8 @@
    "gebuehren": 0.35005,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.915,
-   "wert": 192.01
-  },
-  {
-   "id": "p364e3d7c",
-   "inst": {
-    "id": "pm:polymarket:4412298:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "4412298",
-     "token_ja": "55016587865309903852389968289633294208829964926943380554880112548796654808601",
-     "token_nein": "52292082506515870869353191917356784977286987579312657456673105452593585443756",
-     "tick": 0.001,
-     "condition": "0x66827dbcfea1b78556b234313f9b8dea19ef6ecaf45b82541dd90d624b3d122e",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt"
-   },
-   "seite": "long",
-   "menge": 601.0,
-   "einstand": 0.26828119800332784,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797355271.7710385,
-   "gebuehren": 5.89901,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 161.24
+   "kurs": 0.925,
+   "wert": 194.12
   },
   {
    "id": "p7854369a",
@@ -1317,11 +1285,11 @@
    "wert": 168.15
   }
  ],
- "realisiert": -2875.57954,
+ "realisiert": -3036.8165400000003,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797640050.8313978,
- "kontrolle_bis": 1797620417.2664254
+ "letzter_tick": 1797640950.3080628,
+ "kontrolle_bis": 1797640145.4434593
 }
