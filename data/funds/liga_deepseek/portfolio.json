@@ -310,7 +310,7 @@
      "venue": "yahoo",
      "symbol": "GLD"
     },
-    "anteil": 0.05
+    "anteil": 0.04
    },
    "spot:BTC-USD": {
     "inst": {
@@ -319,11 +319,20 @@
      "venue": "coinbase",
      "symbol": "BTC-USD"
     },
-    "anteil": 0.07
+    "anteil": 0.09
+   },
+   "spot:ETH-USD": {
+    "inst": {
+     "id": "spot:ETH-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "ETH-USD"
+    },
+    "anteil": 0.05
    }
   },
   "schwelle_pp": 3.0,
-  "seit": 1797620417.2664254,
-  "entscheidung_id": "db2da5a3f"
+  "seit": 1797700419.9180717,
+  "entscheidung_id": "d9f5da1b2"
  }
 }
