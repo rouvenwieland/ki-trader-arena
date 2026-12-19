@@ -2,33 +2,71 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 5516.730200302378,
+ "cash": 4106.948360328324,
  "positionen": [
   {
-   "id": "pc6c73aa3",
+   "id": "p630e7f3f",
    "inst": {
-    "id": "spot:ADA-USD",
+    "id": "spot:ETH-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "ADA-USD"
+    "symbol": "ETH-USD"
    },
    "seite": "long",
-   "menge": 15632.40195645796,
-   "einstand": 0.12741447371869694,
+   "menge": 0.6009096326441931,
+   "einstand": 1523.0596039921777,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797552197.8602002,
-   "gebuehren": 11.950765609447316,
+   "eroeffnet": 1797639151.1537197,
+   "gebuehren": 5.491327122780898,
    "funding": 0.0,
-   "kurs": 0.13107000000000002,
-   "wert": 2048.63
+   "kurs": 1522.7350000000001,
+   "wert": 914.99
+  },
+  {
+   "id": "p65c64959",
+   "inst": {
+    "id": "spot:LINK-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "LINK-USD"
+   },
+   "seite": "long",
+   "menge": 170.09273705100736,
+   "einstand": 7.8725742,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797639151.1537197,
+   "gebuehren": 8.034406159890867,
+   "funding": 0.0,
+   "kurs": 7.8705,
+   "wert": 1338.63
+  },
+  {
+   "id": "p20e2f756",
+   "inst": {
+    "id": "spot:SOL-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "SOL-USD"
+   },
+   "seite": "long",
+   "menge": 20.310227346124755,
+   "einstand": 58.08161400000001,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1797639151.1537197,
+   "gebuehren": 7.077904709819175,
+   "funding": 0.0,
+   "kurs": 58.065,
+   "wert": 1179.21
   }
  ],
- "realisiert": -2593.907347020696,
- "gebuehren": 2143.761602128213,
+ "realisiert": -2540.9401518283207,
+ "gebuehren": 2176.707864648472,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797638251.816672,
- "letzter_tag": "2026-12-18"
+ "letzter_tick": 1797639151.1537197,
+ "letzter_tag": "2026-12-19"
 }
