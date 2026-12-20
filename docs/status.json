@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797734640.5618677,
+ "stand": 1797734953.2131348,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797734828.4023407,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7819998:NEIN",
+   "aktion": "kaufen",
+   "zuversicht": 0.78
+  },
+  {
+   "ts": 1797734825.825661,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7819998:NEIN",
+   "aktion": "kaufen",
+   "zuversicht": 0.78
+  },
+  {
    "ts": 1797534503.8290389,
    "fonds": "OpenAI",
    "instrument": "stock:TSLA",
@@ -1258,20 +1272,6 @@
    "instrument": "stock:NVDA",
    "aktion": "kaufen",
    "zuversicht": 0.7
-  },
-  {
-   "ts": 1797261437.4205155,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7704666:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.62
-  },
-  {
-   "ts": 1797261305.1696649,
-   "fonds": "OpenAI",
-   "instrument": "stock:QQQ",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
   }
  ],
  "ereignisse": [
