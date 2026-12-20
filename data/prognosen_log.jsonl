@@ -2680,3 +2680,12 @@
 {"ts": 1797760920, "iid": "spot:BTC-USD", "modell": "kronos", "h": 24, "letzter": 46496.52, "median": 46472.890625, "p10": null, "p90": null}
 {"ts": 1797760920, "iid": "spot:ETH-USD", "modell": "kronos", "h": 24, "letzter": 1549.61, "median": 1454.326416015625, "p10": null, "p90": null}
 {"ts": 1797760920, "iid": "spot:SOL-USD", "modell": "kronos", "h": 24, "letzter": 59.67, "median": 58.73701858520508, "p10": null, "p90": null}
+{"ts": 1797771006, "iid": "spot:BTC-USD", "modell": "garch", "h": 24, "letzter": 46476.8, "median": 46476.8, "p10": 44926.655842735956, "p90": 48080.43015267647}
+{"ts": 1797771006, "iid": "spot:ETH-USD", "modell": "garch", "h": 24, "letzter": 1553.2, "median": 1553.2, "p10": 1482.9949995676639, "p90": 1626.728505964817}
+{"ts": 1797771006, "iid": "spot:SOL-USD", "modell": "garch", "h": 24, "letzter": 59.94, "median": 59.94, "p10": 57.7238354070931, "p90": 62.24124877811768}
+{"ts": 1797771006, "iid": "spot:BTC-USD", "modell": "timesfm", "h": 24, "letzter": 46476.80078125, "median": 47350.4140625, "p10": 45965.0859375, "p90": 48709.9609375}
+{"ts": 1797771006, "iid": "spot:ETH-USD", "modell": "timesfm", "h": 24, "letzter": 1553.199951171875, "median": 1552.176025390625, "p10": 1497.855224609375, "p90": 1589.25634765625}
+{"ts": 1797771006, "iid": "spot:SOL-USD", "modell": "timesfm", "h": 24, "letzter": 59.939998626708984, "median": 60.124229431152344, "p10": 57.84021759033203, "p90": 62.48792266845703}
+{"ts": 1797771006, "iid": "spot:BTC-USD", "modell": "kronos", "h": 24, "letzter": 46476.8, "median": 45744.8203125, "p10": null, "p90": null}
+{"ts": 1797771006, "iid": "spot:ETH-USD", "modell": "kronos", "h": 24, "letzter": 1553.2, "median": 1482.936279296875, "p10": null, "p90": null}
+{"ts": 1797771006, "iid": "spot:SOL-USD", "modell": "kronos", "h": 24, "letzter": 59.94, "median": 58.301788330078125, "p10": null, "p90": null}
