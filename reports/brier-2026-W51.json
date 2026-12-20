@@ -1,0 +1,128 @@
+[
+ {
+  "fonds": "schwarm_liga",
+  "name": "Schwarm (nur Liga)",
+  "n": 3,
+  "offen": 1,
+  "brier": 0.026325873333333336,
+  "brier_markt": 0.01881966666666667,
+  "skill_gegen_markt": -0.3988490763208701
+ },
+ {
+  "fonds": "liga_gemini",
+  "name": "Gemini Flash",
+  "n": 9,
+  "offen": 15,
+  "brier": 0.04161111111111111,
+  "brier_markt": 0.03605327777777778,
+  "skill_gegen_markt": -0.15415611772084215
+ },
+ {
+  "fonds": "claude_mittel_rm",
+  "name": "Claude Mittel+RM (A/B)",
+  "n": 23,
+  "offen": 102,
+  "brier": 0.11534891304347826,
+  "brier_markt": 0.11046455829696154,
+  "skill_gegen_markt": -0.044216487367705115
+ },
+ {
+  "fonds": "schwarm_alle",
+  "name": "Schwarm (alle KI)",
+  "n": 27,
+  "offen": 14,
+  "brier": 0.13200521555555556,
+  "brier_markt": 0.12740131481481481,
+  "skill_gegen_markt": -0.036136995504581604
+ },
+ {
+  "fonds": "claude_aggressiv",
+  "name": "Claude Aggressiv",
+  "n": 30,
+  "offen": 116,
+  "brier": 0.13314166666666666,
+  "brier_markt": 0.14758536666666666,
+  "skill_gegen_markt": 0.0978667487585152
+ },
+ {
+  "fonds": "liga_kimi",
+  "name": "Kimi (Moonshot)",
+  "n": 12,
+  "offen": 35,
+  "brier": 0.14018333333333335,
+  "brier_markt": 0.133352875,
+  "skill_gegen_markt": -0.05122093043238363
+ },
+ {
+  "fonds": "liga_deepseek",
+  "name": "DeepSeek",
+  "n": 30,
+  "offen": 199,
+  "brier": 0.14978083333333334,
+  "brier_markt": 0.13678643103448276,
+  "skill_gegen_markt": -0.026247436067274643
+ },
+ {
+  "fonds": "schwarm_claude",
+  "name": "Schwarm (nur Claude)",
+  "n": 15,
+  "offen": 1,
+  "brier": 0.16226004266666666,
+  "brier_markt": 0.16197946666666668,
+  "skill_gegen_markt": -0.0017321701680705903
+ },
+ {
+  "fonds": "ko_markt",
+  "name": "Kontrolle: Markt-Kopierer",
+  "n": 134,
+  "offen": 397,
+  "brier": 0.16501222467267984,
+  "brier_markt": 0.16501222467267984,
+  "skill_gegen_markt": 0.0
+ },
+ {
+  "fonds": "claude_mittel",
+  "name": "Claude Mittel",
+  "n": 38,
+  "offen": 102,
+  "brier": 0.17629473684210528,
+  "brier_markt": 0.15684120466258333,
+  "skill_gegen_markt": -0.12403329993143597
+ },
+ {
+  "fonds": "claude_vorsichtig",
+  "name": "Claude Vorsichtig",
+  "n": 132,
+  "offen": 15,
+  "brier": 0.1845217803030303,
+  "brier_markt": 0.16453424853812765,
+  "skill_gegen_markt": -0.12734562840260444
+ },
+ {
+  "fonds": "ko_wetter",
+  "name": "Regelfonds: Wetter-Ensemble",
+  "n": 21,
+  "offen": 1887,
+  "brier": 0.28746066666666664,
+  "brier_markt": 0.22362261904761901,
+  "skill_gegen_markt": -0.28547222946822615
+ },
+ {
+  "fonds": "ko_nein",
+  "name": "Kontrolle: Immer NEIN",
+  "n": 134,
+  "offen": 397,
+  "brier": 0.47761194029850745,
+  "brier_markt": 0.16501222467267984,
+  "skill_gegen_markt": -1.894403376755292
+ },
+ {
+  "fonds": "liga_openai",
+  "name": "OpenAI",
+  "n": 0,
+  "offen": 43,
+  "brier": null,
+  "brier_markt": null,
+  "skill_gegen_markt": null
+ }
+]
