@@ -367,3 +367,4 @@
 {"ok": false, "grund": "Mindest-Cash 5 % würde unterschritten", "rebalancing": true}
 {"ok": false, "grund": "Mindest-Cash 5 % würde unterschritten", "rebalancing": true}
 {"ok": false, "grund": "Mindest-Cash 5 % würde unterschritten", "rebalancing": true}
+{"ok": true, "ts": 1797753572.4475646, "aktion": "teilweise_geschlossen", "fonds_id": "liga_kimi", "position_id": "pb315f18b", "inst_id": "spot:BTC-USD", "seite": "long", "menge": 0.01794692183506344, "preis": 46512.13145522596, "einstand": 54369.52020018598, "gebuehr": 5.008497525654815, "brutto_pnl": -141.01594163350467, "netto_pnl": -151.87903233461532, "grund": "Rebalancing-Regel", "tiefe_stufen": 3, "kategorie": "spot:krypto", "eroeffnet": 1793820796.9785986, "rebalancing": true}
