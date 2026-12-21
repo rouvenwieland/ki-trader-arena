@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d3af64508",
-   "kurs": 332.29,
-   "wert": 979.07
+   "kurs": 332.495,
+   "wert": 979.67
   },
   {
    "id": "p3e4bc435",
@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 732.89,
-   "wert": 2764.31
+   "kurs": 732.31,
+   "wert": 2762.12
   },
   {
    "id": "pb315f18b",
@@ -64,8 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 45078.445,
-   "wert": 2534.11
+   "kurs": 45130.354999999996,
+   "wert": 2537.03
   },
   {
    "id": "p5a2259b8",
@@ -125,8 +125,8 @@
    "ausstiegsplan": "Verkauf bei Wertverdopplung (BTC ~67–68k) oder Halten bis 25.12. Halbierung der Position, wenn BTC über 80k zurückkehrt (Theta-Bremse).",
    "entscheidung_id": "d0fe400cd",
    "invalidierung": "BTC schließt 3 Tage in Folge über 80k mit fallender realisierter Vola (Abwärtstrend gebrochen).",
-   "kurs": 26893.506948000002,
-   "wert": 6696.32
+   "kurs": 26847.325386,
+   "wert": 6684.75
   },
   {
    "id": "p5a6a2ac6",
@@ -146,8 +146,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d3af64508",
-   "kurs": 79.875,
-   "wert": 513.65
+   "kurs": 79.895,
+   "wert": 513.78
   }
  ],
  "realisiert": -1443.4043274575483,
@@ -155,7 +155,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797868595.8498554,
+ "letzter_tick": 1797869495.5188656,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
