@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797865994.9494007,
+ "stand": 1797866483.075066,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -680,8 +680,8 @@
    "rendite_pct": -4.88,
    "equity_eur": 9935.37,
    "max_drawdown_pct": -7.18,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.945,
    "rendite_ki_pct": [
@@ -857,8 +857,8 @@
    "rendite_pct": -11.33,
    "equity_eur": 9261.2,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.962,
    "rendite_ki_pct": [
@@ -1218,6 +1218,13 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797866137.5449436,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:1343219:NEIN",
+   "aktion": "kaufen",
+   "zuversicht": 0.85
+  },
+  {
    "ts": 1797734828.4023407,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7819998:NEIN",
@@ -1261,13 +1268,6 @@
   },
   {
    "ts": 1797361851.2283154,
-   "fonds": "OpenAI",
-   "instrument": "stock:NVDA",
-   "aktion": "kaufen",
-   "zuversicht": 0.7
-  },
-  {
-   "ts": 1797361846.3778558,
    "fonds": "OpenAI",
    "instrument": "stock:NVDA",
    "aktion": "kaufen",
