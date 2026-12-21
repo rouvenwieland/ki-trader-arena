@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dca86bf0d",
-   "kurs": 729.69,
-   "wert": 4573.41
+   "kurs": 730.52,
+   "wert": 4578.61
   },
   {
    "id": "p3fae6f37",
@@ -45,8 +45,8 @@
    "ausstiegsplan": "Stop Loss bei Bruch unter ca. 350 USD, Ziel erst mal moderat, technisches Momentum beobachten, Risiko ca. 7 % Verlust auf diese Position",
    "entscheidung_id": "d0553c89a",
    "invalidierung": "Kurs fällt deutlich unter 350 USD, Bruch Aufwärtstrend",
-   "kurs": 397.759,
-   "wert": 2405.63
+   "kurs": 398.421,
+   "wert": 2409.64
   },
   {
    "id": "p31d31f3f",
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d53561c25",
-   "kurs": 674.64,
-   "wert": 3467.72
+   "kurs": 674.32,
+   "wert": 3466.08
   },
   {
    "id": "p64a99018",
@@ -99,7 +99,9 @@
    "funding": 0.0,
    "ausstiegsplan": "Sofortiger Verkauf, wenn Bitcoin unter 20.000 USD fällt; ansonsten Halt bis Ende 2026; Stop-Loss durch Marktfolge.",
    "entscheidung_id": "df759c82e",
-   "invalidierung": "Bitcoin fällt deutlich unter 20.000 USD bis Jahresende"
+   "invalidierung": "Bitcoin fällt deutlich unter 20.000 USD bis Jahresende",
+   "kurs": 0.9955,
+   "wert": 99.5
   }
  ],
  "realisiert": 148.70981070973676,
@@ -107,7 +109,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797865895.994241,
+ "letzter_tick": 1797866795.958583,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
