@@ -2,10 +2,10 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2447.2912427362944,
+ "cash": 4336.39508040979,
  "positionen": [
   {
-   "id": "p9d97d367",
+   "id": "p88a2dc76",
    "inst": {
     "id": "spot:BTC-USD",
     "art": "spot",
@@ -13,60 +13,41 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.04630042192476154,
-   "einstand": 46919.51178873516,
+   "menge": 0.027827475875647073,
+   "einstand": 46398.997944,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797725435.9479086,
-   "gebuehren": 13.034359153933565,
+   "eroeffnet": 1797811525.3368173,
+   "gebuehren": 7.74700197564515,
    "funding": 0.0,
-   "kurs": 46355.744999999995,
-   "wert": 2146.29
+   "kurs": 46389.715,
+   "wert": 1290.91
   },
   {
-   "id": "p76d03cde",
+   "id": "p64b6cb32",
    "inst": {
-    "id": "spot:ETH-USD",
+    "id": "spot:ADA-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "ETH-USD"
+    "symbol": "ADA-USD"
    },
    "seite": "long",
-   "menge": 1.2403499227097643,
-   "einstand": 1559.1449352891755,
+   "menge": 13623.38629532705,
+   "einstand": 0.132271960192362,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797725435.9479086,
-   "gebuehren": 11.603311799875497,
+   "eroeffnet": 1797811525.3368173,
+   "gebuehren": 10.81195205844402,
    "funding": 0.0,
-   "kurs": 1539.105,
-   "wert": 1908.95
-  },
-  {
-   "id": "pee30125b",
-   "inst": {
-    "id": "spot:DOGE-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "DOGE-USD"
-   },
-   "seite": "long",
-   "menge": 19956.51639807662,
-   "einstand": 0.05004499911037186,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797725435.9479086,
-   "gebuehren": 5.992343072327195,
-   "funding": 0.0,
-   "kurs": 0.048780000000000004,
-   "wert": 973.28
+   "kurs": 0.132245,
+   "wert": 1801.28
   }
  ],
- "realisiert": -2498.9045831199956,
- "gebuehren": 2228.319620530484,
+ "realisiert": -2603.0851234202582,
+ "gebuehren": 2277.0646216313085,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797810624.8852224,
- "letzter_tag": "2026-12-20"
+ "letzter_tick": 1797811525.3368173,
+ "letzter_tag": "2026-12-21"
 }
