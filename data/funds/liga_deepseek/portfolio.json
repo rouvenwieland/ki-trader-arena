@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 44801.595,
-   "wert": 671.14,
+   "kurs": 44784.744999999995,
+   "wert": 670.89,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d33c0c3fc",
-   "kurs": 730.54,
-   "wert": 2636.13,
+   "kurs": 730.33,
+   "wert": 2635.37,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 60.625,
-   "wert": 579.21
+   "kurs": 60.585,
+   "wert": 578.83
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dda218855",
-   "kurs": 54.905,
-   "wert": 820.91
+   "kurs": 54.87,
+   "wert": 820.38
   },
   {
    "id": "p2b691401",
@@ -108,8 +108,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 95.35,
-   "wert": 1542.92
+   "kurs": 95.366,
+   "wert": 1543.17
   },
   {
    "id": "pa6e34ca3",
@@ -129,8 +129,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 267.36,
-   "wert": 699.16
+   "kurs": 267.25,
+   "wert": 698.87
   },
   {
    "id": "p3c4bcade",
@@ -150,8 +150,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 331.485,
-   "wert": 395.44
+   "kurs": 331.595,
+   "wert": 395.57
   },
   {
    "id": "p085ecc7c",
@@ -184,8 +184,8 @@
    "ausstiegsplan": "Teilverkauf bei JA-Bid >=0,45; Rest bis Abrechnung 31.12. halten, wenn BTC unter 45.000 bleibt.",
    "entscheidung_id": "d52350650",
    "invalidierung": "BTC-Tagesschluss über 52.000 innerhalb der nächsten 5 Tage, oder DVOL <55 bei gleichzeitig realisierter 20d-Vola <60 — dann ist die 16%-Fallstrecke in der Restzeit statistisch nicht mehr plausibel.",
-   "kurs": 0.3175,
-   "wert": 301.15
+   "kurs": 0.3205,
+   "wert": 304.0
   },
   {
    "id": "p7efe8c41",
@@ -245,8 +245,8 @@
    "ausstiegsplan": "Halten bis 15.01.2027; Verkauf bei Prämie +50% (150 USD/Kontrakt) oder ETH unter 1.300; Notverkauf wenn Prämie unter 55 USD (Theta-Frass).",
    "entscheidung_id": "d738e285e",
    "invalidierung": "ETH-Tagesschluss über 1.650 (über SMA20 1539 und EMA26 1600) → Aufwärtstrend, These tot.",
-   "kurs": 96.700304,
-   "wert": 383.26
+   "kurs": 95.33164500000001,
+   "wert": 378.37
   }
  ],
  "realisiert": -228.82185436929618,
@@ -254,7 +254,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1797879503.179822,
+ "letzter_tick": 1797880403.050453,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
