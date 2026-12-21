@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 45927.395000000004,
-   "wert": 651.76
+   "kurs": 45807.725000000006,
+   "wert": 650.06
   },
   {
    "id": "p994b6370",
@@ -199,8 +199,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.043,
-   "wert": 8.2
+   "kurs": 0.03949999999999999,
+   "wert": 7.2
   },
   {
    "id": "p6edb4531",
@@ -233,8 +233,8 @@
    "ausstiegsplan": "Halten bis Wahl April 2027; teilweise verkaufen wenn NEIN ≥0.72 oder Le Pen-Preis ≤0.30; neu bewerten bei Umfragen Stichwahl Le Pen vs. Philippe/Mitte >55 % für RN.",
    "entscheidung_id": "dc6f84fd5",
    "invalidierung": "Seriöse Stichwahl-Umfragen (Ifop, Elabe) zeigen RN-Kandidat dauerhaft ≥54 % gegen jeden Gegner, oder Preis Le Pen JA ≥0.55.",
-   "kurs": 0.5325,
-   "wert": 168.11
+   "kurs": 0.532,
+   "wert": 167.8
   },
   {
    "id": "p8b2743ca",
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1797835043.512118,
+ "letzter_tick": 1797835943.4823272,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
