@@ -292,7 +292,7 @@
      "venue": "yahoo",
      "symbol": "XLE"
     },
-    "anteil": 0.05
+    "anteil": 0.06
    },
    "stock:IWM": {
     "inst": {
@@ -320,10 +320,19 @@
      "symbol": "BTC-USD"
     },
     "anteil": 0.07
+   },
+   "stock:SMH": {
+    "inst": {
+     "id": "stock:SMH",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "SMH"
+    },
+    "anteil": 0.04
    }
   },
   "schwelle_pp": 3.0,
-  "seit": 1797866006.1316686,
-  "entscheidung_id": "dd6de0244"
+  "seit": 1797952167.794462,
+  "entscheidung_id": "d677ffe94"
  }
 }

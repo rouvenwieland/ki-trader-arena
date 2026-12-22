@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1797952155.0711915,
+ "stand": 1797952519.9585621,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -798,8 +798,8 @@
    "rendite_pct": -10.01,
    "equity_eur": 9398.52,
    "max_drawdown_pct": -14.56,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "vorübergehend gestört (Anbieter überlastet) – nächster Versuch beim nächsten Lauf",
+   "modell": "gemini-2.5-flash",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.862,
    "rendite_ki_pct": [
@@ -1218,6 +1218,48 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1797952330.4613633,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:3215012:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
+   "ts": 1797952323.3097012,
+   "fonds": "OpenAI",
+   "instrument": "stock:TSLA",
+   "aktion": "verkaufen",
+   "zuversicht": 0.7
+  },
+  {
+   "ts": 1797952317.4973679,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:3215012:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
+   "ts": 1797952308.683729,
+   "fonds": "OpenAI",
+   "instrument": "stock:QQQ",
+   "aktion": "verkaufen",
+   "zuversicht": 0.7
+  },
+  {
+   "ts": 1797952289.815014,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:3215012:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
+   "ts": 1797952273.4168885,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:3215012:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.75
+  },
+  {
    "ts": 1797866137.5449436,
    "fonds": "OpenAI",
    "instrument": "pm:polymarket:1343219:NEIN",
@@ -1230,48 +1272,6 @@
    "instrument": "pm:polymarket:7819998:NEIN",
    "aktion": "kaufen",
    "zuversicht": 0.78
-  },
-  {
-   "ts": 1797734825.825661,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7819998:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.78
-  },
-  {
-   "ts": 1797534503.8290389,
-   "fonds": "OpenAI",
-   "instrument": "stock:TSLA",
-   "aktion": "kaufen",
-   "zuversicht": 0.7
-  },
-  {
-   "ts": 1797433630.1569111,
-   "fonds": "OpenAI",
-   "instrument": "stock:QQQ",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
-  },
-  {
-   "ts": 1797433621.7345586,
-   "fonds": "OpenAI",
-   "instrument": "stock:QQQ",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
-  },
-  {
-   "ts": 1797433616.8949413,
-   "fonds": "OpenAI",
-   "instrument": "stock:QQQ",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
-  },
-  {
-   "ts": 1797361851.2283154,
-   "fonds": "OpenAI",
-   "instrument": "stock:NVDA",
-   "aktion": "kaufen",
-   "zuversicht": 0.7
   }
  ],
  "ereignisse": [
