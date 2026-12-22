@@ -33,7 +33,7 @@
    "gebuehren": 2.60958,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.032,
+   "kurs": 0.0325,
    "wert": 9.46
   },
   {
@@ -65,7 +65,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.065,
+   "kurs": 0.07,
    "wert": 19.2
   },
   {
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.024,
-   "wert": 6.64
+   "kurs": 0.025,
+   "wert": 7.25
   },
   {
    "id": "p8760a970",
@@ -129,8 +129,8 @@
    "gebuehren": 0.75153,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.482,
-   "wert": 724.32
+   "kurs": 0.469,
+   "wert": 704.7
   }
  ],
  "realisiert": -372.1689800000002,
@@ -138,5 +138,5 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797922953.2785723
+ "letzter_tick": 1797923853.170111
 }
