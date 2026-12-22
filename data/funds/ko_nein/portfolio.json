@@ -257,7 +257,7 @@
    "gebuehren": 5.66986,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.060000000000000005,
+   "kurs": 0.055,
    "wert": 27.1
   },
   {
@@ -321,8 +321,8 @@
    "gebuehren": 1.22092,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9835,
-   "wert": 188.76
+   "kurs": 0.984,
+   "wert": 188.96
   },
   {
    "id": "pf5e1aa21",
@@ -449,8 +449,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7,
-   "wert": 311.88
+   "kurs": 0.705,
+   "wert": 316.4
   },
   {
    "id": "pbc167805",
@@ -705,8 +705,8 @@
    "gebuehren": 0.06842,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.981,
-   "wert": 170.35
+   "kurs": 0.9784999999999999,
+   "wert": 169.48
   },
   {
    "id": "pf5fa03a1",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9664999999999999,
-   "wert": 236.67
+   "kurs": 0.9675,
+   "wert": 236.91
   },
   {
    "id": "p58d049a1",
@@ -770,7 +770,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9824999999999999,
-   "wert": 255.06
+   "wert": 255.32
   },
   {
    "id": "p19982443",
@@ -801,8 +801,8 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.993,
-   "wert": 195.42
+   "kurs": 0.9935,
+   "wert": 195.62
   },
   {
    "id": "pd5c96588",
@@ -865,8 +865,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.014,
-   "wert": 4.88
+   "kurs": 0.0135,
+   "wert": 4.48
   },
   {
    "id": "p156d7258",
@@ -993,8 +993,8 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.2815,
-   "wert": 47.5
+   "kurs": 0.2825,
+   "wert": 47.85
   },
   {
    "id": "p1cc607d1",
@@ -1025,7 +1025,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.963,
+   "kurs": 0.962,
    "wert": 289.67
   },
   {
@@ -1089,8 +1089,8 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.10650000000000001,
-   "wert": 249.2
+   "kurs": 0.10850000000000001,
+   "wert": 251.69
   },
   {
    "id": "p7824b8de",
@@ -1153,7 +1153,7 @@
    "gebuehren": 0.65668,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.996,
+   "kurs": 0.9955,
    "wert": 273.62
   },
   {
@@ -1185,8 +1185,8 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.6855,
-   "wert": 546.63
+   "kurs": 0.729,
+   "wert": 580.94
   },
   {
    "id": "pb8b2e317",
@@ -1218,7 +1218,7 @@
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.965,
-   "wert": 202.98
+   "wert": 203.4
   },
   {
    "id": "p7854369a",
@@ -1290,6 +1290,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797973052.5198667,
+ "letzter_tick": 1797973952.8672712,
  "kontrolle_bis": 1797966858.8785515
 }
