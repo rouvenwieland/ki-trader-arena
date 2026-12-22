@@ -33,8 +33,8 @@
    "gebuehren": 2.60958,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.0235,
-   "wert": 6.71
+   "kurs": 0.024,
+   "wert": 7.01
   },
   {
    "id": "pf18ddb58",
@@ -97,46 +97,14 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.019,
+   "kurs": 0.0195,
    "wert": 5.44
-  },
-  {
-   "id": "p8760a970",
-   "inst": {
-    "id": "pm:polymarket:7819379:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin reach $47,500 in December?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "7819379",
-     "token_ja": "699435116474721974592053014054777604918870226446667231710569556689872224256",
-     "token_nein": "699435116474721974592053014054777604918870226446667231710569556689872224257",
-     "tick": 0.001,
-     "condition": "0x018bddc25c3fc632c031b4515b95419935000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026"
-   },
-   "seite": "long",
-   "menge": 1509.0,
-   "einstand": 0.05256666666666667,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797772590.0700834,
-   "gebuehren": 0.75153,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": null,
-   "wert": 79.32
   }
  ],
- "realisiert": -372.1689800000002,
+ "realisiert": -451.4920800000002,
  "gebuehren": 112.86787000000001,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1797974852.4288175
+ "letzter_tick": 1797975752.682186
 }
