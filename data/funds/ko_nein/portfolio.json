@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.6944999999999999,
-   "wert": 142.96
+   "kurs": 0.694,
+   "wert": 142.76
   },
   {
    "id": "p21e9c816",
@@ -257,7 +257,7 @@
    "gebuehren": 5.66986,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.07500000000000001,
+   "kurs": 0.08,
    "wert": 37.94
   },
   {
@@ -481,8 +481,8 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9904999999999999,
-   "wert": 166.32
+   "kurs": 0.9915,
+   "wert": 166.49
   },
   {
    "id": "pe3de2c63",
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9964999999999999,
-   "wert": 238.04
+   "kurs": 0.996,
+   "wert": 237.81
   },
   {
    "id": "p77d44c54",
@@ -993,8 +993,8 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.211,
-   "wert": 35.84
+   "kurs": 0.2105,
+   "wert": 35.5
   },
   {
    "id": "p1cc607d1",
@@ -1089,7 +1089,7 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0085,
+   "kurs": 0.009000000000000001,
    "wert": 19.94
   },
   {
@@ -1153,8 +1153,8 @@
    "gebuehren": 0.65668,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.993,
-   "wert": 272.8
+   "kurs": 0.994,
+   "wert": 273.07
   },
   {
    "id": "p33ab2509",
@@ -1185,8 +1185,8 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.745,
-   "wert": 592.12
+   "kurs": 0.743,
+   "wert": 590.52
   },
   {
    "id": "pb8b2e317",
@@ -1281,8 +1281,8 @@
    "gebuehren": 0.09983,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9855,
-   "wert": 174.34
+   "kurs": 0.985,
+   "wert": 174.17
   }
  ],
  "realisiert": -3036.8165400000003,
@@ -1290,6 +1290,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798069169.7095883,
+ "letzter_tick": 1798070069.3949983,
  "kontrolle_bis": 1798053127.9634373
 }
