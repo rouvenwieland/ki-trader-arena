@@ -33,7 +33,7 @@
    "gebuehren": 2.60958,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.019999999999999997,
+   "kurs": 0.0185,
    "wert": 5.49
   },
   {
@@ -65,8 +65,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.055,
-   "wert": 16.0
+   "kurs": 0.045,
+   "wert": 12.8
   },
   {
    "id": "p2d8e5efc",
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": 0.0125,
-   "wert": 3.32
+   "kurs": 0.012,
+   "wert": 3.02
   }
  ],
  "realisiert": -451.4920800000002,
@@ -106,5 +106,5 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798064670.2747102
+ "letzter_tick": 1798065570.2727633
 }
