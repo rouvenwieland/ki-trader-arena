@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798139223.865049,
+ "stand": 1798139550.5588949,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -621,7 +621,7 @@
    "rendite_pct": -4.56,
    "equity_eur": 9967.22,
    "max_drawdown_pct": -7.18,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (Netzwerk: ReadTimeout)",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.942,
