@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 734.44,
-   "wert": 1905.26
+   "kurs": null,
+   "wert": 1993.27
   },
   {
    "id": "p5fe9ac51",
@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 677.26,
-   "wert": 1079.86
+   "kurs": null,
+   "wert": 1107.31
   },
   {
    "id": "p5106387a",
@@ -64,8 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 331.31,
-   "wert": 985.46
+   "kurs": null,
+   "wert": 1107.28
   },
   {
    "id": "p72af4e36",
@@ -85,8 +85,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 95.38,
-   "wert": 1095.41
+   "kurs": null,
+   "wert": 1107.24
   },
   {
    "id": "p3e7ff11c",
@@ -106,8 +106,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 47111.785,
-   "wert": 1331.65
+   "kurs": 47081.965,
+   "wert": 1330.81
   },
   {
    "id": "pe3015b77",
@@ -127,8 +127,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1527.135,
-   "wert": 346.56
+   "kurs": 1527.385,
+   "wert": 346.63
   },
   {
    "id": "p1ad6082a",
@@ -194,8 +194,8 @@
    "ausstiegsplan": "Gewinn mitnehmen bei NEIN-Bid ≥0.78 (=P). Nach NVDA-Earnings neu rechnen. Sonst halten bis 31.12.",
    "entscheidung_id": "d1fa25bbb",
    "invalidierung": "NVDA-Marktkapitalisierung innerhalb 5 % von Apple (z. B. NVDA ≥200 bei AAPL ~349) nach den Earnings, oder NVDA-JA ≥0.45.",
-   "kurs": 0.993,
-   "wert": 424.58
+   "kurs": 0.9935,
+   "wert": 425.0
   },
   {
    "id": "pac09f469",
@@ -259,7 +259,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798074704.7059786,
+ "letzter_tick": 1798075604.9831326,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
