@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798116416.207222,
+ "stand": 1798116623.7293499,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -622,7 +622,7 @@
    "equity_eur": 9965.68,
    "max_drawdown_pct": -7.18,
    "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.995,
    "rendite_ki_pct": [
@@ -1218,6 +1218,34 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1798116546.4753451,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7729422:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.6
+  },
+  {
+   "ts": 1798116544.692781,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7729422:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.62
+  },
+  {
+   "ts": 1798116541.9748518,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7729422:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.6
+  },
+  {
+   "ts": 1798116539.9373431,
+   "fonds": "DeepSeek",
+   "instrument": "pm:polymarket:7729422:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.62
+  },
+  {
    "ts": 1798093172.8272195,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7957367:JA",
@@ -1244,34 +1272,6 @@
    "instrument": "stock:TSLA",
    "aktion": "verkaufen",
    "zuversicht": 0.7
-  },
-  {
-   "ts": 1797952317.4973679,
-   "fonds": "OpenAI",
-   "instrument": "pm:polymarket:3215012:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
-  },
-  {
-   "ts": 1797952308.683729,
-   "fonds": "OpenAI",
-   "instrument": "stock:QQQ",
-   "aktion": "verkaufen",
-   "zuversicht": 0.7
-  },
-  {
-   "ts": 1797952289.815014,
-   "fonds": "OpenAI",
-   "instrument": "pm:polymarket:3215012:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
-  },
-  {
-   "ts": 1797952273.4168885,
-   "fonds": "OpenAI",
-   "instrument": "pm:polymarket:3215012:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
   }
  ],
  "ereignisse": [
