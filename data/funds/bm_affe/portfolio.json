@@ -2,10 +2,29 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 5954.195427298393,
+ "cash": 3934.9462851522826,
  "positionen": [
   {
-   "id": "pb078da9d",
+   "id": "p98aa4e56",
+   "inst": {
+    "id": "spot:BTC-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "BTC-USD"
+   },
+   "seite": "long",
+   "menge": 0.043263488636445774,
+   "einstand": 46957.689660000004,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798070969.556341,
+   "gebuehren": 12.189320837994943,
+   "funding": 0.0,
+   "kurs": 46948.295,
+   "wert": 2031.15
+  },
+  {
+   "id": "p4c126ed4",
    "inst": {
     "id": "spot:AVAX-USD",
     "art": "spot",
@@ -13,22 +32,22 @@
     "symbol": "AVAX-USD"
    },
    "seite": "long",
-   "menge": 247.44851831960597,
-   "einstand": 5.818106487895229,
+   "menge": 240.1091847524762,
+   "einstand": 5.852923006397165,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1797984867.4405282,
-   "gebuehren": 8.638090979132166,
+   "eroeffnet": 1798070969.556341,
+   "gebuehren": 8.432043428910214,
    "funding": 0.0,
-   "kurs": 5.8395,
-   "wert": 1444.85
+   "kurs": 5.85,
+   "wert": 1404.16
   }
  ],
- "realisiert": -2601.232380278096,
- "gebuehren": 2362.342233543569,
+ "realisiert": -2602.6479435284696,
+ "gebuehren": 2391.6452855364596,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798070069.3949983,
- "letzter_tag": "2026-12-23"
+ "letzter_tick": 1798070969.556341,
+ "letzter_tag": "2026-12-24"
 }
