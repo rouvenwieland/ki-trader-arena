@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 49406.335,
-   "wert": 740.13,
+   "kurs": 49475.325,
+   "wert": 741.16,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d33c0c3fc",
-   "kurs": 739.609,
-   "wert": 2668.85,
+   "kurs": 739.525,
+   "wert": 2668.55,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.135,
-   "wert": 593.63
+   "kurs": 62.125,
+   "wert": 593.54
   },
   {
    "id": "pe8c8fb0a",
@@ -108,8 +108,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 95.415,
-   "wert": 1543.97
+   "kurs": 95.425,
+   "wert": 1544.13
   },
   {
    "id": "pa6e34ca3",
@@ -129,8 +129,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 268.35,
-   "wert": 701.75
+   "kurs": 268.18,
+   "wert": 701.3
   },
   {
    "id": "p3c4bcade",
@@ -245,8 +245,8 @@
    "ausstiegsplan": "Halten bis 15.01.2027; Verkauf bei Prämie +50% (150 USD/Kontrakt) oder ETH unter 1.300; Notverkauf wenn Prämie unter 55 USD (Theta-Frass).",
    "entscheidung_id": "d738e285e",
    "invalidierung": "ETH-Tagesschluss über 1.650 (über SMA20 1539 und EMA26 1600) → Aufwärtstrend, These tot.",
-   "kurs": 58.071504,
-   "wert": 227.24
+   "kurs": 58.046111999999994,
+   "wert": 230.29
   }
  ],
  "realisiert": -228.82185436929618,
@@ -254,7 +254,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798128036.272807,
+ "letzter_tick": 1798128165.609877,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
