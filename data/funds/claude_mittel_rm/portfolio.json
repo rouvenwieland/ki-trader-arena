@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 734.44,
-   "wert": 2190.38
+   "kurs": null,
+   "wert": 2291.57
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 46969.274999999994,
-   "wert": 666.55
+   "kurs": 47070.134999999995,
+   "wert": 667.98
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 331.31,
-   "wert": 815.23
+   "kurs": null,
+   "wert": 916.0
   },
   {
    "id": "p3b9e74b7",
@@ -199,7 +199,7 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.0275,
+   "kurs": 0.027,
    "wert": 5.2
   },
   {
@@ -254,8 +254,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d0a642430",
-   "kurs": 91.28,
-   "wert": 906.74
+   "kurs": null,
+   "wert": 908.86
   },
   {
    "id": "p96f26326",
@@ -289,7 +289,7 @@
    "ausstiegsplan": "Halten bis Abrechnung Jan. 2027; Verkauf bei NEIN <0.80 oder Doomsday-Opening-Tag >$200M.",
    "entscheidung_id": "d6b155dae",
    "invalidierung": "Doomsday Freitagsumsatz inkl. Previews >$200M am 18.12. oder Doomsday-Domestic nach 7 Tagen >$600M.",
-   "kurs": 0.9924999999999999,
+   "kurs": 0.993,
    "wert": 488.06
   },
   {
@@ -449,8 +449,8 @@
    "ausstiegsplan": "Halten bis Abrechnung nach den Wahlen im Mai 2027 oder vorzeitige Gewinnmitnahme bei NEIN-Preis >= 0.88.",
    "entscheidung_id": "dfa01b387",
    "invalidierung": "Lisnard erreicht in mindestens 2 etablierten Instituten (Ifop, Elabe) >=18 % im ersten Wahlgang oder NEIN-Preis fällt unter 0.50.",
-   "kurs": 0.6964999999999999,
-   "wert": 278.0
+   "kurs": 0.697,
+   "wert": 278.4
   }
  ],
  "realisiert": -348.15420775582515,
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1798083705.351209,
+ "letzter_tick": 1798084604.9576533,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
