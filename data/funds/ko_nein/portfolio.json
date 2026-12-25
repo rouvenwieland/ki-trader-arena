@@ -837,38 +837,6 @@
    "wert": 275.88
   },
   {
-   "id": "p59ee68b2",
-   "inst": {
-    "id": "pm:polymarket:7503886:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "US x Iran effective ceasefire continues through December 22, 2026?",
-    "schliesst": 1798001940.0,
-    "ref": {
-     "id": "7503886",
-     "token_ja": "104736107446973680379869810611550788533753875774400132114626631079726083611500",
-     "token_nein": "88244446276704215755440016635381497057653160189900106389616891859133173223941",
-     "tick": 0.01,
-     "condition": "0xaa1cd339b9dc1c9c4d5a9ab9a9df9347f958ec03e3e4a4d7434811b83a6eebd2",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-december-22-20261130"
-   },
-   "seite": "long",
-   "menge": 407.0,
-   "einstand": 0.41073022113022106,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796757459.5309062,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.17
-  },
-  {
    "id": "p156d7258",
    "inst": {
     "id": "pm:polymarket:3215012:NEIN",
@@ -961,8 +929,8 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.087,
-   "wert": 14.62
+   "kurs": 0.08149999999999999,
+   "wert": 12.88
   },
   {
    "id": "p1cc607d1",
@@ -993,7 +961,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9744999999999999,
+   "kurs": 0.975,
    "wert": 294.82
   },
   {
@@ -1057,7 +1025,7 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.007,
+   "kurs": 0.006500000000000001,
    "wert": 14.95
   },
   {
@@ -1121,8 +1089,8 @@
    "gebuehren": 0.65668,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.996,
-   "wert": 273.62
+   "kurs": 0.995,
+   "wert": 273.35
   },
   {
    "id": "p33ab2509",
@@ -1153,8 +1121,8 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.929,
-   "wert": 739.75
+   "kurs": 0.9295,
+   "wert": 740.54
   },
   {
    "id": "pb8b2e317",
@@ -1253,11 +1221,11 @@
    "wert": 175.23
   }
  ],
- "realisiert": -3204.1371400000003,
+ "realisiert": -3371.30434,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798240829.931903,
+ "letzter_tick": 1798241729.4585018,
  "kontrolle_bis": 1798210819.277875
 }
