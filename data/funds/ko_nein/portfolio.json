@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.702,
-   "wert": 144.2
+   "kurs": 0.7064999999999999,
+   "wert": 145.44
   },
   {
    "id": "p21e9c816",
@@ -353,8 +353,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.055,
-   "wert": 18.55
+   "kurs": 0.05,
+   "wert": 14.84
   },
   {
    "id": "p52f9b70e",
@@ -609,8 +609,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.994,
-   "wert": 258.65
+   "kurs": 0.995,
+   "wert": 259.17
   },
   {
    "id": "p1f92beeb",
@@ -737,8 +737,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9904999999999999,
-   "wert": 242.55
+   "kurs": 0.99,
+   "wert": 242.31
   },
   {
    "id": "p58d049a1",
@@ -769,8 +769,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.986,
-   "wert": 256.1
+   "kurs": 0.9895,
+   "wert": 257.14
   },
   {
    "id": "p19982443",
@@ -801,7 +801,7 @@
    "gebuehren": 0.25393,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.996,
+   "kurs": 0.9955,
    "wert": 196.01
   },
   {
@@ -933,38 +933,6 @@
    "wert": 178.88
   },
   {
-   "id": "pd54a8c32",
-   "inst": {
-    "id": "pm:polymarket:7485809:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Israel x Iran ceasefire continues through December 25?",
-    "schliesst": 1798261140.0,
-    "ref": {
-     "id": "7485809",
-     "token_ja": "61566844731819683208466968930436633401502574830301062705111003458240892864348",
-     "token_nein": "55286506346784085254887922593150576307369363704374617618493466586073106349577",
-     "tick": 0.01,
-     "condition": "0x7a913a3e5149b965a4062de00c3e73ff29d25886c8189eb85744d2b73151d680",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-through-december-25"
-   },
-   "seite": "long",
-   "menge": 1896.0,
-   "einstand": 0.08824926160337554,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797002310.9656746,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.32
-  },
-  {
    "id": "p37925167",
    "inst": {
     "id": "pm:polymarket:2431414:NEIN",
@@ -993,7 +961,7 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.08549999999999999,
+   "kurs": 0.08499999999999999,
    "wert": 14.09
   },
   {
@@ -1025,7 +993,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9735,
+   "kurs": 0.974,
    "wert": 294.52
   },
   {
@@ -1057,8 +1025,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9975,
-   "wert": 167.5
+   "kurs": 0.9964999999999999,
+   "wert": 167.33
   },
   {
    "id": "p27ecaad7",
@@ -1185,8 +1153,8 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9315,
-   "wert": 742.14
+   "kurs": 0.9275,
+   "wert": 738.15
   },
   {
    "id": "pb8b2e317",
@@ -1217,7 +1185,7 @@
    "gebuehren": 0.35005,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9855,
+   "kurs": 0.985,
    "wert": 207.2
   },
   {
@@ -1285,11 +1253,11 @@
    "wert": 175.23
   }
  ],
- "realisiert": -3036.8165400000003,
+ "realisiert": -3204.1371400000003,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798237231.4750524,
+ "letzter_tick": 1798238130.262691,
  "kontrolle_bis": 1798210819.277875
 }
