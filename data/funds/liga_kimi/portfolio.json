@@ -2,7 +2,7 @@
  "fonds_id": "liga_kimi",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1453.8513043447356,
+ "cash": 7027.7001612197355,
  "positionen": [
   {
    "id": "p0b5ac550",
@@ -64,8 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 50055.104999999996,
-   "wert": 2746.29
+   "kurs": 49967.994999999995,
+   "wert": 2741.51
   },
   {
    "id": "p5a2259b8",
@@ -102,33 +102,6 @@
    "wert": 9.07
   },
   {
-   "id": "p2d9f604d",
-   "inst": {
-    "id": "opt:BTC-25DEC26-72000-P",
-    "art": "option",
-    "venue": "deribit",
-    "symbol": "BTC-25DEC26-72000-P",
-    "basis": "BTC",
-    "verfall": 1798185600.0,
-    "strike": 72000.0,
-    "typ": "P",
-    "schliesst": 1798185600.0
-   },
-   "seite": "long",
-   "menge": 0.25,
-   "einstand": 2572.3254557,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793978487.1308074,
-   "gebuehren": 5.66857875,
-   "funding": 0.0,
-   "ausstiegsplan": "Verkauf bei Wertverdopplung (BTC ~67–68k) oder Halten bis 25.12. Halbierung der Position, wenn BTC über 80k zurückkehrt (Theta-Bremse).",
-   "entscheidung_id": "d0fe400cd",
-   "invalidierung": "BTC schließt 3 Tage in Folge über 80k mit fallender realisierter Vola (Abwärtstrend gebrochen).",
-   "kurs": 22361.738256,
-   "wert": 5590.43
-  },
-  {
    "id": "p5a6a2ac6",
    "inst": {
     "id": "stock:TLT",
@@ -150,12 +123,12 @@
    "wert": 512.39
   }
  ],
- "realisiert": -1483.185839665285,
- "gebuehren": 130.1045984971484,
+ "realisiert": 3447.581653284715,
+ "gebuehren": 131.9682416221484,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798189001.0039184,
+ "letzter_tick": 1798189901.3004253,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
