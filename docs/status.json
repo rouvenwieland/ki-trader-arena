@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798210803.8240945,
+ "stand": 1798211000.3744898,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -326,8 +326,8 @@
    "rendite_pct": -1.99,
    "equity_eur": 10214.61,
    "max_drawdown_pct": -12.8,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.69,
    "rendite_ki_pct": [
@@ -621,8 +621,8 @@
    "rendite_pct": -4.56,
    "equity_eur": 9972.16,
    "max_drawdown_pct": -7.18,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.961,
    "rendite_ki_pct": [
@@ -857,8 +857,8 @@
    "rendite_pct": -10.52,
    "equity_eur": 9350.27,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.978,
    "rendite_ki_pct": [
@@ -1218,6 +1218,20 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1798210976.145225,
+   "fonds": "OpenAI",
+   "instrument": "stock:NVDA",
+   "aktion": "kaufen",
+   "zuversicht": 0.5
+  },
+  {
+   "ts": 1798210976.14188,
+   "fonds": "OpenAI",
+   "instrument": "stock:TSLA",
+   "aktion": "kaufen",
+   "zuversicht": 0.55
+  },
+  {
    "ts": 1798116546.4753451,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7729422:JA",
@@ -1258,20 +1272,6 @@
    "instrument": "pm:polymarket:7957367:JA",
    "aktion": "kaufen",
    "zuversicht": 0.72
-  },
-  {
-   "ts": 1797952330.4613633,
-   "fonds": "OpenAI",
-   "instrument": "pm:polymarket:3215012:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.75
-  },
-  {
-   "ts": 1797952323.3097012,
-   "fonds": "OpenAI",
-   "instrument": "stock:TSLA",
-   "aktion": "verkaufen",
-   "zuversicht": 0.7
   }
  ],
  "ereignisse": [

@@ -110,7 +110,58 @@
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
  "letzter_tick": 1798210721.903493,
- "auftraege": [],
+ "auftraege": [
+  {
+   "id": "a03cdd2",
+   "entscheidung_id": "d6ae56453",
+   "inst": {
+    "id": "stock:TSLA",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "TSLA"
+   },
+   "aktion": "kaufen",
+   "typ": "eroeffnung",
+   "seite": "long",
+   "betrag_usd": 3600,
+   "menge": null,
+   "hebel": 1.0,
+   "limit_preis": null,
+   "stop_preis": null,
+   "stop_loss": 350,
+   "take_profit": null,
+   "ausstiegsplan": "Stop Loss bei Bruch unter 350 USD, nimmt Risiko von moderatem Verlust entgegen",
+   "invalidierung": "Kurs fällt deutlich unter 350 USD",
+   "erstellt": 1798210976.144398,
+   "geprueft_bis": 1798210976.144398,
+   "gueltig_bis": 1798480800.0
+  },
+  {
+   "id": "a74949a",
+   "entscheidung_id": "d9755deb4",
+   "inst": {
+    "id": "stock:NVDA",
+    "art": "stock",
+    "venue": "yahoo",
+    "symbol": "NVDA"
+   },
+   "aktion": "kaufen",
+   "typ": "eroeffnung",
+   "seite": "long",
+   "betrag_usd": 3400,
+   "menge": null,
+   "hebel": 1.0,
+   "limit_preis": null,
+   "stop_preis": null,
+   "stop_loss": 132,
+   "take_profit": null,
+   "ausstiegsplan": "Stop Loss schützt vor größeren Kursverlusten",
+   "invalidierung": "Kurs fällt unter Stopp-Loss Niveau",
+   "erstellt": 1798210976.1453516,
+   "geprueft_bis": 1798210976.1453516,
+   "gueltig_bis": 1798480800.0
+  }
+ ],
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
