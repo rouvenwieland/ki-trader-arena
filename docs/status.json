@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798298278.030744,
+ "stand": 1798298785.1603937,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -621,7 +621,7 @@
    "rendite_pct": -4.56,
    "equity_eur": 9974.07,
    "max_drawdown_pct": -7.18,
-   "status": "Fehler: FileNotFoundError",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.968,
@@ -739,8 +739,8 @@
    "rendite_pct": -8.21,
    "equity_eur": 9593.37,
    "max_drawdown_pct": -14.56,
-   "status": "Fehler: FileNotFoundError",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.887,
    "rendite_ki_pct": [
