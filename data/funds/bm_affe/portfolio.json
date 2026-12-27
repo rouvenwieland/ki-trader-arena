@@ -2,71 +2,33 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2617.134444047326,
+ "cash": 5718.989114377015,
  "positionen": [
   {
-   "id": "pb83cbfc7",
+   "id": "p4bdb1385",
    "inst": {
-    "id": "spot:SOL-USD",
+    "id": "spot:XRP-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "SOL-USD"
+    "symbol": "XRP-USD"
    },
    "seite": "long",
-   "menge": 30.859491902435522,
-   "einstand": 61.222242,
+   "menge": 1941.7658099723549,
+   "einstand": 0.80376072,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1798243529.4424245,
-   "gebuehren": 11.335723687487688,
+   "eroeffnet": 1798329916.3778949,
+   "gebuehren": 9.364290512968578,
    "funding": 0.0,
-   "kurs": 59.925,
-   "wert": 1849.1
-  },
-  {
-   "id": "p4334093a",
-   "inst": {
-    "id": "spot:ETH-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "ETH-USD"
-   },
-   "seite": "long",
-   "menge": 0.9668157409003573,
-   "einstand": 1586.057148,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798243529.4424245,
-   "gebuehren": 9.200550099923566,
-   "funding": 0.0,
-   "kurs": 1576.045,
-   "wert": 1523.73
-  },
-  {
-   "id": "p46a3c8aa",
-   "inst": {
-    "id": "spot:LINK-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "LINK-USD"
-   },
-   "seite": "long",
-   "menge": 170.03530223007579,
-   "einstand": 7.9431190506534035,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798243529.4424245,
-   "gebuehren": 8.103663890563945,
-   "funding": 0.0,
-   "kurs": 7.8135,
-   "wert": 1328.32
+   "kurs": 0.80355,
+   "wert": 1560.21
   }
  ],
- "realisiert": -2527.640213609173,
- "gebuehren": 2497.1527979226394,
+ "realisiert": -2629.0291136009528,
+ "gebuehren": 2534.7178975684296,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798329015.595973,
- "letzter_tag": "2026-12-26"
+ "letzter_tick": 1798329916.3778949,
+ "letzter_tag": "2026-12-27"
 }
