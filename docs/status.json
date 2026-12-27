@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798362665.4072688,
+ "stand": 1798363466.17411,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -621,7 +621,7 @@
    "rendite_pct": -4.56,
    "equity_eur": 9968.61,
    "max_drawdown_pct": -7.18,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "status": "aktiv (Modell: Gemini Flash)",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.946,
@@ -739,8 +739,8 @@
    "rendite_pct": -8.07,
    "equity_eur": 9602.19,
    "max_drawdown_pct": -14.56,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.865,
    "rendite_ki_pct": [
@@ -857,7 +857,7 @@
    "rendite_pct": -10.49,
    "equity_eur": 9349.2,
    "max_drawdown_pct": -24.83,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "status": "aktiv (Modell: Gemini Flash)",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.963,
