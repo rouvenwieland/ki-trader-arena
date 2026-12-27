@@ -265,7 +265,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.26
+    "anteil": 0.25
    },
    "stock:AGG": {
     "inst": {
@@ -292,7 +292,25 @@
      "venue": "yahoo",
      "symbol": "IWM"
     },
+    "anteil": 0.06
+   },
+   "stock:XLE": {
+    "inst": {
+     "id": "stock:XLE",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "XLE"
+    },
     "anteil": 0.07
+   },
+   "stock:GLD": {
+    "inst": {
+     "id": "stock:GLD",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "GLD"
+    },
+    "anteil": 0.05
    },
    "spot:BTC-USD": {
     "inst": {
@@ -303,27 +321,18 @@
     },
     "anteil": 0.07
    },
-   "stock:XLE": {
+   "spot:ETH-USD": {
     "inst": {
-     "id": "stock:XLE",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLE"
+     "id": "spot:ETH-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "ETH-USD"
     },
-    "anteil": 0.06
-   },
-   "stock:GLD": {
-    "inst": {
-     "id": "stock:GLD",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "GLD"
-    },
-    "anteil": 0.04
+    "anteil": 0.05
    }
   },
   "schwelle_pp": 3.0,
-  "seit": 1798298289.9104533,
-  "entscheidung_id": "d5e84fa71"
+  "seit": 1798383917.750961,
+  "entscheidung_id": "d3d33e40a"
  }
 }

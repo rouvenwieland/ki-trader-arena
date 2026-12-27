@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798383904.7239602,
+ "stand": 1798384262.9416726,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -621,8 +621,8 @@
    "rendite_pct": -4.56,
    "equity_eur": 9968.91,
    "max_drawdown_pct": -7.18,
-   "status": "aktiv (Modell: Gemini Flash)",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.946,
    "rendite_ki_pct": [
@@ -739,8 +739,8 @@
    "rendite_pct": -8.06,
    "equity_eur": 9603.4,
    "max_drawdown_pct": -14.56,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (Netzwerk: ReadTimeout)",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.865,
    "rendite_ki_pct": [
@@ -857,8 +857,8 @@
    "rendite_pct": -10.49,
    "equity_eur": 9349.84,
    "max_drawdown_pct": -24.83,
-   "status": "aktiv (Modell: Gemini Flash)",
-   "modell": "gemini-flash-latest",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 37.963,
    "rendite_ki_pct": [
@@ -1218,6 +1218,13 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1798384061.2241492,
+   "fonds": "DeepSeek",
+   "instrument": "spot:ETH-USD",
+   "aktion": "kaufen",
+   "zuversicht": 0.6
+  },
+  {
    "ts": 1798210976.145225,
    "fonds": "OpenAI",
    "instrument": "stock:NVDA",
@@ -1265,13 +1272,6 @@
    "instrument": "pm:polymarket:7957367:JA",
    "aktion": "kaufen",
    "zuversicht": 0.7
-  },
-  {
-   "ts": 1798093168.4438963,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7957367:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.72
   }
  ],
  "ereignisse": [
