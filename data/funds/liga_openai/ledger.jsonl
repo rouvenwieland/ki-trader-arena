@@ -20,3 +20,7 @@
 {"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "entscheidung_id": "d241bc049"}
 {"ok": true, "aktion": "vorgemerkt", "auftrag_id": "a03cdd2", "inst_id": "stock:TSLA", "auftragstyp": "eroeffnung", "grund": "Börse geschlossen – Auftrag zur Eröffnung vorgemerkt, gültig bis 28.12. 18:00 UTC; Ausführung im 15-min-Takt zum dann gültigen Kurs (Limits gelten dann)", "entscheidung_id": "d6ae56453"}
 {"ok": true, "aktion": "vorgemerkt", "auftrag_id": "a74949a", "inst_id": "stock:NVDA", "auftragstyp": "eroeffnung", "grund": "Börse geschlossen – Auftrag zur Eröffnung vorgemerkt, gültig bis 28.12. 18:00 UTC; Ausführung im 15-min-Takt zum dann gültigen Kurs (Limits gelten dann)", "entscheidung_id": "d9755deb4"}
+{"ok": false, "grund": "Keine offene Position in diesem Instrument", "entscheidung_id": "d615ab037"}
+{"ok": false, "grund": "Keine offene Position in diesem Instrument", "entscheidung_id": "d42b9e947"}
+{"ok": true, "ts": 1798398255.6018808, "aktion": "eroeffnet", "fonds_id": "liga_openai", "position_id": "pd03f03d3", "inst_id": "pm:polymarket:1107582:NEIN", "seite": "long", "menge": 220.0, "preis": 0.9073177272727272, "gebuehr": 0.0, "nominal": 199.60989999999998, "hebel": 1.0, "tiefe_stufen": 3, "teilfuellung": false, "liq_preis": null, "entscheidung_id": "dc56dc1cc"}
+{"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "entscheidung_id": "df83c2129"}

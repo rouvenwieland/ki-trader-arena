@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798398098.0412388,
+ "stand": 1798398298.2700639,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -621,7 +621,7 @@
    "rendite_pct": -4.56,
    "equity_eur": 9977.07,
    "max_drawdown_pct": -7.18,
-   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "status": "vorübergehend gestört (Anbieter überlastet) – nächster Versuch beim nächsten Lauf",
    "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 38.978,
@@ -1218,6 +1218,34 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1798398264.4297526,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:3215013:JA",
+   "aktion": "kaufen",
+   "zuversicht": 0.85
+  },
+  {
+   "ts": 1798398255.4923522,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:1107582:NEIN",
+   "aktion": "kaufen",
+   "zuversicht": 0.91
+  },
+  {
+   "ts": 1798398226.7751188,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:3215013:JA",
+   "aktion": "verkaufen",
+   "zuversicht": 0.7
+  },
+  {
+   "ts": 1798398224.697286,
+   "fonds": "OpenAI",
+   "instrument": "pm:polymarket:3215013:JA",
+   "aktion": "verkaufen",
+   "zuversicht": 0.7
+  },
+  {
    "ts": 1798384061.2241492,
    "fonds": "DeepSeek",
    "instrument": "spot:ETH-USD",
@@ -1244,34 +1272,6 @@
    "instrument": "pm:polymarket:7729422:JA",
    "aktion": "kaufen",
    "zuversicht": 0.6
-  },
-  {
-   "ts": 1798116544.692781,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7729422:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.62
-  },
-  {
-   "ts": 1798116541.9748518,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7729422:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.6
-  },
-  {
-   "ts": 1798116539.9373431,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7729422:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.62
-  },
-  {
-   "ts": 1798093172.8272195,
-   "fonds": "DeepSeek",
-   "instrument": "pm:polymarket:7957367:JA",
-   "aktion": "kaufen",
-   "zuversicht": 0.7
   }
  ],
  "ereignisse": [
