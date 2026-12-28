@@ -27,3 +27,7 @@
 {"ok": true, "ts": 1798449817.7449794, "aktion": "geschlossen", "fonds_id": "liga_openai", "position_id": "pd03f03d3", "inst_id": "pm:polymarket:1107582:NEIN", "seite": "long", "menge": 220.0, "preis": 0.0, "einstand": 0.9073177272727272, "gebuehr": 0.0, "brutto_pnl": -199.60989999999998, "netto_pnl": -199.60989999999998, "grund": "Abrechnung des Marktes", "tiefe_stufen": 0, "kategorie": "wette:geopolitik:NEIN", "eroeffnet": 1798398255.6018808}
 {"ok": false, "grund": "Einzelposition würde 50.8 % des Vermögens übersteigen (Limit 20 %)", "ts": 1798468837.564622, "fonds_id": "liga_openai", "entscheidung_id": "d6ae56453", "auftrag": "a03cdd2", "auftragstyp": "eroeffnung"}
 {"ok": false, "grund": "Einzelposition würde 29.9 % des Vermögens übersteigen (Limit 20 %)", "ts": 1798468837.564622, "fonds_id": "liga_openai", "entscheidung_id": "d9755deb4", "auftrag": "a74949a", "auftragstyp": "eroeffnung"}
+{"ok": false, "grund": "Genau eines von betrag_usd oder menge angeben", "entscheidung_id": "d889d77cb"}
+{"ok": false, "grund": "Einzelposition würde 34.6 % des Vermögens übersteigen (Limit 20 %)", "entscheidung_id": "d89baba91"}
+{"ok": false, "grund": "Einzelposition würde 20.0 % des Vermögens übersteigen (Limit 20 %)", "entscheidung_id": "d6a8f0402"}
+{"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "entscheidung_id": "d7ce09ce6"}
