@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 736.04,
-   "wert": 2194.92
+   "kurs": 736.02,
+   "wert": 2194.86
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 48476.795,
-   "wert": 687.94
+   "kurs": 48482.805,
+   "wert": 688.03
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 329.01,
-   "wert": 809.46
+   "kurs": 329.043,
+   "wert": 809.54
   },
   {
    "id": "p3b9e74b7",
@@ -199,7 +199,7 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.007,
+   "kurs": 0.006500000000000001,
    "wert": 1.2
   },
   {
@@ -254,8 +254,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d0a642430",
-   "kurs": 91.33,
-   "wert": 907.1
+   "kurs": 91.338,
+   "wert": 907.18
   },
   {
    "id": "p96f26326",
@@ -450,7 +450,7 @@
    "entscheidung_id": "dfa01b387",
    "invalidierung": "Lisnard erreicht in mindestens 2 etablierten Instituten (Ifop, Elabe) >=18 % im ersten Wahlgang oder NEIN-Preis fällt unter 0.50.",
    "kurs": 0.708,
-   "wert": 281.6
+   "wert": 282.0
   }
  ],
  "realisiert": -348.15420775582515,
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1798473452.7518969,
+ "letzter_tick": 1798474349.5437915,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
