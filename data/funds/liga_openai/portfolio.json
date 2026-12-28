@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dca86bf0d",
-   "kurs": 740.23,
-   "wert": 4639.97
+   "kurs": 735.485,
+   "wert": 4609.73
   },
   {
    "id": "p3fae6f37",
@@ -45,8 +45,8 @@
    "ausstiegsplan": "Stop Loss bei Bruch unter ca. 350 USD, Ziel erst mal moderat, technisches Momentum beobachten, Risiko ca. 7 % Verlust auf diese Position",
    "entscheidung_id": "d0553c89a",
    "invalidierung": "Kurs fällt deutlich unter 350 USD, Bruch Aufwärtstrend",
-   "kurs": 393.52,
-   "wert": 2281.94
+   "kurs": 385.8,
+   "wert": 2236.87
   },
   {
    "id": "p31d31f3f",
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d53561c25",
-   "kurs": 680.84,
-   "wert": 3384.24
+   "kurs": 674.01,
+   "wert": 3349.92
   },
   {
    "id": "p64a99018",
@@ -109,59 +109,8 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798467938.0073764,
- "auftraege": [
-  {
-   "id": "a03cdd2",
-   "entscheidung_id": "d6ae56453",
-   "inst": {
-    "id": "stock:TSLA",
-    "art": "stock",
-    "venue": "yahoo",
-    "symbol": "TSLA"
-   },
-   "aktion": "kaufen",
-   "typ": "eroeffnung",
-   "seite": "long",
-   "betrag_usd": 3600,
-   "menge": null,
-   "hebel": 1.0,
-   "limit_preis": null,
-   "stop_preis": null,
-   "stop_loss": 350,
-   "take_profit": null,
-   "ausstiegsplan": "Stop Loss bei Bruch unter 350 USD, nimmt Risiko von moderatem Verlust entgegen",
-   "invalidierung": "Kurs fällt deutlich unter 350 USD",
-   "erstellt": 1798210976.144398,
-   "geprueft_bis": 1798210976.144398,
-   "gueltig_bis": 1798480800.0
-  },
-  {
-   "id": "a74949a",
-   "entscheidung_id": "d9755deb4",
-   "inst": {
-    "id": "stock:NVDA",
-    "art": "stock",
-    "venue": "yahoo",
-    "symbol": "NVDA"
-   },
-   "aktion": "kaufen",
-   "typ": "eroeffnung",
-   "seite": "long",
-   "betrag_usd": 3400,
-   "menge": null,
-   "hebel": 1.0,
-   "limit_preis": null,
-   "stop_preis": null,
-   "stop_loss": 132,
-   "take_profit": null,
-   "ausstiegsplan": "Stop Loss schützt vor größeren Kursverlusten",
-   "invalidierung": "Kurs fällt unter Stopp-Loss Niveau",
-   "erstellt": 1798210976.1453516,
-   "geprueft_bis": 1798210976.1453516,
-   "gueltig_bis": 1798480800.0
-  }
- ],
+ "letzter_tick": 1798468837.564622,
+ "auftraege": [],
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
