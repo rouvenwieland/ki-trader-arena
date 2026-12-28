@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dca86bf0d",
-   "kurs": null,
-   "wert": 4452.85
+   "kurs": 740.23,
+   "wert": 4639.97
   },
   {
    "id": "p3fae6f37",
@@ -45,8 +45,8 @@
    "ausstiegsplan": "Stop Loss bei Bruch unter ca. 350 USD, Ziel erst mal moderat, technisches Momentum beobachten, Risiko ca. 7 % Verlust auf diese Position",
    "entscheidung_id": "d0553c89a",
    "invalidierung": "Kurs fällt deutlich unter 350 USD, Bruch Aufwärtstrend",
-   "kurs": null,
-   "wert": 2174.26
+   "kurs": 393.52,
+   "wert": 2281.94
   },
   {
    "id": "p31d31f3f",
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d53561c25",
-   "kurs": null,
-   "wert": 3328.99
+   "kurs": 680.84,
+   "wert": 3384.24
   },
   {
    "id": "p64a99018",
@@ -134,8 +134,8 @@
    "ausstiegsplan": "Sofortiger Verkauf bei bestätigter Invasion oder Anfangszeichen eskalierender US-Militäraktionen.",
    "entscheidung_id": "dc56dc1cc",
    "invalidierung": "Offizieller US-Luftangriff auf Kuba bis 31.12.2026 wird bestätigt.",
-   "kurs": 0.864,
-   "wert": 189.42
+   "kurs": 0.8674999999999999,
+   "wert": 190.3
   }
  ],
  "realisiert": 151.70323344172948,
@@ -143,7 +143,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798422701.1331902,
+ "letzter_tick": 1798423600.506974,
  "auftraege": [
   {
    "id": "a03cdd2",
