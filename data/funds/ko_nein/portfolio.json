@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.997,
-   "wert": 187.25
+   "kurs": 0.9975,
+   "wert": 187.44
   },
   {
    "id": "p9f764afd",
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7124999999999999,
-   "wert": 146.67
+   "kurs": 0.7144999999999999,
+   "wert": 147.08
   },
   {
    "id": "p21e9c816",
@@ -193,8 +193,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9975,
-   "wert": 200.4
+   "kurs": 0.9984999999999999,
+   "wert": 200.6
   },
   {
    "id": "pd54b5964",
@@ -769,8 +769,8 @@
    "gebuehren": 0.59978,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.995,
-   "wert": 258.44
+   "kurs": 0.9955,
+   "wert": 258.7
   },
   {
    "id": "p19982443",
@@ -833,8 +833,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9704999999999999,
-   "wert": 276.45
+   "kurs": 0.9695,
+   "wert": 276.17
   },
   {
    "id": "p156d7258",
@@ -929,8 +929,8 @@
    "gebuehren": 0.36596,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.099,
-   "wert": 17.05
+   "kurs": 0.10450000000000001,
+   "wert": 17.4
   },
   {
    "id": "p1cc607d1",
@@ -1025,7 +1025,7 @@
    "gebuehren": 1.54748,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0055,
+   "kurs": 0.006,
    "wert": 12.46
   },
   {
@@ -1121,8 +1121,8 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8945000000000001,
-   "wert": 713.41
+   "kurs": 0.897,
+   "wert": 714.21
   },
   {
    "id": "pb8b2e317",
@@ -1217,7 +1217,7 @@
    "gebuehren": 0.09983,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.992,
+   "kurs": 0.9915,
    "wert": 175.23
   }
  ],
@@ -1226,6 +1226,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798443517.4036055,
+ "letzter_tick": 1798444417.5429842,
  "kontrolle_bis": 1798440913.680721
 }
