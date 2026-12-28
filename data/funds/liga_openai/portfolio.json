@@ -102,48 +102,14 @@
    "invalidierung": "Bitcoin fällt deutlich unter 20.000 USD bis Jahresende",
    "kurs": 0.997,
    "wert": 99.6
-  },
-  {
-   "id": "pd03f03d3",
-   "inst": {
-    "id": "pm:polymarket:1107582:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "US strike on Cuba by December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "1107582",
-     "token_ja": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
-     "token_nein": "55782999195478978645683058282751482473275270795090145277907596121415418369349",
-     "tick": 0.001,
-     "condition": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/us-strike-on-cuba-by"
-   },
-   "seite": "long",
-   "menge": 220.0,
-   "einstand": 0.9073177272727272,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798398255.6018808,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Sofortiger Verkauf bei bestätigter Invasion oder Anfangszeichen eskalierender US-Militäraktionen.",
-   "entscheidung_id": "dc56dc1cc",
-   "invalidierung": "Offizieller US-Luftangriff auf Kuba bis 31.12.2026 wird bestätigt.",
-   "kurs": null,
-   "wert": 199.61
   }
  ],
- "realisiert": 151.70323344172948,
+ "realisiert": -47.9066665582705,
  "gebuehren": 0.00343,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798448917.566966,
+ "letzter_tick": 1798449817.7449794,
  "auftraege": [
   {
    "id": "a03cdd2",
