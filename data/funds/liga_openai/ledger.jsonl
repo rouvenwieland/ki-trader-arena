@@ -31,3 +31,4 @@
 {"ok": false, "grund": "Einzelposition würde 34.6 % des Vermögens übersteigen (Limit 20 %)", "entscheidung_id": "d89baba91"}
 {"ok": false, "grund": "Einzelposition würde 20.0 % des Vermögens übersteigen (Limit 20 %)", "entscheidung_id": "d6a8f0402"}
 {"ok": false, "grund": "Gesamt-Exposure würde 90 % des Vermögens übersteigen", "entscheidung_id": "d7ce09ce6"}
+{"ok": true, "ts": 1798556995.6638708, "aktion": "teilweise_geschlossen", "fonds_id": "liga_openai", "position_id": "p3fae6f37", "inst_id": "stock:TSLA", "seite": "long", "menge": 1.933, "preis": 387.99057472548213, "einstand": 374.95137909128704, "gebuehr": 0.0, "brutto_pnl": 25.204765160899115, "netto_pnl": 25.204765160899115, "grund": "Agent: Investitionsquote 91% über Limit 90%. Verkauf von ca. 1/3 TSLA Position zur Erhö", "tiefe_stufen": 1, "kategorie": "stock:aktien", "eroeffnet": 1797534503.829275, "entscheidung_id": "d16c4e1f7"}

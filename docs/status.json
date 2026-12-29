@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798556835.128545,
+ "stand": 1798557120.0069904,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -326,8 +326,8 @@
    "rendite_pct": -2.19,
    "equity_eur": 10224.18,
    "max_drawdown_pct": -12.8,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "vorübergehend gestört (Anbieter überlastet) – nächster Versuch beim nächsten Lauf",
+   "modell": "gemini-2.5-flash",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.8,
    "rendite_ki_pct": [
@@ -1218,6 +1218,13 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1798556995.6636524,
+   "fonds": "OpenAI",
+   "instrument": "stock:TSLA",
+   "aktion": "verkaufen",
+   "zuversicht": 0.8
+  },
+  {
    "ts": 1798520848.646077,
    "fonds": "DeepSeek",
    "instrument": "pm:polymarket:7492171:JA",
@@ -1265,13 +1272,6 @@
    "instrument": "pm:polymarket:1107582:NEIN",
    "aktion": "kaufen",
    "zuversicht": 0.91
-  },
-  {
-   "ts": 1798398226.7751188,
-   "fonds": "OpenAI",
-   "instrument": "pm:polymarket:3215013:JA",
-   "aktion": "verkaufen",
-   "zuversicht": 0.7
   }
  ],
  "ereignisse": [

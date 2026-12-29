@@ -265,7 +265,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.26
+    "anteil": 0.27
    },
    "stock:AGG": {
     "inst": {
@@ -276,15 +276,6 @@
     },
     "anteil": 0.15
    },
-   "stock:XLF": {
-    "inst": {
-     "id": "stock:XLF",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLF"
-    },
-    "anteil": 0.08
-   },
    "stock:IWM": {
     "inst": {
      "id": "stock:IWM",
@@ -294,23 +285,14 @@
     },
     "anteil": 0.07
    },
-   "spot:BTC-USD": {
+   "stock:XLF": {
     "inst": {
-     "id": "spot:BTC-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "BTC-USD"
+     "id": "stock:XLF",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "XLF"
     },
-    "anteil": 0.07
-   },
-   "spot:ETH-USD": {
-    "inst": {
-     "id": "spot:ETH-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "ETH-USD"
-    },
-    "anteil": 0.04
+    "anteil": 0.08
    },
    "stock:XLE": {
     "inst": {
@@ -329,10 +311,28 @@
      "symbol": "GLD"
     },
     "anteil": 0.04
+   },
+   "spot:BTC-USD": {
+    "inst": {
+     "id": "spot:BTC-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "BTC-USD"
+    },
+    "anteil": 0.07
+   },
+   "spot:ETH-USD": {
+    "inst": {
+     "id": "spot:ETH-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "ETH-USD"
+    },
+    "anteil": 0.05
    }
   },
   "schwelle_pp": 3.0,
-  "seit": 1798470738.4599442,
-  "entscheidung_id": "d9f42ff3c"
+  "seit": 1798556851.4580054,
+  "entscheidung_id": "dfe662073"
  }
 }

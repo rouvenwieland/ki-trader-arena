@@ -2,7 +2,7 @@
  "fonds_id": "liga_openai",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1081.2146123997204,
+ "cash": 1831.2003933440774,
  "positionen": [
   {
    "id": "pc1379564",
@@ -34,7 +34,7 @@
     "symbol": "TSLA"
    },
    "seite": "long",
-   "menge": 5.798784259699506,
+   "menge": 3.865784259699506,
    "einstand": 374.95137909128704,
    "hebel": 1.0,
    "marge": 0.0,
@@ -104,7 +104,7 @@
    "wert": 99.8
   }
  ],
- "realisiert": -47.9066665582705,
+ "realisiert": -22.701901397371387,
  "gebuehren": 0.00343,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
@@ -133,7 +133,7 @@
    }
   },
   "schwelle_pp": 5.0,
-  "seit": 1798298289.9104533,
-  "entscheidung_id": "dc9f95d3d"
+  "seit": 1798556851.4580054,
+  "entscheidung_id": "de090b8db"
  }
 }
