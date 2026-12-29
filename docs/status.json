@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798571378.1043801,
+ "stand": 1798571746.932305,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -326,8 +326,8 @@
    "rendite_pct": -2.37,
    "equity_eur": 10244.6,
    "max_drawdown_pct": -12.8,
-   "status": "vorübergehend gestört (Anbieter überlastet) – nächster Versuch beim nächsten Lauf",
-   "modell": "gemini-2.5-flash",
+   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 36.94,
    "rendite_ki_pct": [
@@ -739,8 +739,8 @@
    "rendite_pct": -9.1,
    "equity_eur": 9562.77,
    "max_drawdown_pct": -14.56,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
-   "modell": "models/nano-banana-pro-preview",
+   "status": "Fehler: Modellfehler: gemini-flash-latest: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota,",
+   "modell": "gemini-flash-latest",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 39.144,
    "rendite_ki_pct": [
@@ -1218,6 +1218,13 @@
  ],
  "letzte_entscheidungen": [
   {
+   "ts": 1798571520.6097553,
+   "fonds": "OpenAI",
+   "instrument": "stock:NVDA",
+   "aktion": "kaufen",
+   "zuversicht": 0.7
+  },
+  {
    "ts": 1798556995.6636524,
    "fonds": "OpenAI",
    "instrument": "stock:TSLA",
@@ -1265,13 +1272,6 @@
    "instrument": "pm:polymarket:3215013:JA",
    "aktion": "kaufen",
    "zuversicht": 0.85
-  },
-  {
-   "ts": 1798398255.4923522,
-   "fonds": "OpenAI",
-   "instrument": "pm:polymarket:1107582:NEIN",
-   "aktion": "kaufen",
-   "zuversicht": 0.91
   }
  ],
  "ereignisse": [
