@@ -90,8 +90,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 736.125,
-   "wert": 2195.17
+   "kurs": 736.28,
+   "wert": 2195.63
   },
   {
    "id": "p1c64b37e",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 48136.805,
-   "wert": 683.12
+   "kurs": 48233.225000000006,
+   "wert": 684.49
   },
   {
    "id": "p994b6370",
@@ -132,8 +132,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 325.64,
-   "wert": 801.17
+   "kurs": 325.745,
+   "wert": 801.43
   },
   {
    "id": "p3b9e74b7",
@@ -449,8 +449,8 @@
    "ausstiegsplan": "Halten bis Abrechnung nach den Wahlen im Mai 2027 oder vorzeitige Gewinnmitnahme bei NEIN-Preis >= 0.88.",
    "entscheidung_id": "dfa01b387",
    "invalidierung": "Lisnard erreicht in mindestens 2 etablierten Instituten (Ifop, Elabe) >=18 % im ersten Wahlgang oder NEIN-Preis fällt unter 0.50.",
-   "kurs": 0.7024999999999999,
-   "wert": 280.8
+   "kurs": 0.7035,
+   "wert": 281.2
   }
  ],
  "realisiert": -348.15420775582515,
@@ -458,7 +458,7 @@
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1798564075.2758648,
+ "letzter_tick": 1798564973.2972684,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

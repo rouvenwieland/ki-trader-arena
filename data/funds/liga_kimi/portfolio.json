@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d3af64508",
-   "kurs": 325.64,
-   "wert": 959.47
+   "kurs": 325.745,
+   "wert": 959.78
   },
   {
    "id": "p3e4bc435",
@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 736.125,
-   "wert": 4465.16
+   "kurs": 736.28,
+   "wert": 4466.1
   },
   {
    "id": "pb315f18b",
@@ -64,8 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 48136.805,
-   "wert": 2641.04
+   "kurs": 48233.225000000006,
+   "wert": 2646.33
   },
   {
    "id": "p5a2259b8",
@@ -119,8 +119,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d3af64508",
-   "kurs": 79.46,
-   "wert": 510.98
+   "kurs": 79.445,
+   "wert": 510.88
   }
  ],
  "realisiert": 3447.581653284715,
@@ -128,7 +128,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798564075.2758648,
+ "letzter_tick": 1798564973.2972684,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {
