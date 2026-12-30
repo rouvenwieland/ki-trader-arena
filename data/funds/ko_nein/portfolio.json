@@ -641,8 +641,8 @@
    "gebuehren": 0.55088,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.997,
-   "wert": 247.75
+   "kurs": 0.9975,
+   "wert": 248.0
   },
   {
    "id": "pa7ff9249",
@@ -1121,7 +1121,7 @@
    "gebuehren": 1.31376,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9875,
+   "kurs": 0.988,
    "wert": 786.83
   },
   {
@@ -1226,6 +1226,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798618444.2635598,
+ "letzter_tick": 1798618566.9146106,
  "kontrolle_bis": 1798616829.1476076
 }
