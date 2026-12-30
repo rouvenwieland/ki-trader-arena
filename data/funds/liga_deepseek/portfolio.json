@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 48239.795,
-   "wert": 722.65,
+   "kurs": 48201.335,
+   "wert": 722.07,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -44,8 +44,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d33c0c3fc",
-   "kurs": 730.25,
-   "wert": 2635.08,
+   "kurs": 729.74,
+   "wert": 2633.52,
    "invalidierung": "SPY-Tagesschluss unter 725 (0,8% unter SMA200) bei VIX über 28"
   },
   {
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d960e1788",
-   "kurs": 62.765,
-   "wert": 599.65
+   "kurs": 62.67,
+   "wert": 598.84
   },
   {
    "id": "pe8c8fb0a",
@@ -87,8 +87,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dda218855",
-   "kurs": 55.513,
-   "wert": 829.99
+   "kurs": 55.43,
+   "wert": 828.86
   },
   {
    "id": "p2b691401",
@@ -108,8 +108,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 95.25,
-   "wert": 1541.31
+   "kurs": 95.215,
+   "wert": 1540.97
   },
   {
    "id": "pa6e34ca3",
@@ -129,8 +129,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "da4b0a09a",
-   "kurs": 262.52,
-   "wert": 686.5
+   "kurs": 262.43,
+   "wert": 686.35
   },
   {
    "id": "p3c4bcade",
@@ -150,8 +150,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 322.395,
-   "wert": 384.59
+   "kurs": 322.25,
+   "wert": 384.47
   },
   {
    "id": "p085ecc7c",
@@ -245,8 +245,8 @@
    "ausstiegsplan": "Halten bis 15.01.2027; Verkauf bei Prämie +50% (150 USD/Kontrakt) oder ETH unter 1.300; Notverkauf wenn Prämie unter 55 USD (Theta-Frass).",
    "entscheidung_id": "d738e285e",
    "invalidierung": "ETH-Tagesschluss über 1.650 (über SMA20 1539 und EMA26 1600) → Aufwärtstrend, These tot.",
-   "kurs": 49.040775,
-   "wert": 193.05
+   "kurs": 49.46903400000001,
+   "wert": 196.01
   }
  ],
  "realisiert": -228.82185436929618,
@@ -254,7 +254,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798663806.013786,
+ "letzter_tick": 1798664706.3692722,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
