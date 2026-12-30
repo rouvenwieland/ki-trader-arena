@@ -2,33 +2,52 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 5402.391164554165,
+ "cash": 4463.216890192738,
  "positionen": [
   {
-   "id": "pd4451be9",
+   "id": "p18b2d73e",
    "inst": {
-    "id": "spot:ADA-USD",
+    "id": "spot:XRP-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "ADA-USD"
+    "symbol": "XRP-USD"
    },
    "seite": "long",
-   "menge": 14381.251622957396,
-   "einstand": 0.12302657124321127,
+   "menge": 2019.8631768150726,
+   "einstand": 0.7511502,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1798503277.6136065,
-   "gebuehren": 10.615656464149895,
+   "eroeffnet": 1798589387.020586,
+   "gebuehren": 9.103323775423663,
    "funding": 0.0,
-   "kurs": 0.122555,
-   "wert": 1762.28
+   "kurs": 0.75095,
+   "wert": 1516.72
+  },
+  {
+   "id": "p8349bffa",
+   "inst": {
+    "id": "spot:DOGE-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "DOGE-USD"
+   },
+   "seite": "long",
+   "menge": 25133.19017550587,
+   "einstand": 0.04635927,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798589387.020586,
+   "gebuehren": 6.990938095845745,
+   "funding": 0.0,
+   "kurs": 0.046340000000000006,
+   "wert": 1164.42
   }
  ],
- "realisiert": -2700.93320949139,
- "gebuehren": 2605.50877929759,
+ "realisiert": -2710.9123207949615,
+ "gebuehren": 2632.222539957922,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798588486.4236841,
- "letzter_tag": "2026-12-29"
+ "letzter_tick": 1798589387.020586,
+ "letzter_tag": "2026-12-30"
 }
