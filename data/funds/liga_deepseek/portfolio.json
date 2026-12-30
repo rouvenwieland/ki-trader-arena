@@ -258,60 +258,6 @@
  "auftraege": [],
  "rebalancing": {
   "ziele": {
-   "stock:SPY": {
-    "inst": {
-     "id": "stock:SPY",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "SPY"
-    },
-    "anteil": 0.27
-   },
-   "stock:AGG": {
-    "inst": {
-     "id": "stock:AGG",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "AGG"
-    },
-    "anteil": 0.15
-   },
-   "stock:IWM": {
-    "inst": {
-     "id": "stock:IWM",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "IWM"
-    },
-    "anteil": 0.07
-   },
-   "stock:XLF": {
-    "inst": {
-     "id": "stock:XLF",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLF"
-    },
-    "anteil": 0.08
-   },
-   "stock:XLE": {
-    "inst": {
-     "id": "stock:XLE",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLE"
-    },
-    "anteil": 0.06
-   },
-   "stock:GLD": {
-    "inst": {
-     "id": "stock:GLD",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "GLD"
-    },
-    "anteil": 0.04
-   },
    "spot:BTC-USD": {
     "inst": {
      "id": "spot:BTC-USD",
@@ -329,10 +275,64 @@
      "symbol": "ETH-USD"
     },
     "anteil": 0.05
+   },
+   "stock:SPY": {
+    "inst": {
+     "id": "stock:SPY",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "SPY"
+    },
+    "anteil": 0.3
+   },
+   "stock:AGG": {
+    "inst": {
+     "id": "stock:AGG",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "AGG"
+    },
+    "anteil": 0.17
+   },
+   "stock:XLF": {
+    "inst": {
+     "id": "stock:XLF",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "XLF"
+    },
+    "anteil": 0.09
+   },
+   "stock:XLE": {
+    "inst": {
+     "id": "stock:XLE",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "XLE"
+    },
+    "anteil": 0.06
+   },
+   "stock:IWM": {
+    "inst": {
+     "id": "stock:IWM",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "IWM"
+    },
+    "anteil": 0.07
+   },
+   "stock:GLD": {
+    "inst": {
+     "id": "stock:GLD",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "GLD"
+    },
+    "anteil": 0.04
    }
   },
-  "schwelle_pp": 3.0,
-  "seit": 1798556851.4580054,
-  "entscheidung_id": "dfe662073"
+  "schwelle_pp": 5.0,
+  "seit": 1798616829.1476076,
+  "entscheidung_id": "db8da58b2"
  }
 }
