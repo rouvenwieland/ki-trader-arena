@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d3af64508",
-   "kurs": 327.859,
-   "wert": 966.01
+   "kurs": 327.525,
+   "wert": 965.03
   },
   {
    "id": "p3e4bc435",
@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 720.91,
-   "wert": 4372.87
+   "kurs": 720.85,
+   "wert": 4372.51
   },
   {
    "id": "pb315f18b",
@@ -64,8 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 49015.455,
-   "wert": 2689.25
+   "kurs": 49212.024999999994,
+   "wert": 2700.03
   },
   {
    "id": "p5a2259b8",
@@ -98,8 +98,8 @@
    "ausstiegsplan": "Halten bis 31.12. oder verkaufen bei JA ≥65¢ (Halbzeit-Hoch). Teilverkauf bei klarer Stabilisierung des Weißen Hauses hinter Hegseth.",
    "entscheidung_id": "db3939865",
    "invalidierung": "Konkrete, glaubwürdige Meldung, dass Hegseth explizit bestätigt bleibt (z. B. WH-Terminplan bis Q1 2027) oder Beruhigung der Berichterstattung über ≥2 Wochen.",
-   "kurs": 0.0025,
-   "wert": 1.4
+   "kurs": 0.0015,
+   "wert": 0.7
   },
   {
    "id": "p5a6a2ac6",
@@ -119,8 +119,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d3af64508",
-   "kurs": 78.175,
-   "wert": 502.72
+   "kurs": 78.18,
+   "wert": 502.75
   }
  ],
  "realisiert": 3447.581653284715,
@@ -128,7 +128,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798737154.7981277,
+ "letzter_tick": 1798738054.866413,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {

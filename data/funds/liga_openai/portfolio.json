@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dca86bf0d",
-   "kurs": 720.91,
-   "wert": 4518.38
+   "kurs": 720.85,
+   "wert": 4518.0
   },
   {
    "id": "p3fae6f37",
@@ -45,8 +45,8 @@
    "ausstiegsplan": "Stop Loss bei Bruch unter ca. 350 USD, Ziel erst mal moderat, technisches Momentum beobachten, Risiko ca. 7 % Verlust auf diese Position",
    "entscheidung_id": "d0553c89a",
    "invalidierung": "Kurs fällt deutlich unter 350 USD, Bruch Aufwärtstrend",
-   "kurs": 387.395,
-   "wert": 1497.39
+   "kurs": 388.945,
+   "wert": 1503.38
   },
   {
    "id": "p31d31f3f",
@@ -66,8 +66,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d53561c25",
-   "kurs": 659.31,
-   "wert": 3276.86
+   "kurs": 659.45,
+   "wert": 3277.55
   },
   {
    "id": "p64a99018",
@@ -109,7 +109,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798737154.7981277,
+ "letzter_tick": 1798738054.866413,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
