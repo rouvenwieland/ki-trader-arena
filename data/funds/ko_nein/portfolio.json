@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1107.1043092732857,
+ "cash": 1301.1043092732857,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -33,7 +33,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.995,
+   "kurs": 0.9955,
    "wert": 171.62
   },
   {
@@ -129,8 +129,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7044999999999999,
-   "wert": 145.02
+   "kurs": 0.7075,
+   "wert": 145.44
   },
   {
    "id": "p21e9c816",
@@ -289,40 +289,8 @@
    "gebuehren": 1.73366,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 208.79
-  },
-  {
-   "id": "pff668a53",
-   "inst": {
-    "id": "pm:polymarket:6070855:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the 10-year Treasury yield hit 5.3% before 2027?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "6070855",
-     "token_ja": "50916940167452423230111583416637354596299099392796523512349392426299850287396",
-     "token_nein": "49270913377696383856103854725377909449601214695763676313064060056447829465329",
-     "tick": 0.01,
-     "condition": "0xba7cafaad7a16eb6f9df2905bd063b2ce8ef271a0b7e9a2c0354a38c930ebf73",
-     "gebuehr_rate": 0.05,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-the-10-year-treasury-yield-hit-5pt3-before-2027-readd"
-   },
-   "seite": "long",
-   "menge": 194.0,
-   "einstand": 0.8523242268041237,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793986016.7586799,
-   "gebuehren": 1.22092,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 193.81
+   "kurs": null,
+   "wert": 165.11
   },
   {
    "id": "pf5e1aa21",
@@ -833,8 +801,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9915,
-   "wert": 282.44
+   "kurs": 0.9924999999999999,
+   "wert": 282.72
   },
   {
    "id": "p156d7258",
@@ -929,8 +897,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.993,
-   "wert": 300.27
+   "kurs": 0.979,
+   "wert": 292.09
   },
   {
    "id": "pdf38ad89",
@@ -993,7 +961,7 @@
    "gebuehren": 0.96462,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.002,
+   "kurs": 0.0015,
    "wert": 0.4
   },
   {
@@ -1157,11 +1125,11 @@
    "wert": 176.65
   }
  ],
- "realisiert": -3703.4245300000002,
+ "realisiert": -3674.77543,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798752571.49094,
+ "letzter_tick": 1798753472.3021023,
  "kontrolle_bis": 1798743744.5294812
 }
