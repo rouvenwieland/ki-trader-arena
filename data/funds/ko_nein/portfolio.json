@@ -257,8 +257,8 @@
    "gebuehren": 5.66986,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.10500000000000001,
-   "wert": 54.2
+   "kurs": 0.105,
+   "wert": 48.78
   },
   {
    "id": "p0abe393e",
@@ -353,8 +353,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.011,
-   "wert": 2.23
+   "kurs": 0.01,
+   "wert": 1.85
   },
   {
    "id": "p52f9b70e",
@@ -833,7 +833,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9904999999999999,
+   "kurs": 0.991,
    "wert": 282.15
   },
   {
@@ -897,8 +897,8 @@
    "gebuehren": 1.68822,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.855,
-   "wert": 176.8
+   "kurs": 0.865,
+   "wert": 178.88
   },
   {
    "id": "p1cc607d1",
@@ -929,7 +929,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.982,
+   "kurs": 0.988,
    "wert": 297.24
   },
   {
@@ -963,38 +963,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.999,
    "wert": 167.83
-  },
-  {
-   "id": "p27ecaad7",
-   "inst": {
-    "id": "pm:polymarket:1105744:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "1105744",
-     "token_ja": "37090128566507509913630589460372620352013766554886380785463533062224343545231",
-     "token_nein": "21527446005162722668702146847806837944786417986794925592709069062391666573103",
-     "tick": 0.001,
-     "condition": "0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/venezuela-leader-end-of-2026"
-   },
-   "seite": "long",
-   "menge": 2492.0,
-   "einstand": 0.0665233507223114,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797189241.674352,
-   "gebuehren": 1.54748,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 165.78
   },
   {
    "id": "p7824b8de",
@@ -1189,11 +1157,11 @@
    "wert": 176.65
   }
  ],
- "realisiert": -3537.64834,
+ "realisiert": -3703.4245300000002,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798748071.1714768,
+ "letzter_tick": 1798748971.015948,
  "kontrolle_bis": 1798743744.5294812
 }
