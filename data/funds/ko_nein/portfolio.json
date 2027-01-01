@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 5020.104309273285,
+ "cash": 5323.104309273285,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -517,38 +517,6 @@
    "wert": 185.12
   },
   {
-   "id": "p1cc607d1",
-   "inst": {
-    "id": "pm:polymarket:3128768:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Iran full airspace closure by December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "3128768",
-     "token_ja": "29437165757872171455593111483309548889820974982069052877568301892400345063381",
-     "token_nein": "38920824596940566520627325808924938453425845390003657036912369412019539683738",
-     "tick": 0.01,
-     "condition": "0x506a2f7a1aae43e74f04d412afdc5982f669c7274c26463da72c23b28b2a6004",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
-   },
-   "seite": "long",
-   "menge": 303.0,
-   "einstand": 0.550990099009901,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797088629.2047613,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 302.7
-  },
-  {
    "id": "p7824b8de",
    "inst": {
     "id": "pm:polymarket:678414:NEIN",
@@ -645,11 +613,11 @@
    "wert": 166.67
   }
  ],
- "realisiert": -2452.94416,
+ "realisiert": -2316.89416,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798805987.8621247,
+ "letzter_tick": 1798806888.268322,
  "kontrolle_bis": 1798743744.5294812
 }
