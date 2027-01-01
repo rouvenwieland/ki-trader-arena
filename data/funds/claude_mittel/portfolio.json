@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2695.6109185758064,
+ "cash": 2817.6109185758064,
  "positionen": [
   {
    "id": "pb60e44cc",
@@ -106,8 +106,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 49228.625,
-   "wert": 1391.48
+   "kurs": 49322.695,
+   "wert": 1394.14
   },
   {
    "id": "pe3015b77",
@@ -127,8 +127,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1594.115,
-   "wert": 361.78
+   "kurs": 1597.3850000000002,
+   "wert": 362.53
   },
   {
    "id": "p1ad6082a",
@@ -198,34 +198,6 @@
    "wert": 427.57
   },
   {
-   "id": "pac09f469",
-   "inst": {
-    "id": "pm:manifold:zEuhZdCOtQ:NEIN",
-    "art": "pm",
-    "venue": "manifold",
-    "ergebnis": "NEIN",
-    "frage": "Will Anthropic's market cap on the day of their IPO be above 2 trillion?",
-    "schliesst": 1830297540.0,
-    "ref": {
-     "id": "zEuhZdCOtQ"
-    },
-    "url": "https://manifold.markets/BenAybar/will-anthropics-market-cap-on-the-o"
-   },
-   "seite": "long",
-   "menge": 122.0,
-   "einstand": 0.775008599777101,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794330401.0058858,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Auflösung; Verkauf bei NEIN-Bid ≥0.93; neu bewerten bei IPO-Preis ≥$90 oder Spanne angehoben.",
-   "entscheidung_id": "d9f975d34",
-   "invalidierung": "IPO-Preisspanne auf ≥$95 angehoben oder Pricing >$90 am 18.11.",
-   "kurs": 0.9900000224366032,
-   "wert": 120.78
-  },
-  {
    "id": "p16c2ebae",
    "inst": {
     "id": "pm:manifold:6gZRoSBRfQ4xyS9MQvu0:JA",
@@ -254,12 +226,12 @@
    "wert": 58.07
   }
  ],
- "realisiert": -174.93950665829504,
+ "realisiert": -147.49055583110137,
  "gebuehren": 68.52793090580653,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798760671.656661,
+ "letzter_tick": 1798761572.0684526,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

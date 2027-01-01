@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel_rm",
  "waehrung": "USD",
  "start_kapital": 11156.327353966788,
- "cash": 2457.404806273734,
+ "cash": 2495.404806273734,
  "positionen": [
   {
    "id": "pe8186cc2",
@@ -111,8 +111,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 49228.625,
-   "wert": 698.61
+   "kurs": 49322.695,
+   "wert": 699.95
   },
   {
    "id": "p994b6370",
@@ -199,8 +199,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": null,
-   "wert": 98.0
+   "kurs": 0.0015,
+   "wert": 0.2
   },
   {
    "id": "p6edb4531",
@@ -361,34 +361,6 @@
    "wert": 308.7
   },
   {
-   "id": "p51c17729",
-   "inst": {
-    "id": "pm:manifold:zEuhZdCOtQ:NEIN",
-    "art": "pm",
-    "venue": "manifold",
-    "ergebnis": "NEIN",
-    "frage": "Will Anthropic's market cap on the day of their IPO be above 2 trillion?",
-    "schliesst": 1830297540.0,
-    "ref": {
-     "id": "zEuhZdCOtQ"
-    },
-    "url": "https://manifold.markets/BenAybar/will-anthropics-market-cap-on-the-o"
-   },
-   "seite": "long",
-   "menge": 38.0,
-   "einstand": 0.7874160463437331,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794337740.4413974,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Tag-1-Schluss 19.11.; Verkauf, falls Preisfestsetzung ≥$90 oder JA-Preis >0.40.",
-   "entscheidung_id": "da86d3e2a",
-   "invalidierung": "IPO-Preis über Spanne (≥$85) oder Nachrichten, dass Marktkap FD-basiert >2 Bio bei $111 gezählt wird und Orderbuch-Hype.",
-   "kurs": 0.9900000224366032,
-   "wert": 37.62
-  },
-  {
    "id": "pf5130da4",
    "inst": {
     "id": "pm:manifold:nyQhnCP069:NEIN",
@@ -453,12 +425,12 @@
    "wert": 283.2
   }
  ],
- "realisiert": -348.15420775582515,
+ "realisiert": -340.076017516887,
  "gebuehren": 64.11087633920157,
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1798760671.656661,
+ "letzter_tick": 1798761572.0684526,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
