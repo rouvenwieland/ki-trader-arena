@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 2817.6109185758064,
+ "cash": 3245.6109185758064,
  "positionen": [
   {
    "id": "pb60e44cc",
@@ -106,8 +106,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 49322.695,
-   "wert": 1394.14
+   "kurs": 49369.315,
+   "wert": 1395.46
   },
   {
    "id": "pe3015b77",
@@ -127,8 +127,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1597.3850000000002,
-   "wert": 362.53
+   "kurs": 1601.42,
+   "wert": 363.44
   },
   {
    "id": "p1ad6082a",
@@ -164,40 +164,6 @@
    "wert": 123.0
   },
   {
-   "id": "pc680e88c",
-   "inst": {
-    "id": "pm:polymarket:676739:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "676739",
-     "token_ja": "11876606915924142133615854761923277060697657209957870741155164849437788272266",
-     "token_nein": "114033095271617070714983865791504478906266507670567428753203001241312040895286",
-     "tick": 0.01,
-     "condition": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244"
-   },
-   "seite": "long",
-   "menge": 428.0,
-   "einstand": 0.6913373831775701,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793891905.741461,
-   "gebuehren": 3.65324,
-   "funding": 0.0,
-   "ausstiegsplan": "Gewinn mitnehmen bei NEIN-Bid ≥0.78 (=P). Nach NVDA-Earnings neu rechnen. Sonst halten bis 31.12.",
-   "entscheidung_id": "d1fa25bbb",
-   "invalidierung": "NVDA-Marktkapitalisierung innerhalb 5 % von Apple (z. B. NVDA ≥200 bei AAPL ~349) nach den Earnings, oder NVDA-JA ≥0.45.",
-   "kurs": 0.999,
-   "wert": 427.57
-  },
-  {
    "id": "p16c2ebae",
    "inst": {
     "id": "pm:manifold:6gZRoSBRfQ4xyS9MQvu0:JA",
@@ -226,12 +192,12 @@
    "wert": 58.07
   }
  ],
- "realisiert": -147.49055583110137,
+ "realisiert": -15.382955831101384,
  "gebuehren": 68.52793090580653,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798761572.0684526,
+ "letzter_tick": 1798762472.3848279,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

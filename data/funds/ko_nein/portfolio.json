@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1510.1043092732857,
+ "cash": 1858.1043092732857,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -35,38 +35,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.995,
    "wert": 171.62
-  },
-  {
-   "id": "p881190c3",
-   "inst": {
-    "id": "pm:polymarket:676739:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "676739",
-     "token_ja": "11876606915924142133615854761923277060697657209957870741155164849437788272266",
-     "token_nein": "114033095271617070714983865791504478906266507670567428753203001241312040895286",
-     "tick": 0.01,
-     "condition": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244"
-   },
-   "seite": "long",
-   "menge": 348.0,
-   "einstand": 0.48,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793388223.4797468,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 347.65
   },
   {
    "id": "p1f028824",
@@ -129,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7084999999999999,
-   "wert": 145.85
+   "kurs": 0.708,
+   "wert": 145.64
   },
   {
    "id": "p21e9c816",
@@ -257,8 +225,8 @@
    "gebuehren": 5.66986,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.095,
-   "wert": 48.78
+   "kurs": 0.09,
+   "wert": 43.36
   },
   {
    "id": "p52f9b70e",
@@ -641,8 +609,8 @@
    "gebuehren": 0.53422,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.998,
-   "wert": 244.51
+   "kurs": 0.999,
+   "wert": 244.75
   },
   {
    "id": "p58d049a1",
@@ -737,8 +705,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.994,
-   "wert": 283.0
+   "kurs": 0.9944999999999999,
+   "wert": 283.29
   },
   {
    "id": "p156d7258",
@@ -833,8 +801,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9764999999999999,
-   "wert": 293.3
+   "kurs": 0.9724999999999999,
+   "wert": 290.88
   },
   {
    "id": "pdf38ad89",
@@ -1057,15 +1025,15 @@
    "gebuehren": 0.09983,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.997,
-   "wert": 176.47
+   "kurs": 0.999,
+   "wert": 176.82
   }
  ],
- "realisiert": -3797.83543,
+ "realisiert": -3616.87543,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798761572.0684526,
+ "letzter_tick": 1798762472.3848279,
  "kontrolle_bis": 1798743744.5294812
 }

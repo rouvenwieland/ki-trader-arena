@@ -2,76 +2,8 @@
  "fonds_id": "claude_mittel_rm",
  "waehrung": "USD",
  "start_kapital": 11156.327353966788,
- "cash": 2495.404806273734,
+ "cash": 4390.404806273734,
  "positionen": [
-  {
-   "id": "pe8186cc2",
-   "inst": {
-    "id": "pm:polymarket:676739:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "676739",
-     "token_ja": "11876606915924142133615854761923277060697657209957870741155164849437788272266",
-     "token_nein": "114033095271617070714983865791504478906266507670567428753203001241312040895286",
-     "tick": 0.01,
-     "condition": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/largest-company-end-of-december-2026"
-   },
-   "seite": "long",
-   "menge": 559.0,
-   "einstand": 0.5,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793383950.942459,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 31.12.; vorzeitig verkaufen, wenn NEIN-Preis auf ≥0.62 steigt (Gewinn mitnehmen) oder unter 0.38 fällt.",
-   "entscheidung_id": "dbf84bba3",
-   "invalidierung": "NVDA schließt wieder dauerhaft über Apple-Marktkap (NVDA >~210 bei AAPL ~343) oder starke NVDA-Zahlen mit Rally >8%; dann neu bewerten/verkaufen.",
-   "kurs": 0.999,
-   "wert": 558.44
-  },
-  {
-   "id": "pbb4d5e0c",
-   "inst": {
-    "id": "pm:polymarket:676741:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Will Apple be the largest company in the world by market cap on December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "676741",
-     "token_ja": "9875273331604434310973374077817381730908757452538191940842519381772366848",
-     "token_nein": "102723918081644490126383882876216056971015484595406893020273651317068912986031",
-     "tick": 0.001,
-     "condition": "0x55a5a4b50b7947482e95af8f638fa0b8d9a46740c5cd04c6799443e83565176a",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291"
-   },
-   "seite": "long",
-   "menge": 1336.0,
-   "einstand": 0.5592198128742516,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793451981.8068187,
-   "gebuehren": 8.04412,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis 31.12.; Gewinnmitnahme ≥0,93 oder Neubewertung nach NVDA-Earnings 17./19.11.",
-   "entscheidung_id": "dce9924e1",
-   "invalidierung": "NVDA-Marktkap > Apple −10 % (NVDA >~210 bei Apple ~355) oder Apple −20 % binnen Tagen",
-   "kurs": 0.999,
-   "wert": 1334.66
-  },
   {
    "id": "pea9d23a3",
    "inst": {
@@ -111,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 49322.695,
-   "wert": 699.95
+   "kurs": 49369.315,
+   "wert": 700.61
   },
   {
    "id": "p994b6370",
@@ -199,8 +131,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.",
    "entscheidung_id": "de2fc5d7b",
    "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": 0.0015,
-   "wert": 0.2
+   "kurs": null,
+   "wert": 98.0
   },
   {
    "id": "p6edb4531",
@@ -421,16 +353,16 @@
    "ausstiegsplan": "Halten bis Abrechnung nach den Wahlen im Mai 2027 oder vorzeitige Gewinnmitnahme bei NEIN-Preis >= 0.88.",
    "entscheidung_id": "dfa01b387",
    "invalidierung": "Lisnard erreicht in mindestens 2 etablierten Instituten (Ifop, Elabe) >=18 % im ersten Wahlgang oder NEIN-Preis fällt unter 0.50.",
-   "kurs": 0.7084999999999999,
-   "wert": 283.2
+   "kurs": 0.708,
+   "wert": 282.8
   }
  ],
- "realisiert": -340.076017516887,
+ "realisiert": 528.3063124831128,
  "gebuehren": 64.11087633920157,
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1798761572.0684526,
+ "letzter_tick": 1798762472.3848279,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

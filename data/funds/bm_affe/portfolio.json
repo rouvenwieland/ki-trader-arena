@@ -2,71 +2,33 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1624.7812100657507,
+ "cash": 5625.132445216044,
  "positionen": [
   {
-   "id": "p8449d914",
+   "id": "p04247449",
    "inst": {
-    "id": "spot:XRP-USD",
+    "id": "spot:BTC-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "XRP-USD"
+    "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 2177.5905087712645,
-   "einstand": 0.7554233744108494,
+   "menge": 0.027459683850586225,
+   "einstand": 49384.43426168353,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1798675622.5806801,
-   "gebuehren": 9.870016621326162,
+   "eroeffnet": 1798762472.3848279,
+   "gebuehren": 8.13648571179533,
    "funding": 0.0,
-   "kurs": 0.7386,
-   "wert": 1608.15
-  },
-  {
-   "id": "pbea9cc61",
-   "inst": {
-    "id": "spot:ADA-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "ADA-USD"
-   },
-   "seite": "long",
-   "menge": 13972.688824890927,
-   "einstand": 0.12644907453806384,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798675622.5806801,
-   "gebuehren": 10.601001424294827,
-   "funding": 0.0,
-   "kurs": 0.12453,
-   "wert": 1739.88
-  },
-  {
-   "id": "p76f8e94f",
-   "inst": {
-    "id": "spot:AVAX-USD",
-    "art": "spot",
-    "venue": "coinbase",
-    "symbol": "AVAX-USD"
-   },
-   "seite": "long",
-   "menge": 370.092530549504,
-   "einstand": 5.622451880567061,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798675622.5806801,
-   "gebuehren": 12.484964666231287,
-   "funding": 0.0,
-   "kurs": 5.502000000000001,
-   "wert": 2035.88
+   "kurs": 49372.115,
+   "wert": 1355.67
   }
  ],
- "realisiert": -2706.1052114462855,
- "gebuehren": 2681.3989497596754,
+ "realisiert": -2834.200323927021,
+ "gebuehren": 2721.917137721942,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798761572.0684526,
- "letzter_tag": "2026-12-31"
+ "letzter_tick": 1798762472.3848279,
+ "letzter_tag": "2027-01-01"
 }
