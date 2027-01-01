@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 1858.1043092732857,
+ "cash": 3044.1043092732857,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -289,8 +289,8 @@
    "gebuehren": 3.9984,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.095,
-   "wert": 28.8
+   "kurs": 0.08499999999999999,
+   "wert": 25.6
   },
   {
    "id": "p766850e1",
@@ -353,8 +353,8 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.989,
-   "wert": 165.98
+   "kurs": 0.9895,
+   "wert": 166.15
   },
   {
    "id": "pe3de2c63",
@@ -801,8 +801,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.997,
-   "wert": 302.09
+   "kurs": 0.9984999999999999,
+   "wert": 302.39
   },
   {
    "id": "pdf38ad89",
@@ -865,8 +865,8 @@
    "gebuehren": 0.96462,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.002,
-   "wert": 0.4
+   "kurs": 0.0025,
+   "wert": 0.79
   },
   {
    "id": "pab7cd2ec",
@@ -901,70 +901,6 @@
    "wert": 274.73
   },
   {
-   "id": "p33ab2509",
-   "inst": {
-    "id": "pm:polymarket:7612069:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $42,500 in December?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "7612069",
-     "token_ja": "493427951847848914091377238159270178081748004350930948614687775202320842752",
-     "token_nein": "493427951847848914091377238159270178081748004350930948614687775202320842753",
-     "tick": 0.001,
-     "condition": "0x01174533f06c398e5b29b4be316005326d000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026"
-   },
-   "seite": "long",
-   "menge": 798.0,
-   "einstand": 0.2078210401002506,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797321555.3544416,
-   "gebuehren": 1.31376,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 165.84
-  },
-  {
-   "id": "pb8b2e317",
-   "inst": {
-    "id": "pm:polymarket:7612073:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $35,000 in December?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "7612073",
-     "token_ja": "820268721759953754389809845482326773022607947044096323856694830787127672832",
-     "token_nein": "820268721759953754389809845482326773022607947044096323856694830787127672833",
-     "tick": 0.01,
-     "condition": "0x01d04171e1330e36fb862e33407de15ce4000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026"
-   },
-   "seite": "long",
-   "menge": 211.0,
-   "einstand": 0.79,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797321555.3544416,
-   "gebuehren": 0.35005,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.69
-  },
-  {
    "id": "p7854369a",
    "inst": {
     "id": "pm:polymarket:2243300:NEIN",
@@ -995,45 +931,13 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.9984999999999999,
    "wert": 166.67
-  },
-  {
-   "id": "p726dc57c",
-   "inst": {
-    "id": "pm:polymarket:7612074:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $32,500 in December?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "7612074",
-     "token_ja": "534827529550682939040673423179602341827117918612352109038369208281669304320",
-     "token_nein": "534827529550682939040673423179602341827117918612352109038369208281669304321",
-     "tick": 0.01,
-     "condition": "0x012eb39f9f25571de1be714144a69c31f6000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026"
-   },
-   "seite": "long",
-   "menge": 177.0,
-   "einstand": 0.94,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797534984.067595,
-   "gebuehren": 0.09983,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.38
   }
  ],
- "realisiert": -3616.87543,
+ "realisiert": -2929.7866200000003,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798780587.424658,
+ "letzter_tick": 1798781487.3459067,
  "kontrolle_bis": 1798743744.5294812
 }
