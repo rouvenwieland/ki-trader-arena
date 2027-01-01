@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 4320.633779273286,
+ "cash": 3986.7592792732853,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -641,8 +641,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.22999999999999998,
-   "wert": 175.12
+   "kurs": 0.245,
+   "wert": 191.04
   },
   {
    "id": "pafb3dfdc",
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.28,
-   "wert": 205.2
+   "kurs": 0.29000000000000004,
+   "wert": 212.8
   },
   {
    "id": "p688310f5",
@@ -705,8 +705,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.545,
-   "wert": 187.92
+   "kurs": 0.535,
+   "wert": 184.44
   },
   {
    "id": "p8162bea8",
@@ -737,8 +737,8 @@
    "gebuehren": 0.73181,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.555,
-   "wert": 163.35
+   "kurs": 0.565,
+   "wert": 166.32
   },
   {
    "id": "p194ac7a9",
@@ -801,15 +801,79 @@
    "gebuehren": 1.62632,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.033,
-   "wert": 62.4
+   "kurs": 0.013,
+   "wert": 98.05
+  },
+  {
+   "id": "p8ec226b1",
+   "inst": {
+    "id": "pm:polymarket:7978155:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
+    "schliesst": 1798822800.0,
+    "ref": {
+     "id": "7978155",
+     "token_ja": "1146797849121373603098230464159456861435410897779097544800021891541094109440",
+     "token_nein": "1146797849121373603098230464159456861435410897779097544800021891541094109441",
+     "tick": 0.001,
+     "condition": "0x028910885b060c71123e8389bda0b97e0c001e00000000000000000000001100",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/elon-musk-of-tweets-december-25-january-1-2027"
+   },
+   "seite": "long",
+   "menge": 475.0,
+   "einstand": 0.35005010526315783,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798817687.8126166,
+   "gebuehren": 1.0807,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.3825,
+   "wert": 78.38
+  },
+  {
+   "id": "p59af9ca6",
+   "inst": {
+    "id": "pm:polymarket:1633611:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will China invade Taiwan by December 31, 2027?",
+    "schliesst": 1830315540.0,
+    "ref": {
+     "id": "1633611",
+     "token_ja": "99308764485765552888542373236405354280486342174935314281037215048612491168324",
+     "token_nein": "32952048155093419718055060819712841482842350791391116195205201413217889733414",
+     "tick": 0.01,
+     "condition": "0xe6d5e5da83874cd82c9b651a8a5d4fc541a800a295fb62e85124b4f5a04a4b7d",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1
+    },
+    "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
+   },
+   "seite": "long",
+   "menge": 181.0,
+   "einstand": 0.92,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798817687.8126166,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.915,
+   "wert": 164.71
   }
  ],
  "realisiert": -2316.89416,
- "gebuehren": 365.96779999999984,
+ "gebuehren": 367.0484999999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798816787.608791,
- "kontrolle_bis": 1798815975.6302943
+ "letzter_tick": 1798817687.8126166,
+ "kontrolle_bis": 1798815975.6312943
 }
