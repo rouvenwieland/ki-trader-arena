@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 3986.7592792732853,
+ "cash": 4163.759279273285,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -163,38 +163,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.07500000000000001,
    "wert": 37.94
-  },
-  {
-   "id": "p52f9b70e",
-   "inst": {
-    "id": "pm:polymarket:2126461:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Crude Oil reach a new all-time high by December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "2126461",
-     "token_ja": "89220876555191016916241799318314090743516702009053928118059298766028257434413",
-     "token_nein": "5513378025159191337704316460710043026668901636204511402381351948151562535480",
-     "tick": 0.01,
-     "condition": "0x8a5c0b5fc339f2dbaf584def66bcf8bff94d91f0250562e452782fed3d18f821",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/crude-oil-all-time-high-by"
-   },
-   "seite": "long",
-   "menge": 177.0,
-   "einstand": 0.94,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794215784.0313585,
-   "gebuehren": 0.39931,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 176.82
   },
   {
    "id": "p88372306",
@@ -641,7 +609,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.255,
+   "kurs": 0.26,
    "wert": 199.0
   },
   {
@@ -673,7 +641,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.295,
+   "kurs": 0.305,
    "wert": 220.4
   },
   {
@@ -705,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.535,
-   "wert": 184.44
+   "kurs": 0.545,
+   "wert": 187.92
   },
   {
    "id": "p8162bea8",
@@ -737,8 +705,8 @@
    "gebuehren": 0.73181,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.56,
-   "wert": 163.35
+   "kurs": 0.545,
+   "wert": 160.38
   },
   {
    "id": "p194ac7a9",
@@ -769,7 +737,7 @@
    "gebuehren": 0.14988,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9,
+   "kurs": 0.895,
    "wert": 162.87
   },
   {
@@ -801,8 +769,8 @@
    "gebuehren": 1.62632,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0015,
-   "wert": 8.91
+   "kurs": 0.0025,
+   "wert": 17.83
   },
   {
    "id": "p8ec226b1",
@@ -833,8 +801,8 @@
    "gebuehren": 1.0807,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.16899999999999998,
-   "wert": 74.1
+   "kurs": 0.1145,
+   "wert": 47.98
   },
   {
    "id": "p59af9ca6",
@@ -869,11 +837,11 @@
    "wert": 164.71
   }
  ],
- "realisiert": -2316.89416,
+ "realisiert": -2306.27416,
  "gebuehren": 367.0484999999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798819769.7187428,
+ "letzter_tick": 1798820670.0584981,
  "kontrolle_bis": 1798815975.6312943
 }
