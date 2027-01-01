@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3529.4109185758066,
+ "cash": 3588.4109185758066,
  "positionen": [
   {
    "id": "pb60e44cc",
@@ -106,8 +106,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 47558.685,
-   "wert": 1344.28
+   "kurs": 47652.835,
+   "wert": 1346.94
   },
   {
    "id": "pe3015b77",
@@ -127,44 +127,16 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1563.505,
-   "wert": 354.84
-  },
-  {
-   "id": "p16c2ebae",
-   "inst": {
-    "id": "pm:manifold:6gZRoSBRfQ4xyS9MQvu0:JA",
-    "art": "pm",
-    "venue": "manifold",
-    "ergebnis": "JA",
-    "frage": "Will Apple have a higher market cap than Microsoft at the end of 2026?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "6gZRoSBRfQ4xyS9MQvu0"
-    },
-    "url": "https://manifold.markets/strutheo/will-apple-have-a-higher-market-cap"
-   },
-   "seite": "long",
-   "menge": 59.0,
-   "einstand": 0.8056922475082463,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794416580.807339,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Jahresende; verkaufen bei Bid ≥0,93 oder wenn Lead <12 %.",
-   "entscheidung_id": "dca6a2ef3",
-   "invalidierung": "AAPL-Marktkap. fällt unter 1,15× MSFT-Marktkap. laut companiesmarketcap.",
-   "kurs": 0.9843681572586167,
-   "wert": 58.07
+   "kurs": 1565.79,
+   "wert": 355.35
   }
  ],
- "realisiert": 130.41704416889863,
+ "realisiert": 141.88120156591208,
  "gebuehren": 84.72793090580653,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798839672.459805,
+ "letzter_tick": 1798840573.6135998,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
