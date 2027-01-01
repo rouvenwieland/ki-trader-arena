@@ -272,25 +272,7 @@
      "venue": "yahoo",
      "symbol": "SPY"
     },
-    "anteil": 0.2
-   },
-   "spot:BTC-USD": {
-    "inst": {
-     "id": "spot:BTC-USD",
-     "art": "spot",
-     "venue": "coinbase",
-     "symbol": "BTC-USD"
-    },
-    "anteil": 0.1
-   },
-   "stock:GLD": {
-    "inst": {
-     "id": "stock:GLD",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "GLD"
-    },
-    "anteil": 0.08
+    "anteil": 0.25
    },
    "stock:BIL": {
     "inst": {
@@ -299,11 +281,29 @@
      "venue": "yahoo",
      "symbol": "BIL"
     },
-    "anteil": 0.08
+    "anteil": 0.15
+   },
+   "stock:GLD": {
+    "inst": {
+     "id": "stock:GLD",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "GLD"
+    },
+    "anteil": 0.12
+   },
+   "spot:BTC-USD": {
+    "inst": {
+     "id": "spot:BTC-USD",
+     "art": "spot",
+     "venue": "coinbase",
+     "symbol": "BTC-USD"
+    },
+    "anteil": 0.13
    }
   },
-  "schwelle_pp": 5.0,
-  "seit": 1793977989.3394215,
-  "entscheidung_id": "d0a642430"
+  "schwelle_pp": 4.0,
+  "seit": 1798794283.7977104,
+  "entscheidung_id": "de81fd041"
  }
 }
