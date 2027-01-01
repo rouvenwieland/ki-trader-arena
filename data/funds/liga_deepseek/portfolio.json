@@ -2,7 +2,7 @@
  "fonds_id": "liga_deepseek",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1582.973608917214,
+ "cash": 2332.973608917214,
  "positionen": [
   {
    "id": "p3d319c8e",
@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 49311.055,
-   "wert": 738.7,
+   "kurs": 49288.92,
+   "wert": 738.36,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -154,40 +154,6 @@
    "wert": 389.99
   },
   {
-   "id": "p7efe8c41",
-   "inst": {
-    "id": "pm:polymarket:701504:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "701504",
-     "token_ja": "58908160299895538838177673280060816284346493901538403975218911918392404378292",
-     "token_nein": "44020894143429291435765313920570636537547227867267163638960074550696342100042",
-     "tick": 0.001,
-     "condition": "0xe326d1abf5fb59b82ecfdff3348e75f90561eace327ba1bdc8d38d045ddbe775",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-   },
-   "seite": "long",
-   "menge": 750.0,
-   "einstand": 0.84925648,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796483688.1527176,
-   "gebuehren": 0.96015,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
-   "entscheidung_id": "dd1c6fa92",
-   "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge).",
-   "kurs": null,
-   "wert": 636.94
-  },
-  {
    "id": "pfc977667",
    "inst": {
     "id": "opt:ETH-29JAN27-1400-P",
@@ -211,16 +177,16 @@
    "ausstiegsplan": "Halten bis 15.01.2027; Verkauf bei Prämie +50% (150 USD/Kontrakt) oder ETH unter 1.300; Notverkauf wenn Prämie unter 55 USD (Theta-Frass).",
    "entscheidung_id": "d738e285e",
    "invalidierung": "ETH-Tagesschluss über 1.650 (über SMA20 1539 und EMA26 1600) → Aufwärtstrend, These tot.",
-   "kurs": 38.54795,
-   "wert": 150.35
+   "kurs": 38.476132,
+   "wert": 150.07
   }
  ],
- "realisiert": -627.7217243692961,
+ "realisiert": -514.6640843692961,
  "gebuehren": 272.0334115143011,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798786989.818871,
+ "letzter_tick": 1798787889.5814366,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

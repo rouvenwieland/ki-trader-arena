@@ -2,7 +2,7 @@
  "fonds_id": "liga_openai",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 1831.2003933440774,
+ "cash": 1931.2003933440774,
  "positionen": [
   {
    "id": "pc1379564",
@@ -68,48 +68,14 @@
    "entscheidung_id": "d53561c25",
    "kurs": 662.52,
    "wert": 3293.18
-  },
-  {
-   "id": "p64a99018",
-   "inst": {
-    "id": "pm:polymarket:1343219:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $20,000 by December 31, 2026?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "1343219",
-     "token_ja": "59683974246799525831244219921114455736275705032978487912646746315061494194144",
-     "token_nein": "70122788609892424446260879453076905532394571305671141089347818483236318197772",
-     "tick": 0.001,
-     "condition": "0x23fb92bb72604ff35bfe591b5506de47f1bf6632ed55c388baa4843118bf69fc",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-   },
-   "seite": "long",
-   "menge": 100.0,
-   "einstand": 0.9965600000000001,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797866137.6991541,
-   "gebuehren": 0.00343,
-   "funding": 0.0,
-   "ausstiegsplan": "Sofortiger Verkauf, wenn Bitcoin unter 20.000 USD fällt; ansonsten Halt bis Ende 2026; Stop-Loss durch Marktfolge.",
-   "entscheidung_id": "df759c82e",
-   "invalidierung": "Bitcoin fällt deutlich unter 20.000 USD bis Jahresende",
-   "kurs": null,
-   "wert": 99.66
   }
  ],
- "realisiert": -22.701901397371387,
+ "realisiert": -22.357901397371393,
  "gebuehren": 0.00343,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798786989.818871,
+ "letzter_tick": 1798787889.5814366,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

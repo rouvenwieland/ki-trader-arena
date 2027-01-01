@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 3241.1043092732857,
+ "cash": 4226.104309273285,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -99,38 +99,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.7084999999999999,
    "wert": 145.85
-  },
-  {
-   "id": "pc0b8a31d",
-   "inst": {
-    "id": "pm:polymarket:2252540:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Tesla and SpaceX merger officially announced by December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "2252540",
-     "token_ja": "54008746047030401937229622392846672148881831664328316511258982815120785809185",
-     "token_nein": "101711789412405174054428730370251221054106361024009959880641004430966000525926",
-     "tick": 0.01,
-     "condition": "0x85647246dede70416c9c71ea851d87facf4b5efe58c685f4acc5ea94a9487c10",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-december-31"
-   },
-   "seite": "long",
-   "menge": 201.0,
-   "einstand": 0.83,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793460707.6197574,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 200.8
   },
   {
    "id": "pd54b5964",
@@ -517,70 +485,6 @@
    "wert": 238.52
   },
   {
-   "id": "p77d44c54",
-   "inst": {
-    "id": "pm:polymarket:1339769:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $30,000 by December 31, 2026?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "1339769",
-     "token_ja": "32100646597103151520708930825184762124585961199171649862922931416837210460836",
-     "token_nein": "9559276321001818883961104494552484062900112508189583684811819214039169792088",
-     "tick": 0.001,
-     "condition": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-   },
-   "seite": "long",
-   "menge": 174.0,
-   "einstand": 0.959,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796311575.0921717,
-   "gebuehren": 0.06842,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.87
-  },
-  {
-   "id": "pf5fa03a1",
-   "inst": {
-    "id": "pm:polymarket:701503:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "701503",
-     "token_ja": "19830138103155427354579425893303398904208550475895360582465715721785944321950",
-     "token_nein": "106725919441008051918080506395399719013818419425017982342714970506626839446049",
-     "tick": 0.001,
-     "condition": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-   },
-   "seite": "long",
-   "menge": 245.0,
-   "einstand": 0.6787532244897958,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796429768.6305575,
-   "gebuehren": 0.53422,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 166.29
-  },
-  {
    "id": "p58d049a1",
    "inst": {
     "id": "pm:polymarket:1144471:NEIN",
@@ -611,38 +515,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.999,
    "wert": 259.74
-  },
-  {
-   "id": "p19982443",
-   "inst": {
-    "id": "pm:polymarket:701504:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Bitcoin dip to $25,000 by December 31, 2026?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "701504",
-     "token_ja": "58908160299895538838177673280060816284346493901538403975218911918392404378292",
-     "token_nein": "44020894143429291435765313920570636537547227867267163638960074550696342100042",
-     "tick": 0.001,
-     "condition": "0xe326d1abf5fb59b82ecfdff3348e75f90561eace327ba1bdc8d38d045ddbe775",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-   },
-   "seite": "long",
-   "menge": 197.0,
-   "einstand": 0.8479999999999999,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796484160.3860815,
-   "gebuehren": 0.25393,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.06
   },
   {
    "id": "pd5c96588",
@@ -773,38 +645,6 @@
    "wert": 302.7
   },
   {
-   "id": "pdf38ad89",
-   "inst": {
-    "id": "pm:polymarket:663583:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the Iranian regime fall before 2027?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "663583",
-     "token_ja": "10991849228756847439673778874175365458450913336396982752046655649803657501964",
-     "token_nein": "106181075047366745139197108801635573283215248045056329679360376976893016488727",
-     "tick": 0.001,
-     "condition": "0xbb4d51e6364066d92eb6f9b8413dd7193de70966736044463b205834805a1f3b",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-the-end-of-2026"
-   },
-   "seite": "long",
-   "menge": 168.0,
-   "einstand": 0.992,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1797189241.674352,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 167.83
-  },
-  {
    "id": "p7824b8de",
    "inst": {
     "id": "pm:polymarket:678414:NEIN",
@@ -901,11 +741,11 @@
    "wert": 166.67
   }
  ],
- "realisiert": -2898.2666200000003,
+ "realisiert": -2746.96916,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798786989.818871,
+ "letzter_tick": 1798787889.5814366,
  "kontrolle_bis": 1798743744.5294812
 }
