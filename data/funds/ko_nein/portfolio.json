@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 4735.104309273285,
+ "cash": 5020.104309273285,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -453,38 +453,6 @@
    "wert": 238.52
   },
   {
-   "id": "pd5c96588",
-   "inst": {
-    "id": "pm:polymarket:4713962:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Russia military action against an EU country by December 31, 2026?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "4713962",
-     "token_ja": "89545122959011212920997741675079804936499221450180070282016623810377956112511",
-     "token_nein": "51698214404532449352833914053067171075562539196210705780429668172498799481236",
-     "tick": 0.001,
-     "condition": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt"
-   },
-   "seite": "long",
-   "menge": 285.0,
-   "einstand": 0.5863508771929824,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796517837.2206748,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.998,
-   "wert": 284.43
-  },
-  {
    "id": "p156d7258",
    "inst": {
     "id": "pm:polymarket:3215012:NEIN",
@@ -677,11 +645,11 @@
    "wert": 166.67
   }
  ],
- "realisiert": -2570.83416,
+ "realisiert": -2452.94416,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798803288.2839735,
+ "letzter_tick": 1798804188.1648932,
  "kontrolle_bis": 1798743744.5294812
 }
