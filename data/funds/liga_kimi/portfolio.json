@@ -64,42 +64,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "de59ece78",
-   "kurs": 49313.975000000006,
-   "wert": 2705.62
-  },
-  {
-   "id": "p5a2259b8",
-   "inst": {
-    "id": "pm:polymarket:1811265:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Pete Hegseth out as Secretary of Defense by December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "1811265",
-     "token_ja": "21275820052009278915970165572803516066396758597545413537036789986793691057073",
-     "token_nein": "39839649379979262874224474703228993451530996696316314037781119946088999891171",
-     "tick": 0.01,
-     "condition": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31"
-   },
-   "seite": "long",
-   "menge": 698.0,
-   "einstand": 0.41999999999999993,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793978486.9631338,
-   "gebuehren": 6.80131,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis 31.12. oder verkaufen bei JA ≥65¢ (Halbzeit-Hoch). Teilverkauf bei klarer Stabilisierung des Weißen Hauses hinter Hegseth.",
-   "entscheidung_id": "db3939865",
-   "invalidierung": "Konkrete, glaubwürdige Meldung, dass Hegseth explizit bestätigt bleibt (z. B. WH-Terminplan bis Q1 2027) oder Beruhigung der Berichterstattung über ≥2 Wochen.",
-   "kurs": null,
-   "wert": 293.16
+   "kurs": 49311.055,
+   "wert": 2705.46
   },
   {
    "id": "p5a6a2ac6",
@@ -123,12 +89,12 @@
    "wert": 500.3
   }
  ],
- "realisiert": 3447.581653284715,
+ "realisiert": 3154.421653284715,
  "gebuehren": 131.9682416221484,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798786089.7073026,
+ "letzter_tick": 1798786989.818871,
  "rebalancing": {
   "ziele": {
    "stock:SPY": {

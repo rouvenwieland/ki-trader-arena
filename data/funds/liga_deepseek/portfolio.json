@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 49313.975000000006,
-   "wert": 738.74,
+   "kurs": 49311.055,
+   "wert": 738.7,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -154,40 +154,6 @@
    "wert": 389.99
   },
   {
-   "id": "p085ecc7c",
-   "inst": {
-    "id": "pm:polymarket:1339768:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-    "schliesst": 1798779600.0,
-    "ref": {
-     "id": "1339768",
-     "token_ja": "4255890554350661695724949176183233033027635903850796430457642328613772591960",
-     "token_nein": "69924622127743346860742491804606293768199148137604178160078893238641086573607",
-     "tick": 0.001,
-     "condition": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
-   },
-   "seite": "long",
-   "menge": 950.0,
-   "einstand": 0.41989459999999995,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796467179.622195,
-   "gebuehren": 2.02833,
-   "funding": 0.0,
-   "ausstiegsplan": "Teilverkauf bei JA-Bid >=0,45; Rest bis Abrechnung 31.12. halten, wenn BTC unter 45.000 bleibt.",
-   "entscheidung_id": "d52350650",
-   "invalidierung": "BTC-Tagesschluss über 52.000 innerhalb der nächsten 5 Tage, oder DVOL <55 bei gleichzeitig realisierter 20d-Vola <60 — dann ist die 16%-Fallstrecke in der Restzeit statistisch nicht mehr plausibel.",
-   "kurs": null,
-   "wert": 398.9
-  },
-  {
    "id": "p7efe8c41",
    "inst": {
     "id": "pm:polymarket:701504:NEIN",
@@ -218,8 +184,8 @@
    "ausstiegsplan": "Halten bis Abrechnung 31.12.2026 (Auflösung kostenlos, 26 Tage Kapitalbindung bei 750 Kontrakten = 116 USD Nominal). Kein Nachkauf. Vorzeitiger Verkauf nur, wenn NEIN-Bid über 0,92 steigt (dann ist der Restgewinn <8% und die Tail-Risikoprämie weg).",
    "entscheidung_id": "dd1c6fa92",
    "invalidierung": "Binance-BTC-1m-Low unter 30.000 (dann ist 25k in Reichweite, Prämie fair) ODER NEIN-Ask fällt unter 0,75 (Tail schon abverkauft, kein Edge).",
-   "kurs": 0.999,
-   "wert": 749.25
+   "kurs": null,
+   "wert": 636.94
   },
   {
    "id": "pfc977667",
@@ -245,16 +211,16 @@
    "ausstiegsplan": "Halten bis 15.01.2027; Verkauf bei Prämie +50% (150 USD/Kontrakt) oder ETH unter 1.300; Notverkauf wenn Prämie unter 55 USD (Theta-Frass).",
    "entscheidung_id": "d738e285e",
    "invalidierung": "ETH-Tagesschluss über 1.650 (über SMA20 1539 und EMA26 1600) → Aufwärtstrend, These tot.",
-   "kurs": 39.211025,
-   "wert": 153.64
+   "kurs": 38.54795,
+   "wert": 150.35
   }
  ],
- "realisiert": -228.82185436929618,
+ "realisiert": -627.7217243692961,
  "gebuehren": 272.0334115143011,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798786089.7073026,
+ "letzter_tick": 1798786989.818871,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

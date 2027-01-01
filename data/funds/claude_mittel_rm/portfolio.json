@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 49313.975000000006,
-   "wert": 699.82
+   "kurs": 49311.055,
+   "wert": 699.78
   },
   {
    "id": "p994b6370",
@@ -66,40 +66,6 @@
    "entscheidung_id": "dd6456776",
    "kurs": 326.88,
    "wert": 804.33
-  },
-  {
-   "id": "p4a790072",
-   "inst": {
-    "id": "pm:polymarket:1811265:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Pete Hegseth out as Secretary of Defense by December 31?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "1811265",
-     "token_ja": "21275820052009278915970165572803516066396758597545413537036789986793691057073",
-     "token_nein": "39839649379979262874224474703228993451530996696316314037781119946088999891171",
-     "tick": 0.01,
-     "condition": "0x0fcfcfc35d71424c0693c717d2e3bc9b8992910835d124d80cd2f01498f1d3dc",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31"
-   },
-   "seite": "long",
-   "menge": 200.0,
-   "einstand": 0.49,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793848303.4506512,
-   "gebuehren": 1.9992,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 31.12.",
-   "entscheidung_id": "de2fc5d7b",
-   "invalidierung": "PredictIt-Bein nicht gefüllt: JA-Bein wieder verkaufen.",
-   "kurs": null,
-   "wert": 98.0
   },
   {
    "id": "p6edb4531",
@@ -290,12 +256,12 @@
    "wert": 283.2
   }
  ],
- "realisiert": 63.74188248311282,
+ "realisiert": -34.25811751688718,
  "gebuehren": 75.01087633920157,
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1798786089.7073026,
+ "letzter_tick": 1798786989.818871,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
