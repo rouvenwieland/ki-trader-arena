@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel_rm",
  "waehrung": "USD",
  "start_kapital": 11156.327353966788,
- "cash": 4579.504806273734,
+ "cash": 3924.021308682355,
  "positionen": [
   {
    "id": "pea9d23a3",
@@ -34,17 +34,17 @@
     "symbol": "BTC-USD"
    },
    "seite": "long",
-   "menge": 0.014191155887810225,
-   "einstand": 80252.75734200001,
+   "menge": 0.027373681422812903,
+   "einstand": 65407.84249964036,
    "hebel": 1.0,
    "marge": 0.0,
    "eroeffnet": 1793819896.6280587,
-   "gebuehren": 6.833276339201572,
+   "gebuehren": 10.742720658832067,
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
-   "entscheidung_id": "dd6456776",
-   "kurs": 49344.375,
-   "wert": 700.25
+   "entscheidung_id": "de81fd041",
+   "kurs": 49417.215,
+   "wert": 1352.73
   },
   {
    "id": "p994b6370",
@@ -257,11 +257,11 @@
   }
  ],
  "realisiert": -34.25811751688718,
- "gebuehren": 75.01087633920157,
+ "gebuehren": 78.92032065883207,
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1798794189.979038,
+ "letzter_tick": 1798795090.1987503,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
