@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 4486.104309273285,
+ "cash": 4735.104309273285,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -421,38 +421,6 @@
    "wert": 260.48
   },
   {
-   "id": "p1f92beeb",
-   "inst": {
-    "id": "pm:polymarket:7492178:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Kim Jong Un visits China by December 31, 2026?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "7492178",
-     "token_ja": "683852179409136397638423001302426253563810479053792867073675586383114141696",
-     "token_nein": "683852179409136397638423001302426253563810479053792867073675586383114141697",
-     "tick": 0.001,
-     "condition": "0x01830bef19aa396d49ea8fbc5b042846a5000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/kim-jong-un-visits-china-by"
-   },
-   "seite": "long",
-   "menge": 249.0,
-   "einstand": 0.6695983935742973,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796138613.8571358,
-   "gebuehren": 0.55088,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 248.75
-  },
-  {
    "id": "pa7ff9249",
    "inst": {
     "id": "pm:polymarket:7276615:NEIN",
@@ -709,11 +677,11 @@
    "wert": 166.67
   }
  ],
- "realisiert": -2653.10416,
+ "realisiert": -2570.83416,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798799690.8258274,
+ "letzter_tick": 1798800587.5056727,
  "kontrolle_bis": 1798743744.5294812
 }
