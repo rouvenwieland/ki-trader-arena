@@ -206,7 +206,7 @@
      "venue": "yahoo",
      "symbol": "AGG"
     },
-    "anteil": 0.16
+    "anteil": 0.15
    },
    "stock:XLF": {
     "inst": {
@@ -215,16 +215,7 @@
      "venue": "yahoo",
      "symbol": "XLF"
     },
-    "anteil": 0.08
-   },
-   "stock:XLE": {
-    "inst": {
-     "id": "stock:XLE",
-     "art": "stock",
-     "venue": "yahoo",
-     "symbol": "XLE"
-    },
-    "anteil": 0.06
+    "anteil": 0.085
    },
    "stock:IWM": {
     "inst": {
@@ -235,6 +226,15 @@
     },
     "anteil": 0.07
    },
+   "stock:XLE": {
+    "inst": {
+     "id": "stock:XLE",
+     "art": "stock",
+     "venue": "yahoo",
+     "symbol": "XLE"
+    },
+    "anteil": 0.06
+   },
    "stock:GLD": {
     "inst": {
      "id": "stock:GLD",
@@ -242,7 +242,7 @@
      "venue": "yahoo",
      "symbol": "GLD"
     },
-    "anteil": 0.05
+    "anteil": 0.04
    },
    "spot:BTC-USD": {
     "inst": {
@@ -251,11 +251,11 @@
      "venue": "coinbase",
      "symbol": "BTC-USD"
     },
-    "anteil": 0.07
+    "anteil": 0.075
    }
   },
   "schwelle_pp": 3.0,
-  "seit": 1798815975.6312943,
-  "entscheidung_id": "d548a11fd"
+  "seit": 1798830662.751763,
+  "entscheidung_id": "ddfc9b862"
  }
 }
