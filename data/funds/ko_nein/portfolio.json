@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 4821.704309273286,
+ "cash": 4320.633779273286,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -641,8 +641,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.25,
-   "wert": 191.04
+   "kurs": 0.22999999999999998,
+   "wert": 175.12
   },
   {
    "id": "pafb3dfdc",
@@ -705,15 +705,111 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.535,
-   "wert": 184.44
+   "kurs": 0.545,
+   "wert": 187.92
+  },
+  {
+   "id": "p8162bea8",
+   "inst": {
+    "id": "pm:polymarket:8168293:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Bitcoin reach $55,000 in January?",
+    "schliesst": 1801458000.0,
+    "ref": {
+     "id": "8168293",
+     "token_ja": "759327233767427473700846545037227486179299032908583990151940656931444621312",
+     "token_nein": "759327233767427473700846545037227486179299032908583990151940656931444621313",
+     "tick": 0.01,
+     "condition": "0x01adc394757061fa79b739e634c1c48e82000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/will-bitcoin-reach-55k-in-january-2027"
+   },
+   "seite": "long",
+   "menge": 297.0,
+   "einstand": 0.56,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798816787.608791,
+   "gebuehren": 0.73181,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.555,
+   "wert": 163.35
+  },
+  {
+   "id": "p194ac7a9",
+   "inst": {
+    "id": "pm:polymarket:8168290:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Bitcoin reach $62,500 in January?",
+    "schliesst": 1801458000.0,
+    "ref": {
+     "id": "8168290",
+     "token_ja": "632415421148464710627737413502675929430917855170967547097538891023766257664",
+     "token_nein": "632415421148464710627737413502675929430917855170967547097538891023766257665",
+     "tick": 0.01,
+     "condition": "0x0165ef37b2fa7c68501c28b36f970c98c2000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/will-bitcoin-reach-62pt5k-in-january-2027"
+   },
+   "seite": "long",
+   "menge": 183.0,
+   "einstand": 0.91,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798816787.608791,
+   "gebuehren": 0.14988,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.905,
+   "wert": 164.7
+  },
+  {
+   "id": "p2b254e1f",
+   "inst": {
+    "id": "pm:polymarket:8039294:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will the price of Bitcoin be above $48,000 on January 1?",
+    "schliesst": 1798822800.0,
+    "ref": {
+     "id": "8039294",
+     "token_ja": "700528158775288796407502340429816659113427953317493324568224891523892772864",
+     "token_nein": "700528158775288796407502340429816659113427953317493324568224891523892772865",
+     "tick": 0.001,
+     "condition": "0x018c7c218d768fc7ccc2031b533efcae0b000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/bitcoin-above-on-january-1-2027"
+   },
+   "seite": "long",
+   "menge": 8914.0,
+   "einstand": 0.018590141350684316,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798816787.608791,
+   "gebuehren": 1.62632,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.033,
+   "wert": 62.4
   }
  ],
  "realisiert": -2316.89416,
- "gebuehren": 363.4597899999998,
+ "gebuehren": 365.96779999999984,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798815888.2265108,
- "kontrolle_bis": 1798806973.4637299
+ "letzter_tick": 1798816787.608791,
+ "kontrolle_bis": 1798815975.6302943
 }
