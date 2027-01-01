@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 4226.104309273285,
+ "cash": 4486.104309273285,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -321,7 +321,7 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.36,
+   "kurs": 0.355,
    "wert": 138.6
   },
   {
@@ -449,8 +449,8 @@
    "gebuehren": 0.55088,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.998,
-   "wert": 248.5
+   "kurs": 0.999,
+   "wert": 248.75
   },
   {
    "id": "pa7ff9249",
@@ -483,38 +483,6 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.998,
    "wert": 238.52
-  },
-  {
-   "id": "p58d049a1",
-   "inst": {
-    "id": "pm:polymarket:1144471:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will Satoshi move any Bitcoin in 2026?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "1144471",
-     "token_ja": "112007327373263623178671509828927834172092799802464528122988153704237637965568",
-     "token_nein": "69471008782374192790909758203453762302247599306255707151301915677252063291760",
-     "tick": 0.001,
-     "condition": "0x3b0107a80edd066fe987784d7ab5963c177888433efbec10689951c17320606c",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
-   },
-   "seite": "long",
-   "menge": 260.0,
-   "einstand": 0.6389807692307692,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796467861.5748467,
-   "gebuehren": 0.59978,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 259.74
   },
   {
    "id": "pd5c96588",
@@ -741,11 +709,11 @@
    "wert": 166.67
   }
  ],
- "realisiert": -2746.96916,
+ "realisiert": -2653.10416,
  "gebuehren": 363.4597899999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798791490.1739733,
+ "letzter_tick": 1798792390.2192156,
  "kontrolle_bis": 1798743744.5294812
 }

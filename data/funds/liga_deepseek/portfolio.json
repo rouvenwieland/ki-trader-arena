@@ -22,8 +22,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d9751a57e",
-   "kurs": 49364.524999999994,
-   "wert": 739.5,
+   "kurs": 49341.375,
+   "wert": 739.15,
    "invalidierung": "BTC-Tagesschluss unter 52.000 (neue Bärenmarkttiefe, dann ist die 7%-Kernquote zu hoch)."
   },
   {
@@ -177,8 +177,8 @@
    "ausstiegsplan": "Halten bis 15.01.2027; Verkauf bei Prämie +50% (150 USD/Kontrakt) oder ETH unter 1.300; Notverkauf wenn Prämie unter 55 USD (Theta-Frass).",
    "entscheidung_id": "d738e285e",
    "invalidierung": "ETH-Tagesschluss über 1.650 (über SMA20 1539 und EMA26 1600) → Aufwärtstrend, These tot.",
-   "kurs": 36.7954,
-   "wert": 143.98
+   "kurs": 36.77355,
+   "wert": 143.9
   }
  ],
  "realisiert": -514.6640843692961,
@@ -186,7 +186,7 @@
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798791490.1739733,
+ "letzter_tick": 1798792390.2192156,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
