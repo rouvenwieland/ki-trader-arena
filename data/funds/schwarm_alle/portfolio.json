@@ -3,44 +3,11 @@
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
  "cash": 10293.511159273286,
- "positionen": [
-  {
-   "id": "p2d8e5efc",
-   "inst": {
-    "id": "pm:polymarket:3128886:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "US announces end of Iranian blockade by December 31, 2026?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "3128886",
-     "token_ja": "86011229287950365043519117852041614651767455889324682112682327985496937935368",
-     "token_nein": "39147524522707536456910747992621671433032838141439193264830818731544404472030",
-     "tick": 0.001,
-     "condition": "0x46ca741da4abd7ffa993f59ac65bfe83de43ae027accac71d263a493e44064e7",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080"
-   },
-   "seite": "long",
-   "menge": 302.0,
-   "einstand": 0.255,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794576130.2934966,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Schwarm-Regel)",
-   "kurs": null,
-   "wert": 77.01
-  }
- ],
- "realisiert": -674.0420800000002,
+ "positionen": [],
+ "realisiert": -751.0520800000002,
  "gebuehren": 112.86787000000001,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798788790.0931034
+ "letzter_tick": 1798789690.157699
 }
