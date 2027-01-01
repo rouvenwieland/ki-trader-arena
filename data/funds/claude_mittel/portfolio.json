@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 3245.6109185758064,
+ "cash": 3529.4109185758066,
  "positionen": [
   {
    "id": "pb60e44cc",
@@ -106,8 +106,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 49049.735,
-   "wert": 1386.43
+   "kurs": 49081.065,
+   "wert": 1387.31
   },
   {
    "id": "pe3015b77",
@@ -127,41 +127,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "d6e1a7002",
-   "kurs": 1586.4050000000002,
-   "wert": 360.04
-  },
-  {
-   "id": "p1ad6082a",
-   "inst": {
-    "id": "pm:predictit:34409:NEIN",
-    "art": "pm",
-    "venue": "predictit",
-    "ergebnis": "NEIN",
-    "frage": "Will Pete Hegseth leave office in 2026?",
-    "schliesst": 1798761540.0,
-    "ref": {
-     "vertrag": 34409,
-     "markt": 8697,
-     "ja_kauf": 0.59,
-     "ja_verkauf": 0.55,
-     "nein_kauf": 0.45,
-     "nein_verkauf": 0.41
-    },
-    "url": "https://www.predictit.org/markets/detail/8697/Will-Pete-Hegseth-leave-office-in-2026"
-   },
-   "seite": "long",
-   "menge": 300.0,
-   "einstand": 0.46,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793848279.644318,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung; Verkauf bei NEIN-Bid ≥0.72 oder wenn Trump Hegseth-Entlassung/Rücktritt ankündigt (dann sofort schließen).",
-   "entscheidung_id": "dc22e443b",
-   "invalidierung": "Offizielle Ankündigung von Rücktritt/Entlassung/Nachfolger-Nominierung für Hegseth vor 31.12.2026.",
-   "kurs": 0.43,
-   "wert": 123.0
+   "kurs": 1587.995,
+   "wert": 360.4
   },
   {
    "id": "p16c2ebae",
@@ -192,12 +159,12 @@
    "wert": 58.07
   }
  ],
- "realisiert": -15.382955831101384,
- "gebuehren": 68.52793090580653,
+ "realisiert": 130.41704416889863,
+ "gebuehren": 84.72793090580653,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798778787.7155538,
+ "letzter_tick": 1798779687.5151277,
  "auftraege": [],
  "rebalancing": {
   "ziele": {

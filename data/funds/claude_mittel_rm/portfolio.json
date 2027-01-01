@@ -2,7 +2,7 @@
  "fonds_id": "claude_mittel_rm",
  "waehrung": "USD",
  "start_kapital": 11156.327353966788,
- "cash": 4390.404806273734,
+ "cash": 4579.504806273734,
  "positionen": [
   {
    "id": "pea9d23a3",
@@ -43,8 +43,8 @@
    "funding": 0.0,
    "ausstiegsplan": "Rebalancing-Regel",
    "entscheidung_id": "dd6456776",
-   "kurs": 49049.735,
-   "wert": 696.07
+   "kurs": 49081.065,
+   "wert": 696.52
   },
   {
    "id": "p994b6370",
@@ -66,39 +66,6 @@
    "entscheidung_id": "dd6456776",
    "kurs": 326.88,
    "wert": 804.33
-  },
-  {
-   "id": "p3b9e74b7",
-   "inst": {
-    "id": "pm:predictit:34409:NEIN",
-    "art": "pm",
-    "venue": "predictit",
-    "ergebnis": "NEIN",
-    "frage": "Will Pete Hegseth leave office in 2026?",
-    "schliesst": 1798761540.0,
-    "ref": {
-     "vertrag": 34409,
-     "markt": 8697,
-     "ja_kauf": 0.59,
-     "ja_verkauf": 0.55,
-     "nein_kauf": 0.45,
-     "nein_verkauf": 0.41
-    },
-    "url": "https://www.predictit.org/markets/detail/8697/Will-Pete-Hegseth-leave-office-in-2026"
-   },
-   "seite": "long",
-   "menge": 200.0,
-   "einstand": 0.455,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1793848303.4493399,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis Abrechnung 31.12.; beide Beine gleichzeitig.",
-   "entscheidung_id": "d90751e61",
-   "invalidierung": "Regeltext PredictIt weicht ab oder PM-JA-Ask >0.55.",
-   "kurs": 0.43,
-   "wert": 82.0
   },
   {
    "id": "p4a790072",
@@ -225,40 +192,6 @@
    "wert": 491.51
   },
   {
-   "id": "p2567180c",
-   "inst": {
-    "id": "pm:polymarket:2412744:JA",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "JA",
-    "frage": "Will Anthropic's market cap be less than $1.25T at market close on IPO day?",
-    "schliesst": 1830315540.0,
-    "ref": {
-     "id": "2412744",
-     "token_ja": "112320928806010548033202438997015358299610795310513429342055221960679493917",
-     "token_nein": "97835730826504088023775585649282026423448935249156759049180415585128284134832",
-     "tick": 0.001,
-     "condition": "0x800376dc64e4e2376a495ed0df4a789192256c821bb4d1452acdd5931bca2fa5",
-     "gebuehr_rate": 0.04,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/will-anthropics-market-cap-be-less-than-1pt25t-at-market-close-on-ipo-day"
-   },
-   "seite": "long",
-   "menge": 2691.0,
-   "einstand": 0.20909120401337794,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1794107327.2862387,
-   "gebuehren": 17.137169999999998,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis IPO-Tag (voraussichtlich Woche 16.–20.11.). Bei Preisfestsetzung neu rechnen: Schwelle = 1,25 Bio/13,09 Mrd. = $95,5. Teilverkauf, wenn JA ≥0,50 vor Handelsstart.",
-   "entscheidung_id": "d0595e7ab",
-   "invalidierung": "Endgültiger IPO-Preis ≥ $86 (dann reicht +11 % Pop) oder offizielle Polymarket-Klarstellung, dass voll verwässert gezählt wird; Graumarkt-/Indikationen Eröffnung ≥ $100.",
-   "kurs": null,
-   "wert": 562.66
-  },
-  {
    "id": "p1f686553",
    "inst": {
     "id": "pm:polymarket:679030:NEIN",
@@ -357,12 +290,12 @@
    "wert": 282.4
   }
  ],
- "realisiert": 528.3063124831128,
- "gebuehren": 64.11087633920157,
+ "realisiert": 63.74188248311282,
+ "gebuehren": 75.01087633920157,
  "funding": 0.0,
  "erstellt": 1793380123.8861866,
  "start_fx": 1.1156327353966788,
- "letzter_tick": 1798778787.7155538,
+ "letzter_tick": 1798779687.5151277,
  "auftraege": [],
  "rebalancing": {
   "ziele": {
