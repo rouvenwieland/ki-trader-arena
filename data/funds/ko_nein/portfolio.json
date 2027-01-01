@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 4163.759279273285,
+ "cash": 3996.6692792732847,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -385,8 +385,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9984999999999999,
-   "wert": 260.48
+   "kurs": 0.999,
+   "wert": 260.74
   },
   {
    "id": "pa7ff9249",
@@ -417,8 +417,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9984999999999999,
-   "wert": 238.52
+   "kurs": 0.999,
+   "wert": 238.76
   },
   {
    "id": "p156d7258",
@@ -641,8 +641,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.445,
-   "wert": 334.4
+   "kurs": 0.43,
+   "wert": 319.2
   },
   {
    "id": "p688310f5",
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.675,
-   "wert": 233.16
+   "kurs": 0.665,
+   "wert": 229.68
   },
   {
    "id": "p8162bea8",
@@ -771,6 +771,38 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.925,
    "wert": 166.52
+  },
+  {
+   "id": "p263262c6",
+   "inst": {
+    "id": "pm:polymarket:8165524:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "US x Iran effective ceasefire continues through January 2, 2027?",
+    "schliesst": 1798952340.0,
+    "ref": {
+     "id": "8165524",
+     "token_ja": "655352644526462505308028770820180306630156954058749169584370740009583509504",
+     "token_nein": "655352644526462505308028770820180306630156954058749169584370740009583509505",
+     "tick": 0.01,
+     "condition": "0x0172ea9c9976bfcf447dc97f9cb070e808000000000000000000000000000000",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1
+    },
+    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231"
+   },
+   "seite": "long",
+   "menge": 341.0,
+   "einstand": 0.49,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798831470.1692991,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.48,
+   "wert": 160.27
   }
  ],
  "realisiert": -2638.26048,
@@ -778,6 +810,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798830570.154574,
- "kontrolle_bis": 1798815975.6312943
+ "letzter_tick": 1798831470.1692991,
+ "kontrolle_bis": 1798830662.751763
 }
