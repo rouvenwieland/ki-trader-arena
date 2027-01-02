@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 3328.534859273285,
+ "cash": 5232.534859273284,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -581,102 +581,6 @@
    "wert": 166.67
   },
   {
-   "id": "p9a313564",
-   "inst": {
-    "id": "pm:polymarket:8139997:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Israel x Iran ceasefire continues through January 2, 2027?",
-    "schliesst": 1798952340.0,
-    "ref": {
-     "id": "8139997",
-     "token_ja": "648275722614066832852556892734679524923507005165270607531025117511392690176",
-     "token_nein": "648275722614066832852556892734679524923507005165270607531025117511392690177",
-     "tick": 0.01,
-     "condition": "0x016ee93afa0364f42ef081c6bc0a7c3a9a000000000000000000000000000000",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126"
-   },
-   "seite": "long",
-   "menge": 796.0,
-   "einstand": 0.21,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798807787.9158282,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.16
-  },
-  {
-   "id": "pafb3dfdc",
-   "inst": {
-    "id": "pm:polymarket:8139994:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Israel x Iran ceasefire continues through January 3, 2027?",
-    "schliesst": 1799038740.0,
-    "ref": {
-     "id": "8139994",
-     "token_ja": "528967665202340396245543355479600916641877189400036844200075745849394593792",
-     "token_nein": "528967665202340396245543355479600916641877189400036844200075745849394593793",
-     "tick": 0.01,
-     "condition": "0x012b62952c3ec62b869ae58408291df124000000000000000000000000000000",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126"
-   },
-   "seite": "long",
-   "menge": 760.0,
-   "einstand": 0.21999999999999997,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798807787.9158282,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.2
-  },
-  {
-   "id": "p688310f5",
-   "inst": {
-    "id": "pm:polymarket:7669610:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Israel x Iran ceasefire continues through January 31, 2027?",
-    "schliesst": 1801457940.0,
-    "ref": {
-     "id": "7669610",
-     "token_ja": "754374424392616270594892668883244087444001169638084084792576752757770289152",
-     "token_nein": "754374424392616270594892668883244087444001169638084084792576752757770289153",
-     "tick": 0.01,
-     "condition": "0x01aaf5f68c7d1793e7cdf45ce315851d49000000000000000000000000000000",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126"
-   },
-   "seite": "long",
-   "menge": 348.0,
-   "einstand": 0.48,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798807787.9158282,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 347.65
-  },
-  {
    "id": "p8162bea8",
    "inst": {
     "id": "pm:polymarket:8168293:NEIN",
@@ -705,8 +609,8 @@
    "gebuehren": 0.73181,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.695,
-   "wert": 204.93
+   "kurs": 0.685,
+   "wert": 201.96
   },
   {
    "id": "p194ac7a9",
@@ -737,8 +641,8 @@
    "gebuehren": 0.14988,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.935,
-   "wert": 170.19
+   "kurs": 0.925,
+   "wert": 168.36
   },
   {
    "id": "p59af9ca6",
@@ -833,8 +737,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.324,
-   "wert": 160.06
+   "kurs": 0.3415,
+   "wert": 169.39
   },
   {
    "id": "pa8d8e0cd",
@@ -865,8 +769,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.8995,
-   "wert": 162.54
+   "kurs": 0.909,
+   "wert": 163.62
   },
   {
    "id": "pf930ecc3",
@@ -897,8 +801,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.865,
-   "wert": 165.12
+   "kurs": 0.86,
+   "wert": 163.2
   },
   {
    "id": "p4397ccb8",
@@ -929,15 +833,15 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.28,
-   "wert": 163.28
+   "kurs": 0.3,
+   "wert": 182.12
   }
  ],
- "realisiert": -2638.26048,
+ "realisiert": -1235.6604799999998,
  "gebuehren": 367.0484999999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798851373.8045578,
+ "letzter_tick": 1798852273.5706165,
  "kontrolle_bis": 1798848916.8943522
 }
