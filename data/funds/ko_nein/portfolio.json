@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 6073.534859273284,
+ "cash": 5739.574109273284,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.722,
-   "wert": 148.32
+   "kurs": 0.723,
+   "wert": 148.53
   },
   {
    "id": "pd54b5964",
@@ -225,8 +225,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.665,
-   "wert": 298.32
+   "kurs": 0.645,
+   "wert": 289.28
   },
   {
    "id": "pbc167805",
@@ -289,7 +289,7 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.33999999999999997,
+   "kurs": 0.33499999999999996,
    "wert": 126.72
   },
   {
@@ -609,8 +609,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.925,
-   "wert": 166.52
+   "kurs": 0.915,
+   "wert": 164.71
   },
   {
    "id": "p0221cbc7",
@@ -641,8 +641,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.27,
-   "wert": 137.79
+   "kurs": 0.2825,
+   "wert": 144.0
   },
   {
    "id": "pa8d8e0cd",
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.935,
-   "wert": 168.87
+   "kurs": 0.9359999999999999,
+   "wert": 169.05
   },
   {
    "id": "pf930ecc3",
@@ -737,15 +737,79 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.22499999999999998,
-   "wert": 131.88
+   "kurs": 0.21500000000000002,
+   "wert": 125.6
+  },
+  {
+   "id": "pa261ca8a",
+   "inst": {
+    "id": "pm:polymarket:8168291:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Bitcoin reach $60,000 in January?",
+    "schliesst": 1801458000.0,
+    "ref": {
+     "id": "8168291",
+     "token_ja": "466732063635172098646143210353899555284665822628469320173076165494107537408",
+     "token_nein": "466732063635172098646143210353899555284665822628469320173076165494107537409",
+     "tick": 0.01,
+     "condition": "0x01082936695db57500f2090688d663d97d000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/will-bitcoin-reach-60k-in-january-2027"
+   },
+   "seite": "long",
+   "menge": 187.0,
+   "einstand": 0.89,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798902974.522752,
+   "gebuehren": 0.18307,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.885,
+   "wert": 164.56
+  },
+  {
+   "id": "p7e1eddd4",
+   "inst": {
+    "id": "pm:polymarket:8057178:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will the price of Bitcoin be above $44,000 on January 2?",
+    "schliesst": 1798909200.0,
+    "ref": {
+     "id": "8057178",
+     "token_ja": "767448528408772898102773610542702689719082587147089499909681297033143517184",
+     "token_nein": "767448528408772898102773610542702689719082587147089499909681297033143517185",
+     "tick": 0.001,
+     "condition": "0x01b25c4804e3a06b0ca3e9ef063bd80505000000000000000000000000000000",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/bitcoin-above-on-january-2-2027"
+   },
+   "seite": "long",
+   "menge": 7825.0,
+   "einstand": 0.021178980191693293,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798902974.522752,
+   "gebuehren": 1.62216,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.021,
+   "wert": 15.65
   }
  ],
  "realisiert": -896.0904799999996,
- "gebuehren": 367.0484999999998,
+ "gebuehren": 368.8537299999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798902074.9802299,
- "kontrolle_bis": 1798848916.8943522
+ "letzter_tick": 1798902974.522752,
+ "kontrolle_bis": 1798902363.7888107
 }
