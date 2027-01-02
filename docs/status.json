@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": 1798902347.0573804,
+ "stand": 1798902719.2062325,
  "hinweis": "Papierhandel-Simulation, keine Anlageberatung",
  "seite": "https://rouvenwieland.github.io/ki-trader-arena/",
  "budget": {
@@ -744,7 +744,7 @@
    "rendite_pct": -8.46,
    "equity_eur": 9711.03,
    "max_drawdown_pct": -14.56,
-   "status": "Fehler: Modellfehler: models/nano-banana-pro-preview: keine Antwort (HTTP 429 [{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your cur",
+   "status": "Fehler: FileNotFoundError",
    "modell": "models/nano-banana-pro-preview",
    "kosten_heute_eur": 0.0,
    "kosten_gesamt_eur": 39.472,
