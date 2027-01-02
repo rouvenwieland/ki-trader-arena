@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 5739.574109273284,
+ "cash": 5237.7642992732835,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7195,
-   "wert": 148.11
+   "kurs": 0.7204999999999999,
+   "wert": 148.32
   },
   {
    "id": "pd54b5964",
@@ -481,8 +481,8 @@
    "gebuehren": 0.65668,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 274.73
+   "kurs": 0.998,
+   "wert": 274.45
   },
   {
    "id": "p7854369a",
@@ -545,8 +545,8 @@
    "gebuehren": 0.73181,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.675,
-   "wert": 198.99
+   "kurs": 0.685,
+   "wert": 201.96
   },
   {
    "id": "p194ac7a9",
@@ -641,8 +641,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0345,
-   "wert": 17.61
+   "kurs": 0.0285,
+   "wert": 14.5
   },
   {
    "id": "pa8d8e0cd",
@@ -673,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9235,
-   "wert": 166.88
+   "kurs": 0.924,
+   "wert": 167.06
   },
   {
    "id": "pf930ecc3",
@@ -737,8 +737,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.0205,
-   "wert": 12.56
+   "kurs": 0.021,
+   "wert": 10.68
   },
   {
    "id": "pa261ca8a",
@@ -771,13 +771,109 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.875,
    "wert": 162.69
+  },
+  {
+   "id": "pb2ae5624",
+   "inst": {
+    "id": "pm:polymarket:7029324:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Strait of Hormuz traffic returns to normal by January 31, 2027?",
+    "schliesst": 1801457940.0,
+    "ref": {
+     "id": "7029324",
+     "token_ja": "47773721536708465857978427277862619955760056697021234888151915320049378353879",
+     "token_nein": "85858751470449490506249783446927826322020839480048487199176953050464437363239",
+     "tick": 0.001,
+     "condition": "0x2a980444c7364e67bb6f475dc120acb6d6f004dcb1f0c7c6f5363c803577791f",
+     "gebuehr_rate": 0.01,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-byptptpt"
+   },
+   "seite": "long",
+   "menge": 170.0,
+   "einstand": 0.984,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798917483.0726614,
+   "gebuehren": 0.02676,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.9835,
+   "wert": 167.11
+  },
+  {
+   "id": "pe4fb3d6d",
+   "inst": {
+    "id": "pm:polymarket:5426238:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will Crude Oil reach a new all-time high by March 31, 2027?",
+    "schliesst": 1806551940.0,
+    "ref": {
+     "id": "5426238",
+     "token_ja": "51251604994766856999647246809850754990137075178891192570660717807782107590329",
+     "token_nein": "46175593305373564796796450342511897546457455405681816122814456656193212962645",
+     "tick": 0.01,
+     "condition": "0x352b48203f4838cf28f6065ac9d55798c411664723749f3166f0abe3bf64efa4",
+     "gebuehr_rate": 0.05,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/crude-oil-all-time-high-by"
+   },
+   "seite": "long",
+   "menge": 181.0,
+   "einstand": 0.92,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798917483.0726614,
+   "gebuehren": 0.66608,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.915,
+   "wert": 164.71
+  },
+  {
+   "id": "p960fba20",
+   "inst": {
+    "id": "pm:polymarket:8040899:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Will FC Barcelona win on 2027-01-02?",
+    "schliesst": 1798920000.0,
+    "ref": {
+     "id": "8040899",
+     "token_ja": "1314724023889822212746799325107573349311980915229908145762249372945140941312",
+     "token_nein": "1314724023889822212746799325107573349311980915229908145762249372945140941313",
+     "tick": 0.01,
+     "condition": "0x02e81b805bd2e0074c62cda9b5798c6b63000300000000000000000000000200",
+     "gebuehr_rate": 0.05,
+     "gebuehr_exp": 1.0
+    },
+    "url": "https://polymarket.com/event/lal-esp-bar-2027-01-02"
+   },
+   "seite": "long",
+   "menge": 945.0,
+   "einstand": 0.17,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798917483.0726614,
+   "gebuehren": 6.66697,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.165,
+   "wert": 151.2
   }
  ],
  "realisiert": -1061.8159999999996,
- "gebuehren": 368.8537299999998,
+ "gebuehren": 376.21353999999985,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798916582.9720263,
- "kontrolle_bis": 1798902363.7888107
+ "letzter_tick": 1798917483.0726614,
+ "kontrolle_bis": 1798916674.04484
 }
