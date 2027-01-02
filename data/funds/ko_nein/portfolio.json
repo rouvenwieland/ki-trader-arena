@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 5573.534859273284,
+ "cash": 5834.534859273284,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -225,8 +225,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.655,
-   "wert": 293.8
+   "kurs": 0.675,
+   "wert": 302.84
   },
   {
    "id": "pbc167805",
@@ -289,8 +289,8 @@
    "gebuehren": 4.78962,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.345,
-   "wert": 130.68
+   "kurs": 0.35,
+   "wert": 134.64
   },
   {
    "id": "p9176f163",
@@ -357,38 +357,6 @@
    "wert": 165.11
   },
   {
-   "id": "p14b731e7",
-   "inst": {
-    "id": "pm:polymarket:7277465:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
-    "schliesst": 1798779540.0,
-    "ref": {
-     "id": "7277465",
-     "token_ja": "99355813253808806597575057993166438032194154145676952468325542472459855393867",
-     "token_nein": "19507537365839582897208026131998748802473250568881503553061363531576648647363",
-     "tick": 0.01,
-     "condition": "0x65eb03a8fffbcc270f072c3f8638cf9708b0db22cdee415b54da0c06f63b262d",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/b300-average-rental-price-in-december-2026"
-   },
-   "seite": "long",
-   "menge": 261.0,
-   "einstand": 0.64,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1796066210.6525266,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 260.74
-  },
-  {
    "id": "pa7ff9249",
    "inst": {
     "id": "pm:polymarket:7276615:NEIN",
@@ -417,8 +385,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.999,
-   "wert": 238.76
+   "kurs": null,
+   "wert": 167.3
   },
   {
    "id": "p156d7258",
@@ -705,8 +673,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.3205,
-   "wert": 161.1
+   "kurs": 0.314,
+   "wert": 160.58
   },
   {
    "id": "pa8d8e0cd",
@@ -737,7 +705,7 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9385,
+   "kurs": 0.9365000000000001,
    "wert": 169.42
   },
   {
@@ -769,8 +737,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.875,
-   "wert": 167.04
+   "kurs": 0.885,
+   "wert": 168.96
   },
   {
    "id": "p4397ccb8",
@@ -805,11 +773,11 @@
    "wert": 144.44
   }
  ],
- "realisiert": -1061.7504799999997,
+ "realisiert": -967.7904799999997,
  "gebuehren": 367.0484999999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798873174.3433046,
+ "letzter_tick": 1798874074.1944466,
  "kontrolle_bis": 1798848916.8943522
 }
