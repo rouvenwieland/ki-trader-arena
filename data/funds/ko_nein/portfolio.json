@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 5232.534859273284,
+ "cash": 5573.534859273284,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -225,8 +225,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.695,
-   "wert": 311.88
+   "kurs": 0.705,
+   "wert": 316.4
   },
   {
    "id": "pbc167805",
@@ -609,8 +609,8 @@
    "gebuehren": 0.73181,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.685,
-   "wert": 201.96
+   "kurs": 0.675,
+   "wert": 198.99
   },
   {
    "id": "p194ac7a9",
@@ -641,8 +641,8 @@
    "gebuehren": 0.14988,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.935,
-   "wert": 170.19
+   "kurs": 0.925,
+   "wert": 168.36
   },
   {
    "id": "p59af9ca6",
@@ -677,38 +677,6 @@
    "wert": 164.71
   },
   {
-   "id": "p263262c6",
-   "inst": {
-    "id": "pm:polymarket:8165524:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "US x Iran effective ceasefire continues through January 2, 2027?",
-    "schliesst": 1798952340.0,
-    "ref": {
-     "id": "8165524",
-     "token_ja": "655352644526462505308028770820180306630156954058749169584370740009583509504",
-     "token_nein": "655352644526462505308028770820180306630156954058749169584370740009583509505",
-     "tick": 0.01,
-     "condition": "0x0172ea9c9976bfcf447dc97f9cb070e808000000000000000000000000000000",
-     "gebuehr_rate": 0.0,
-     "gebuehr_exp": 1
-    },
-    "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261231"
-   },
-   "seite": "long",
-   "menge": 341.0,
-   "einstand": 0.49,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798831470.1692991,
-   "gebuehren": 0.0,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 167.09
-  },
-  {
    "id": "p0221cbc7",
    "inst": {
     "id": "pm:polymarket:8114514:NEIN",
@@ -737,8 +705,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.302,
-   "wert": 152.29
+   "kurs": 0.337,
+   "wert": 173.01
   },
   {
    "id": "pa8d8e0cd",
@@ -769,8 +737,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.91,
-   "wert": 163.99
+   "kurs": 0.922,
+   "wert": 165.43
   },
   {
    "id": "pf930ecc3",
@@ -801,8 +769,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.855,
-   "wert": 163.2
+   "kurs": 0.865,
+   "wert": 165.12
   },
   {
    "id": "p4397ccb8",
@@ -833,15 +801,15 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.27,
-   "wert": 157.0
+   "kurs": 0.29500000000000004,
+   "wert": 169.56
   }
  ],
- "realisiert": -1235.6604799999998,
+ "realisiert": -1061.7504799999997,
  "gebuehren": 367.0484999999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798853174.1947792,
+ "letzter_tick": 1798854073.7060497,
  "kontrolle_bis": 1798848916.8943522
 }
