@@ -2,33 +2,71 @@
  "fonds_id": "bm_affe",
  "waehrung": "USD",
  "start_kapital": 11184.88579861696,
- "cash": 5625.132445216044,
+ "cash": 2916.139522634739,
  "positionen": [
   {
-   "id": "p04247449",
+   "id": "p0027456c",
    "inst": {
-    "id": "spot:BTC-USD",
+    "id": "spot:LINK-USD",
     "art": "spot",
     "venue": "coinbase",
-    "symbol": "BTC-USD"
+    "symbol": "LINK-USD"
    },
    "seite": "long",
-   "menge": 0.027459683850586225,
-   "einstand": 49384.43426168353,
+   "menge": 167.85630535393537,
+   "einstand": 7.170831713392076,
    "hebel": 1.0,
    "marge": 0.0,
-   "eroeffnet": 1798762472.3848279,
-   "gebuehren": 8.13648571179533,
+   "eroeffnet": 1798848673.8920088,
+   "gebuehren": 7.222015906348944,
    "funding": 0.0,
-   "kurs": 47336.205,
-   "wert": 1299.84
+   "kurs": 7.1685,
+   "wert": 1202.69
+  },
+  {
+   "id": "p82e5a38b",
+   "inst": {
+    "id": "spot:DOGE-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "DOGE-USD"
+   },
+   "seite": "long",
+   "menge": 35674.09063006035,
+   "einstand": 0.043859993648328315,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798848673.8920088,
+   "gebuehren": 9.387992330666014,
+   "funding": 0.0,
+   "kurs": 0.043840000000000004,
+   "wert": 1562.88
+  },
+  {
+   "id": "p29aa5025",
+   "inst": {
+    "id": "spot:SOL-USD",
+    "art": "spot",
+    "venue": "coinbase",
+    "symbol": "SOL-USD"
+   },
+   "seite": "long",
+   "menge": 20.659754056253647,
+   "einstand": 58.221642,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798848673.8920088,
+   "gebuehren": 7.217068826827487,
+   "funding": 0.0,
+   "kurs": 58.205,
+   "wert": 1202.4
   }
  ],
- "realisiert": -2834.200323927021,
- "gebuehren": 2721.917137721942,
+ "realisiert": -2904.2676107699654,
+ "gebuehren": 2753.506872724152,
  "funding": 0.0,
  "erstellt": 1793319819.7411644,
  "start_fx": 1.1184885798616961,
- "letzter_tick": 1798847774.249201,
- "letzter_tag": "2027-01-01"
+ "letzter_tick": 1798848673.8920088,
+ "letzter_tag": "2027-01-02"
 }
