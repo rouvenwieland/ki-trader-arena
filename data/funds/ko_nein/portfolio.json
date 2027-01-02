@@ -2,7 +2,7 @@
  "fonds_id": "ko_nein",
  "waehrung": "USD",
  "start_kapital": 11157.431109273288,
- "cash": 3495.882459273285,
+ "cash": 3328.534859273285,
  "positionen": [
   {
    "id": "p7e5c2e70",
@@ -97,8 +97,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.7095,
-   "wert": 146.05
+   "kurs": 0.7104999999999999,
+   "wert": 146.26
   },
   {
    "id": "pd54b5964",
@@ -225,8 +225,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.705,
-   "wert": 316.4
+   "kurs": 0.7,
+   "wert": 311.88
   },
   {
    "id": "pbc167805",
@@ -257,8 +257,8 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9904999999999999,
-   "wert": 166.32
+   "kurs": 0.989,
+   "wert": 165.98
   },
   {
    "id": "pe3de2c63",
@@ -481,7 +481,7 @@
    "gebuehren": 1.68822,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.895,
+   "kurs": 0.9,
    "wert": 185.12
   },
   {
@@ -705,8 +705,8 @@
    "gebuehren": 0.73181,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.695,
-   "wert": 204.93
+   "kurs": 0.705,
+   "wert": 207.9
   },
   {
    "id": "p194ac7a9",
@@ -833,8 +833,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.2705,
-   "wert": 108.78
+   "kurs": 0.27949999999999997,
+   "wert": 139.86
   },
   {
    "id": "pa8d8e0cd",
@@ -865,8 +865,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9195,
-   "wert": 166.16
+   "kurs": 0.916,
+   "wert": 165.43
   },
   {
    "id": "pf930ecc3",
@@ -899,6 +899,38 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.865,
    "wert": 165.12
+  },
+  {
+   "id": "p4397ccb8",
+   "inst": {
+    "id": "pm:polymarket:7390031:NEIN",
+    "art": "pm",
+    "venue": "polymarket",
+    "ergebnis": "NEIN",
+    "frage": "Iran leadership change by March 31, 2027?",
+    "schliesst": 1806551940.0,
+    "ref": {
+     "id": "7390031",
+     "token_ja": "13368377183560454024362290354197754275988475699456757467086208520318387219973",
+     "token_nein": "86466105127433175694163069363774081019784705699109376098338326224586771360584",
+     "tick": 0.01,
+     "condition": "0x8e1c27766db6b5ca1e6645a5ce810c2d61862a6abda07eaa9f0a1f4d25108c70",
+     "gebuehr_rate": 0.0,
+     "gebuehr_exp": 1
+    },
+    "url": "https://polymarket.com/event/iran-leadership-change-by"
+   },
+   "seite": "long",
+   "menge": 628.0,
+   "einstand": 0.26647707006369425,
+   "hebel": 1.0,
+   "marge": 0.0,
+   "eroeffnet": 1798850474.187703,
+   "gebuehren": 0.0,
+   "funding": 0.0,
+   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
+   "kurs": 0.255,
+   "wert": 138.16
   }
  ],
  "realisiert": -2638.26048,
@@ -906,6 +938,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798849573.9604282,
- "kontrolle_bis": 1798848916.8933523
+ "letzter_tick": 1798850474.187703,
+ "kontrolle_bis": 1798848916.8943522
 }
