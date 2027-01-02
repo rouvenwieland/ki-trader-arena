@@ -545,8 +545,8 @@
    "gebuehren": 0.73181,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.715,
-   "wert": 210.87
+   "kurs": 0.705,
+   "wert": 207.9
   },
   {
    "id": "p194ac7a9",
@@ -641,8 +641,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.2425,
-   "wert": 124.32
+   "kurs": 0.2575,
+   "wert": 131.57
   },
   {
    "id": "pa8d8e0cd",
@@ -737,8 +737,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.195,
-   "wert": 119.32
+   "kurs": 0.22999999999999998,
+   "wert": 138.16
   },
   {
    "id": "pa261ca8a",
@@ -771,45 +771,13 @@
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
    "kurs": 0.885,
    "wert": 164.56
-  },
-  {
-   "id": "p7e1eddd4",
-   "inst": {
-    "id": "pm:polymarket:8057178:NEIN",
-    "art": "pm",
-    "venue": "polymarket",
-    "ergebnis": "NEIN",
-    "frage": "Will the price of Bitcoin be above $44,000 on January 2?",
-    "schliesst": 1798909200.0,
-    "ref": {
-     "id": "8057178",
-     "token_ja": "767448528408772898102773610542702689719082587147089499909681297033143517184",
-     "token_nein": "767448528408772898102773610542702689719082587147089499909681297033143517185",
-     "tick": 0.001,
-     "condition": "0x01b25c4804e3a06b0ca3e9ef063bd80505000000000000000000000000000000",
-     "gebuehr_rate": 0.01,
-     "gebuehr_exp": 1.0
-    },
-    "url": "https://polymarket.com/event/bitcoin-above-on-january-2-2027"
-   },
-   "seite": "long",
-   "menge": 7825.0,
-   "einstand": 0.021178980191693293,
-   "hebel": 1.0,
-   "marge": 0.0,
-   "eroeffnet": 1798902974.522752,
-   "gebuehren": 1.62216,
-   "funding": 0.0,
-   "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": null,
-   "wert": 165.73
   }
  ],
- "realisiert": -896.0904799999996,
+ "realisiert": -1061.8159999999996,
  "gebuehren": 368.8537299999998,
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798909383.040737,
+ "letzter_tick": 1798910283.3982642,
  "kontrolle_bis": 1798902363.7888107
 }
