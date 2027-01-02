@@ -161,7 +161,7 @@
    "gebuehren": 5.66986,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.07500000000000001,
+   "kurs": 0.08,
    "wert": 37.94
   },
   {
@@ -225,8 +225,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.71,
-   "wert": 316.4
+   "kurs": 0.72,
+   "wert": 320.92
   },
   {
    "id": "pbc167805",
@@ -257,8 +257,8 @@
    "gebuehren": 0.0501,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9884999999999999,
-   "wert": 165.98
+   "kurs": 0.9895,
+   "wert": 166.15
   },
   {
    "id": "pe3de2c63",
@@ -481,7 +481,7 @@
    "gebuehren": 1.68822,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.895,
+   "kurs": 0.9,
    "wert": 185.12
   },
   {
@@ -705,8 +705,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.399,
-   "wert": 204.61
+   "kurs": 0.332,
+   "wert": 167.83
   },
   {
    "id": "pa8d8e0cd",
@@ -737,8 +737,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.9225000000000001,
-   "wert": 166.7
+   "kurs": 0.925,
+   "wert": 166.52
   },
   {
    "id": "pf930ecc3",
@@ -769,8 +769,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.85,
-   "wert": 161.28
+   "kurs": 0.865,
+   "wert": 165.12
   },
   {
    "id": "p4397ccb8",
@@ -801,8 +801,8 @@
    "gebuehren": 0.0,
    "funding": 0.0,
    "ausstiegsplan": "Halten bis zur Abrechnung (Kontrollregel)",
-   "kurs": 0.32,
-   "wert": 194.68
+   "kurs": 0.28,
+   "wert": 169.56
   }
  ],
  "realisiert": -1061.7504799999997,
@@ -810,6 +810,6 @@
  "funding": 0.0,
  "erstellt": 1793379225.5430336,
  "start_fx": 1.1157431109273288,
- "letzter_tick": 1798857782.6612062,
+ "letzter_tick": 1798858682.4238691,
  "kontrolle_bis": 1798848916.8943522
 }
